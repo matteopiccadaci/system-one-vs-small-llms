@@ -1,0 +1,30 @@
+# Goal
+# Exact label to search in the latest ZED ObjectsStamped message.
+# Leave empty to ignore.
+string label
+
+# Index inside the latest ObjectsStamped.objects array.
+# Use -1 to ignore. This is NOT a persistent tracking ID.
+int32 target_index
+
+# If true, among the filtered objects the server selects the closest one.
+bool pick_nearest
+
+# Desired robot-object distance at the end of the motion.
+float32 stop_distance
+
+# Total timeout for acquisition + motion.
+float32 timeout_sec
+---
+# Result
+bool success
+string message
+float32 final_distance
+geometry_msgs/PointStamped frozen_target
+---
+# Feedback
+string phase
+float32 distance
+float32 heading_error
+string selected_label
+int32 selected_index

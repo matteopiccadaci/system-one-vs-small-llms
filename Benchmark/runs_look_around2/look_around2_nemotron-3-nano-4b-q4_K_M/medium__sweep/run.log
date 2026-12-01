@@ -1,0 +1,95 @@
+# 2026-11-23T13:02:18 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/medium__sweep --note batch=look_around2_nemotron-3-nano-4b-q4_K_M run=medium__sweep rename look_around --queries medium --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4210 MiB available; 'nemotron-3-nano:4b-q4_K_M' needs about 3377 MiB 
+(file 2706 MiB = 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/me
+dium__sweep/20261123-130222_llm_nemotron-3-nano-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 5 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10    7.6 s  about 1.1 min in all
+    2/10    5.5 s
+    3/10    6.2 s
+    4/10    4.2 s
+    5/10    6.0 s
+    6/10    5.3 s
+    7/10    4.3 s
+    8/10    6.3 s
+    9/10    5.2 s
+   10/10    4.7 s
+determinism: {'requests': 10, 'text': 'What do you see?', 'choices': 
+{'look_around': 10}, 'identical_choice': True, 'max_probability_diff': None, 
+'tool_set': 'L1'}
+[  1/50] medium       #1    FAIL  -                            10621 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[  2/50] medium       #1   [L1:5] FAIL  no_tool                      43476 ms
+[  3/50] medium       #1   [L3:18] PASS  look_around                   8725 ms
+[  4/50] medium       #1   [L2:10] PASS  look_around                   8323 ms
+[  5/50] medium       #1   [L4:25] PASS  look_around                  13565 ms
+[  6/50] medium       #2   [L2:10] PASS  look_around                   5060 ms
+[  7/50] medium       #2   [L1:5] PASS  look_around                   6716 ms
+[  8/50] medium       #2   [L3:18] PASS  look_around                   8898 ms
+[  9/50] medium       #2    PASS  look_around                  19240 ms
+[ 10/50] medium       #3   [L1:5] PASS  look_around                   5428 ms
+[ 11/50] medium       #2   [L4:25] PASS  look_around                  12433 ms
+[ 12/50] medium       #3   [L4:25] FAIL  -                              983 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/50] medium       #3   [L3:18] PASS  look_around                  53023 ms
+[ 14/50] medium       #3    PASS  look_around                  16389 ms
+[ 15/50] medium       #4   [L1:5] PASS  look_around                   6017 ms
+[ 16/50] medium       #4   [L4:25] PASS  look_around                  12873 ms
+[ 17/50] medium       #3   [L2:10] PASS  look_around                   6443 ms
+[ 18/50] medium       #4   [L3:18] PASS  look_around                   8830 ms
+[ 19/50] medium       #4    PASS  look_around                  19949 ms
+[ 20/50] medium       #4   [L2:10] PASS  look_around                   8263 ms
+[ 21/50] medium       #5   [L2:10] PASS  look_around                   7430 ms
+[ 22/50] medium       #5   [L3:18] PASS  look_around                   8703 ms
+[ 23/50] medium       #5    FAIL  -                              841 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 24/50] medium       #5   [L1:5] PASS  look_around                  45652 ms
+[ 25/50] medium       #6   [L1:5] PASS  look_around                   5651 ms
+[ 26/50] medium       #7   [L1:5] PASS  look_around                   5628 ms
+[ 27/50] medium       #6    PASS  look_around                  20280 ms
+[ 28/50] medium       #7    PASS  look_around                  17222 ms
+[ 29/50] medium       #5   [L4:25] PASS  look_around                  13612 ms
+[ 30/50] medium       #6   [L2:10] PASS  look_around                   6831 ms
+[ 31/50] medium       #6   [L3:18] FAIL  -                            10647 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 32/50] medium       #8    PASS  look_around                  54901 ms
+[ 33/50] medium       #8   [L1:5] PASS  look_around                   6549 ms
+[ 34/50] medium       #6   [L4:25] PASS  look_around                  13849 ms
+[ 35/50] medium       #7   [L2:10] PASS  look_around                   7664 ms
+[ 36/50] medium       #9   [L1:5] PASS  look_around                   9941 ms
+[ 37/50] medium       #9    PASS  look_around                  17840 ms
+[ 38/50] medium       #8   [L2:10] PASS  look_around                   6207 ms
+[ 39/50] medium       #7   [L4:25] FAIL  -                            10682 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 40/50] medium       #7   [L3:18] PASS  look_around                  45710 ms
+[ 41/50] medium       #8   [L4:25] PASS  look_around                  13215 ms
+[ 42/50] medium       #9   [L2:10] PASS  look_around                   7427 ms
+[ 43/50] medium       #8   [L3:18] PASS  look_around                   7171 ms
+[ 44/50] medium       #9   [L4:25] PASS  look_around                  14256 ms
+[ 45/50] medium       #10  [L4:25] PASS  look_around                  14652 ms
+[ 46/50] medium       #10  [L2:10] PASS  look_around                   7417 ms
+[ 47/50] medium       #10  [L1:5] FAIL  -                            10591 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 48/50] medium       #9   [L3:18] PASS  look_around                  46926 ms
+[ 49/50] medium       #10   PASS  look_around                  16356 ms
+[ 50/50] medium       #10  [L3:18] PASS  look_around                   9321 ms
+all:36       pass 8/10 (80%)  latency mean 19364 ms, median 17840 ms
+L1:5         pass 8/10 (80%)  latency mean 14565 ms, median 6716 ms
+L3:18        pass 9/10 (90%)  latency mean 20795 ms, median 9321 ms
+L2:10        pass 10/10 (100%)  latency mean 7106 ms, median 7427 ms
+L4:25        pass 8/10 (80%)  latency mean 12012 ms, median 13565 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/me
+dium__sweep/20261123-130222_llm_nemotron-3-nano-4b-q4_K_M
+[rosbot] Benchmark finished.

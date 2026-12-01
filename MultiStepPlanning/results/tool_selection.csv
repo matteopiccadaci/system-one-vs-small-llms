@@ -1,0 +1,466 @@
+model,backend,query,tool_order,tools_fingerprint,tool_set,tools_count,expected_tool,selected_tool,count,percentage
+granite4:350m,llm,battery_and_look,shuffle,27323c14b7d93781,L1,7,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+granite4:350m,llm,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:350m,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,move_robot,2,66.67
+granite4:350m,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot,2,66.67
+granite4:350m,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+granite4:350m,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>move_robot,1,33.33
+granite4:350m,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+granite4:350m,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_nodes>get_zed_object_labels>go_to_detected_object,1,33.33
+granite4:350m,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+granite4:350m,llm,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:350m,llm,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state,2,66.67
+granite4:350m,llm,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,(request failed),1,33.33
+granite4:350m,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:350m,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,move_robot,1,33.33
+granite4:350m,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,move_robot>move_robot,1,33.33
+granite4:350m,llm,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot,3,100.00
+granite4:350m,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+granite4:350m,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+granite4:350m,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,move_robot>go_to_detected_object,1,33.33
+granite4:350m,llm,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:350m,llm,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+granite4:350m,llm,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:350m,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,go_to_detected_object>move_robot,2,66.67
+granite4:350m,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,go_to_detected_object>go_to_detected_object,1,33.33
+granite4:350m,llm,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot>move_robot,2,66.67
+granite4:350m,llm,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_message_details>move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_nodes>move_robot,1,33.33
+granite4:350m,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_services>get_node_details>get_action_details>go_to_detected_object,1,33.33
+granite4:350m,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_action_details>move_robot,1,33.33
+granite4:350m,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_node_details>go_to_detected_object,1,33.33
+granite4:350m,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+granite4:350m,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object,1,33.33
+granite4:350m,llm,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:350m,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+granite4:350m,llm,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:350m,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,move_robot,2,66.67
+granite4:350m,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot>move_robot,3,100.00
+granite4:350m,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_nodes>move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_action_details>go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_nodes>go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+granite4:350m,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,get_node_details>move_robot,1,33.33
+granite4:350m,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+granite4:350m,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,move_robot,1,33.33
+granite4:350m,llm,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:350m,llm,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+granite4:350m,llm,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:350m,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,move_robot,2,66.67
+granite4:350m,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot,2,66.67
+granite4:350m,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_message_details>move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_message_details>move_robot>move_robot,1,33.33
+granite4:350m,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_action_status>go_to_detected_object>move_robot,1,33.33
+granite4:350m,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_message_details>go_to_detected_object,2,66.67
+granite4:350m,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_node_details>go_to_detected_object,1,33.33
+granite4:350m,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,go_to_detected_object,2,66.67
+granite4:350m,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,move_robot,1,33.33
+granite4:350m,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_topics>get_node_details>get_battery_state,1,33.33
+granite4:350m,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,1,33.33
+granite4:350m,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_topics>get_nodes,1,33.33
+granite4:3b,llm,battery_and_look,shuffle,27323c14b7d93781,L1,7,get_battery_state>get_zed_object_labels,get_battery_state>get_zed_object_labels,3,100.00
+granite4:3b,llm,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:3b,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,go_to_detected_object>move_robot,2,66.67
+granite4:3b,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,(request failed),1,33.33
+granite4:3b,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot,2,66.67
+granite4:3b,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,(request failed),1,33.33
+granite4:3b,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+granite4:3b,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+granite4:3b,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+granite4:3b,llm,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:3b,llm,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state>get_zed_object_labels,3,100.00
+granite4:3b,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,get_battery_state>move_robot,2,66.67
+granite4:3b,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,(request failed),1,33.33
+granite4:3b,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot,3,100.00
+granite4:3b,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+granite4:3b,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,1,33.33
+granite4:3b,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,(request failed),1,33.33
+granite4:3b,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+granite4:3b,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot>stop_robot,1,33.33
+granite4:3b,llm,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:3b,llm,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,(request failed),1,33.33
+granite4:3b,llm,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state>get_zed_object_labels,1,33.33
+granite4:3b,llm,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state,1,33.33
+granite4:3b,llm,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,get_battery_state>move_robot,2,66.67
+granite4:3b,llm,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,(request failed),1,33.33
+granite4:3b,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot>move_robot,3,100.00
+granite4:3b,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+granite4:3b,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,(request failed),1,33.33
+granite4:3b,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+granite4:3b,llm,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:3b,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+granite4:3b,llm,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:3b,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot>move_robot,3,100.00
+granite4:3b,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+granite4:3b,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>move_robot,1,33.33
+granite4:3b,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+granite4:3b,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+granite4:3b,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,detect_ros_version>go_to_detected_object>stop_robot,1,33.33
+granite4:3b,llm,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+granite4:3b,llm,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+granite4:3b,llm,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+granite4:3b,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot,3,100.00
+granite4:3b,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,3,100.00
+granite4:3b,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+granite4:3b,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+granite4:3b,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,27323c14b7d93781,L1,7,get_battery_state>get_zed_object_labels,get_battery_state>get_zed_object_labels,3,100.00
+qwen3.5:0.8b-bf16,llm,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,go_to_detected_object>get_zed_object_labels>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:0.8b-bf16,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot,3,100.00
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot>get_zed_object_labels>get_zed_object_labels,1,33.33
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,1,33.33
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_topics>get_zed_object_labels>stop_robot>get_zed_object_labels>get_zed_object_labels,1,33.33
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object>stop_robot>get_nodes>get_nodes,1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state>get_zed_object_labels,2,66.67
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,(request failed),1,33.33
+qwen3.5:0.8b-bf16,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,get_battery_state>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,(request failed),1,33.33
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object,1,33.33
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,get_zed_object_labels>get_actions>go_to_detected_object>move_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot>move_robot>move_robot>move_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>stop_robot>move_robot>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object,1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,(request failed),1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state>get_zed_object_labels,3,100.00
+qwen3.5:0.8b-bf16,llm,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object,1,33.33
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>get_action_status>get_actions>get_topics,1,33.33
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot>move_robot,3,100.00
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot>get_zed_object_labels,1,33.33
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state>get_zed_object_labels,2,66.67
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state,1,33.33
+qwen3.5:0.8b-bf16,llm,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot>move_robot,3,100.00
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>cancel_action_goal>move_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>publish_for_durations>get_zed_object_labels>get_action_details>go_to_detected_object,1,33.33
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>get_action_status,1,33.33
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object>get_actions>stop_robot>get_actions,1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>cancel_action_goal,1,33.33
+qwen3.5:0.8b-bf16,llm,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state>connect_to_robot>get_node_details>get_node_details>get_services,1,33.33
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state,1,33.33
+qwen3.5:0.8b-bf16,llm,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state>ping_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,get_verified_robots_list>connect_to_robot>move_robot>move_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:0.8b-bf16,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>go_to_detected_object>go_to_detected_object>get_zed_object_labels,1,33.33
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:0.8b-bf16,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,(request failed),1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:0.8b-bf16,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,(request failed),1,33.33
+qwen3.5:0.8b-bf16,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_and_look,shuffle,27323c14b7d93781,L1,7,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,go_to_detected_object>move_robot,2,66.67
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+qwen3.5:2b-q8_0,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot>stop_robot,1,33.33
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+qwen3.5:2b-q8_0,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+qwen3.5:2b-q8_0,llm,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,3,100.00
+qwen3.5:2b-q8_0,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+qwen3.5:2b-q8_0,llm,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,2,66.67
+qwen3.5:2b-q8_0,llm,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,go_to_detected_object>move_robot,2,66.67
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+qwen3.5:2b-q8_0,llm,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot>move_robot,2,66.67
+qwen3.5:2b-q8_0,llm,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_zed_object_labels,1,33.33
+qwen3.5:2b-q8_0,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+qwen3.5:2b-q8_0,llm,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state,2,66.67
+qwen3.5:2b-q8_0,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+qwen3.5:2b-q8_0,llm,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+qwen3.5:2b-q8_0,llm,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+qwen3.5:2b-q8_0,llm,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+qwen3.5:2b-q8_0,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot,2,66.67
+qwen3.5:2b-q8_0,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:2b-q8_0,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot>get_action_status>move_robot,1,33.33
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:2b-q8_0,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_topics>get_zed_object_labels>go_to_detected_object,1,33.33
+qwen3.5:2b-q8_0,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:2b-q8_0,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,(request failed),1,33.33
+qwen3.5:2b-q8_0,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:2b-q8_0,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:4b-q4_K_M,llm,battery_and_look,shuffle,27323c14b7d93781,L1,7,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>move_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,(request failed),1,50.00
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,go_to_detected_object>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,(request failed),2,66.67
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object,1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:4b-q4_K_M,llm,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:4b-q4_K_M,llm,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,get_battery_state>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,(request failed),1,50.00
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object>get_actions>get_topics>stop_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,(request failed),2,100.00
+qwen3.5:4b-q4_K_M,llm,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state,2,100.00
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,(request failed),1,100.00
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,(request failed),1,50.00
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot>move_robot,1,100.00
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,(request failed),2,66.67
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:4b-q4_K_M,llm,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:4b-q4_K_M,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,(request failed),2,66.67
+qwen3.5:4b-q4_K_M,llm,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state,1,33.33
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,get_battery_state>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,(request failed),1,50.00
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot>move_robot,3,100.00
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,2,66.67
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,(request failed),1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object,1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object>stop_robot,1,33.33
+qwen3.5:4b-q4_K_M,llm,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,3,100.00
+qwen3.5:4b-q4_K_M,llm,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state,2,100.00
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,(request failed),1,50.00
+qwen3.5:4b-q4_K_M,llm,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,get_battery_state>move_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,(request failed),1,50.00
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,(request failed),1,50.00
+qwen3.5:4b-q4_K_M,llm,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_zed_object_labels>go_to_detected_object>move_robot,3,100.00
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,2,66.67
+qwen3.5:4b-q4_K_M,llm,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_zed_object_labels,1,33.33
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,get_zed_object_labels>go_to_detected_object,1,50.00
+qwen3.5:4b-q4_K_M,llm,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,50.00
+qwen3.5:4b-q4_K_M,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,2,66.67
+qwen3.5:4b-q4_K_M,llm,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,(request failed),1,33.33
+tev1:0.8b-bf16,s1,battery_and_look,shuffle,27323c14b7d93781,L1,7,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,3,100.00
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,2,66.67
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,(none),1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot,2,66.67
+tev1:0.8b-bf16,s1,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot>move_robot>move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,(none),1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,move_robot>get_zed_object_labels>go_to_detected_object>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,(none),2,66.67
+tev1:0.8b-bf16,s1,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>get_zed_object_labels>get_zed_object_labels>get_zed_object_labels>get_zed_object_labels,1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,stop_robot,1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,(none),1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_battery_state,2,66.67
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_battery_state>get_nodes>get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,3,100.00
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,3,100.00
+tev1:0.8b-bf16,s1,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,(none),1,33.33
+tev1:0.8b-bf16,s1,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot,2,66.67
+tev1:0.8b-bf16,s1,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot>move_robot>move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,move_robot>go_to_detected_object,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,(none),1,33.33
+tev1:0.8b-bf16,s1,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>get_zed_object_labels>get_zed_object_labels>get_zed_object_labels>get_zed_object_labels,2,66.67
+tev1:0.8b-bf16,s1,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,(none),1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,(none),2,66.67
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_battery_state>get_topics>get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,3,100.00
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,2,66.67
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,move_robot,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,move_robot>move_robot>move_robot>move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot>move_robot,3,100.00
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,(none),1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,move_robot>go_to_detected_object,1,33.33
+tev1:0.8b-bf16,s1,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,(none),3,100.00
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,(none),2,66.67
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,3,100.00
+tev1:0.8b-bf16,s1,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,3,100.00
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,3,100.00
+tev1:0.8b-bf16,s1,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,move_robot>go_to_detected_object>go_to_detected_object>go_to_detected_object>go_to_detected_object,2,66.67
+tev1:0.8b-bf16,s1,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+tev1:0.8b-bf16,s1,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot>move_robot,2,66.67
+tev1:0.8b-bf16,s1,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>get_actions>get_actions>get_actions>get_actions,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+tev1:0.8b-bf16,s1,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,(none),3,100.00
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot>stop_robot,1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>go_to_detected_object>go_to_detected_object>go_to_detected_object>go_to_detected_object,1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_battery_state>get_nodes>get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,2,66.67
+tev1:0.8b-bf16,s1,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_parameters>get_parameters>get_parameters>get_parameters>get_parameters,1,33.33
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,2,66.67
+tev1:0.8b-bf16,s1,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,analyze_previously_received_image>analyze_previously_received_image>analyze_previously_received_image>analyze_previously_received_image>analyze_previously_received_image,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,connect_to_robot>connect_to_robot>connect_to_robot>connect_to_robot>connect_to_robot,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,go_to_detected_object>go_to_detected_object>go_to_detected_object>go_to_detected_object>go_to_detected_object,1,33.33
+tev1:0.8b-bf16,s1,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot>send_action_goal>go_to_detected_object,1,33.33
+tev1:0.8b-bf16,s1,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot>move_robot>move_robot>move_robot,2,66.67
+tev1:0.8b-bf16,s1,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot>get_message_details>get_message_details>get_message_details,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_topic_details>get_topic_details>get_topic_details>get_topic_details>get_topic_details,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,send_action_goal>go_to_detected_object>send_action_goal>send_action_goal>send_action_goal,1,33.33
+tev1:0.8b-bf16,s1,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,get_action_status>get_action_status>get_action_status>get_action_status>get_action_status,1,33.33
+tev1:0.8b-bf16,s1,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,move_robot>get_battery_state>get_battery_state>get_battery_state>get_battery_state,1,33.33
+tev1:0.8b-bf16,s1,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,connect_to_robot>connect_to_robot>connect_to_robot>connect_to_robot>connect_to_robot,1,33.33
+tev1:0.8b-bf16,s1,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_parameter>get_parameter>get_parameter>get_parameter>get_parameter,1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,get_service_type>get_service_type>get_service_type>get_service_type>get_service_type,1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot>stop_robot>stop_robot>stop_robot,1,33.33
+tev1:0.8b-bf16,s1,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,move_robot>move_robot>move_robot>move_robot>move_robot,1,33.33
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_battery_state>get_battery_state>get_battery_state>get_battery_state>get_battery_state,2,66.67
+tev1:0.8b-bf16,s1,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,subscribe_for_duration>subscribe_for_duration>subscribe_for_duration>subscribe_for_duration>subscribe_for_duration,1,33.33
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,27323c14b7d93781,L1,7,get_battery_state>get_zed_object_labels,get_battery_state,3,100.00
+tev1:4b-q4_K_M,s1,battery_then_forward,shuffle,27323c14b7d93781,L1,7,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,left_then_right,shuffle,27323c14b7d93781,L1,7,move_robot>move_robot,move_robot>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_backpack_left,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,27323c14b7d93781,L1,7,get_zed_object_labels>go_to_detected_object,go_to_detected_object,3,100.00
+tev1:4b-q4_K_M,s1,person_then_stop,shuffle,27323c14b7d93781,L1,7,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_nodes>get_topics>get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_battery_state>get_topics>get_nodes,1,33.33
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,27323c14b7d93781,L1,7,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state,2,66.67
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,da7c06223a61094e,L2,10,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,battery_then_forward,shuffle,da7c06223a61094e,L2,10,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,left_then_right,shuffle,da7c06223a61094e,L2,10,move_robot>move_robot,move_robot>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_backpack_left,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,go_to_detected_object,2,66.67
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,1,33.33
+tev1:4b-q4_K_M,s1,person_then_stop,shuffle,da7c06223a61094e,L2,10,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,2,66.67
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,da7c06223a61094e,L2,10,get_topics>get_nodes>get_battery_state,get_nodes>get_topics>get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state,2,66.67
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>get_zed_object_labels,get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,battery_then_forward,shuffle,ee0eda7daad482ab,L3,18,get_battery_state>move_robot,get_battery_state>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,go_to_detected_object>move_robot,2,66.67
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,1,33.33
+tev1:4b-q4_K_M,s1,left_then_right,shuffle,ee0eda7daad482ab,L3,18,move_robot>move_robot,move_robot>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_backpack_left,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,go_to_detected_object,2,66.67
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels>go_to_detected_object,go_to_detected_object>get_zed_object_labels,1,33.33
+tev1:4b-q4_K_M,s1,person_then_stop,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_battery_state>get_topics>get_nodes,2,66.67
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,ee0eda7daad482ab,L3,18,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state,2,66.67
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>get_zed_object_labels,get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,move_robot>get_battery_state>move_robot,2,66.67
+tev1:4b-q4_K_M,s1,battery_then_forward,shuffle,bac3b110972c2f7d,L4,25,get_battery_state>move_robot,get_battery_state>move_robot,1,33.33
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,2,66.67
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+tev1:4b-q4_K_M,s1,left_then_right,shuffle,bac3b110972c2f7d,L4,25,move_robot>move_robot,move_robot>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_backpack_left,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels>go_to_detected_object,go_to_detected_object,3,100.00
+tev1:4b-q4_K_M,s1,person_then_stop,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,3,100.00
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_battery_state>get_topics>get_nodes,2,66.67
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,bac3b110972c2f7d,L4,25,get_topics>get_nodes>get_battery_state,get_topics>get_nodes>get_battery_state,1,33.33
+tev1:4b-q4_K_M,s1,battery_and_look,shuffle,042895ddb003721a,all,36,get_battery_state>get_zed_object_labels,get_battery_state>get_battery_state,3,100.00
+tev1:4b-q4_K_M,s1,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,get_battery_state>move_robot,2,66.67
+tev1:4b-q4_K_M,s1,battery_then_forward,shuffle,042895ddb003721a,all,36,get_battery_state>move_robot,move_robot>get_battery_state>move_robot,1,33.33
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,go_to_detected_object>move_robot,2,66.67
+tev1:4b-q4_K_M,s1,go_then_right,shuffle,042895ddb003721a,all,36,go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,1,33.33
+tev1:4b-q4_K_M,s1,left_then_right,shuffle,042895ddb003721a,all,36,move_robot>move_robot,move_robot>move_robot,3,100.00
+tev1:4b-q4_K_M,s1,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,move_robot>go_to_detected_object>move_robot,2,66.67
+tev1:4b-q4_K_M,s1,look_backpack_left,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object>move_robot,go_to_detected_object>move_robot,1,33.33
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,go_to_detected_object,2,66.67
+tev1:4b-q4_K_M,s1,look_then_person,shuffle,042895ddb003721a,all,36,get_zed_object_labels>go_to_detected_object,get_zed_object_labels>go_to_detected_object,1,33.33
+tev1:4b-q4_K_M,s1,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,go_to_detected_object>stop_robot,2,66.67
+tev1:4b-q4_K_M,s1,person_then_stop,shuffle,042895ddb003721a,all,36,go_to_detected_object>stop_robot,stop_robot,1,33.33
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_nodes>get_topics>get_battery_state,2,66.67
+tev1:4b-q4_K_M,s1,topics_nodes_battery,shuffle,042895ddb003721a,all,36,get_topics>get_nodes>get_battery_state,get_battery_state>get_topics>get_nodes,1,33.33

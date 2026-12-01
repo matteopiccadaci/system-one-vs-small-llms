@@ -1,0 +1,879 @@
+# 2026-10-27T11:55:37 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/final_runs_d1-3b/ext__sweep --note batch=final_runs_d1-3b run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all --check-determinism 50
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4558 MiB available; 'd1:3b' needs about 4313 MiB (file 3558 MiB = 3.7 
+GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_d1-3b/ext__sweep/20261027-115542_s1_d1-3b
+tegrastats: recording
+720 request(s): 4 tool set(s) x 18 query(ies) x 10; at least 60 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: llama-server process has terminated: 
+signal: terminated
+Checking determinism (50 identical requests, L1: 10 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+A request of the determinism check failed, so the check stops here (OllamaError:
+System One HTTP 500: llama-server process has terminated: signal: terminated). 
+The run goes on.
+determinism: {'requests': 50, 'text': 'Turn left.', 'choices': {}, 
+'identical_choice': None, 'max_probability_diff': None, 'answered': 0, 'error': 
+'OllamaError: System One HTTP 500: llama-server process has terminated: signal: 
+terminated', 'tool_set': 'L1'}
+[  1/720] move_forward_en #1   [L3:18] PASS  move_robot                   61207 
+ms
+[  2/720] move_left_en #1   [L1:10] PASS  move_robot                    1266 ms
+[  3/720] see_en       #1   [L4:25] FAIL  no_tool                       2755 ms
+[  4/720] see_en       #1   [L1:10] PASS  get_zed_object_labels          849 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[  5/720] move_left_en #2   [L1:10] PASS  move_robot                    1123 ms
+[  6/720] version_en   #1   [L1:10] FAIL  no_tool                       1012 ms
+[  7/720] topics_en    #1   [L1:10] PASS  get_topics                    1081 ms
+[  8/720] battery_en1  #1   [L3:18] PASS  get_battery_state             2426 ms
+[  9/720] services_en  #1   [L4:25] PASS  get_services                  2675 ms
+[ 10/720] version_en   #2   [L1:10] FAIL  no_tool                        809 ms
+[ 11/720] services_en  #1   [L1:10] PASS  get_services                   984 ms
+[ 12/720] nodes_en2    #1   [L4:25] PASS  get_nodes                     2367 ms
+[ 13/720] actions_en   #1    PASS  get_actions                   3489 ms
+[ 14/720] stop_en2     #1   [L1:10] PASS  stop_robot                    1643 ms
+[ 15/720] stop_en1     #1   [L1:10] PASS  stop_robot                    1689 ms
+[ 16/720] battery_en2  #1   [L4:25] PASS  get_battery_state             3902 ms
+[ 17/720] services_en  #2   [L1:10] PASS  get_services                  1192 ms
+[ 18/720] nodes_en1    #1    PASS  get_nodes                     3601 ms
+[ 19/720] version_en   #1   [L3:18] PASS  detect_ros_version            1251 ms
+[ 20/720] nodes_en1    #2    PASS  get_nodes                     3863 ms
+[ 21/720] topics_en    #2   [L1:10] PASS  get_topics                     956 ms
+[ 22/720] battery_en1  #1    PASS  get_battery_state             5158 ms
+[ 23/720] see_en       #2   [L4:25] PASS  get_zed_object_labels         2801 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[ 24/720] battery_en2  #2   [L4:25] PASS  get_battery_state             3291 ms
+[ 25/720] none_hello   #1   [L1:10] PASS  no_tool                       1199 ms
+[ 26/720] nodes_en1    #1   [L1:10] PASS  get_nodes                     1073 ms
+[ 27/720] see_en       #3   [L4:25] PASS  get_zed_object_labels         2949 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[ 28/720] nodes_en1    #3    PASS  get_nodes                     3931 ms
+[ 29/720] move_left_en #1    PASS  move_robot                    4258 ms
+[ 30/720] nodes_en2    #1    PASS  get_nodes                     4239 ms
+[ 31/720] goto_backpack_en #1   [L1:10] FAIL  no_tool                        978
+ms
+[ 32/720] services_en  #1    PASS  get_services                  3838 ms
+[ 33/720] move_forward_en #2   [L3:18] PASS  move_robot                    1642 
+ms
+[ 34/720] nodes_en1    #4    PASS  get_nodes                     4345 ms
+[ 35/720] none_geo     #1   [L4:25] PASS  no_tool                       2912 ms
+[ 36/720] battery_en1  #2    PASS  get_battery_state             4640 ms
+[ 37/720] services_en  #3   [L1:10] PASS  get_services                  1020 ms
+[ 38/720] actions_en   #1   [L1:10] PASS  get_actions                    956 ms
+[ 39/720] move_forward_en #1   [L1:10] PASS  move_robot                    1651 
+ms
+[ 40/720] version_en   #1    PASS  detect_ros_version            4363 ms
+[ 41/720] none_geo     #1   [L1:10] PASS  no_tool                       1198 ms
+[ 42/720] services_en  #2   [L4:25] PASS  get_services                  3012 ms
+[ 43/720] move_forward_en #3   [L3:18] PASS  move_robot                    1906 
+ms
+[ 44/720] version_en   #2    PASS  detect_ros_version            4079 ms
+[ 45/720] stop_en2     #2   [L1:10] PASS  stop_robot                    1798 ms
+[ 46/720] none_hello   #2   [L1:10] PASS  no_tool                       1030 ms
+[ 47/720] services_en  #3   [L4:25] PASS  get_services                  2836 ms
+[ 48/720] services_en  #2    PASS  get_services                  4029 ms
+[ 49/720] see_en       #4   [L4:25] PASS  get_zed_object_labels         2997 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[ 50/720] goto_backpack_en #1   [L3:18] FAIL  no_tool                       1422
+ms
+[ 51/720] move_left_en #1   [L3:18] PASS  move_robot                    1808 ms
+[ 52/720] move_forward_en #4   [L3:18] PASS  move_robot                    1712 
+ms
+[ 53/720] goto_person_en #1   [L1:10] PASS  go_to_detected_object         1017 
+ms
+[ 54/720] stop_en1     #2   [L1:10] PASS  stop_robot                    1442 ms
+[ 55/720] actions_en   #1   [L4:25] PASS  get_actions                   2689 ms
+[ 56/720] battery_en2  #1   [L1:10] PASS  get_battery_state             1743 ms
+[ 57/720] version_en   #3   [L1:10] PASS  detect_ros_version            1072 ms
+[ 58/720] goto_person_en #1   [L4:25] PASS  go_to_detected_object         3340 
+ms
+[ 59/720] version_en   #3    FAIL  no_tool                       3729 ms
+[ 60/720] nodes_en1    #1   [L3:18] PASS  get_nodes                     1243 ms
+[ 61/720] move_left_en #1   [L4:25] PASS  move_robot                    3002 ms
+[ 62/720] stop_en2     #1   [L4:25] PASS  stop_robot                    3060 ms
+[ 63/720] topics_en    #1   [L3:18] PASS  get_topics                    1604 ms
+[ 64/720] services_en  #3    PASS  get_services                  4125 ms
+[ 65/720] topics_en    #2   [L3:18] PASS  get_topics                    1685 ms
+[ 66/720] none_hello   #1    PASS  no_tool                       3985 ms
+[ 67/720] none_hello   #1   [L3:18] PASS  no_tool                       1440 ms
+[ 68/720] nodes_en1    #1   [L4:25] PASS  get_nodes                     2822 ms
+[ 69/720] goto_person_en #2   [L4:25] PASS  go_to_detected_object         3040 
+ms
+[ 70/720] move_forward_en #5   [L3:18] PASS  move_robot                    1550 
+ms
+[ 71/720] actions_en   #2    PASS  get_actions                   4098 ms
+[ 72/720] stop_en2     #1   [L3:18] PASS  stop_robot                    1917 ms
+[ 73/720] stop_en1     #3   [L1:10] PASS  stop_robot                    1802 ms
+[ 74/720] version_en   #2   [L3:18] PASS  detect_ros_version            1651 ms
+[ 75/720] nodes_en2    #2   [L4:25] PASS  get_nodes                     2863 ms
+[ 76/720] battery_en1  #1   [L4:25] PASS  get_battery_state             3906 ms
+[ 77/720] version_en   #1   [L4:25] PASS  detect_ros_version            2901 ms
+[ 78/720] none_hello   #2   [L3:18] PASS  no_tool                       1658 ms
+[ 79/720] actions_en   #2   [L4:25] PASS  get_actions                   2787 ms
+[ 80/720] see_en       #1   [L3:18] PASS  get_zed_object_labels         1495 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[ 81/720] none_geo     #1   [L3:18] PASS  no_tool                       1410 ms
+[ 82/720] see_en       #2   [L3:18] PASS  get_zed_object_labels         1650 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[ 83/720] nodes_en1    #2   [L4:25] PASS  get_nodes                     2590 ms
+[ 84/720] topics_en    #3   [L3:18] PASS  get_topics                    1457 ms
+[ 85/720] goto_backpack_en #2   [L1:10] FAIL  no_tool                       1155
+ms
+[ 86/720] none_geo     #2   [L4:25] PASS  no_tool                       3049 ms
+[ 87/720] version_en   #2   [L4:25] PASS  detect_ros_version            2719 ms
+[ 88/720] none_hello   #3   [L1:10] PASS  no_tool                       1155 ms
+[ 89/720] goto_person_en #1   [L3:18] PASS  go_to_detected_object         1695 
+ms
+[ 90/720] battery_en1  #1   [L1:10] PASS  get_battery_state             1725 ms
+[ 91/720] goto_person_en #2   [L3:18] PASS  go_to_detected_object         1680 
+ms
+[ 92/720] goto_person_en #3   [L3:18] PASS  go_to_detected_object         1622 
+ms
+[ 93/720] battery_en1  #3    PASS  get_battery_state             3861 ms
+[ 94/720] move_forward_en #1   [L4:25] PASS  move_robot                    3283 
+ms
+[ 95/720] goto_backpack_en #2   [L3:18] PASS  go_to_detected_object         1550
+ms
+[ 96/720] actions_en   #3   [L4:25] PASS  get_actions                   3109 ms
+[ 97/720] goto_person_en #2   [L1:10] PASS  go_to_detected_object         1223 
+ms
+[ 98/720] move_forward_en #1    PASS  move_robot                    4124 ms
+[ 99/720] goto_person_en #4   [L3:18] PASS  go_to_detected_object         1696 
+ms
+[100/720] goto_backpack_en #1   [L4:25] FAIL  no_tool                       2679
+ms
+[101/720] nodes_en2    #1   [L1:10] PASS  get_nodes                     1071 ms
+[102/720] actions_en   #3    PASS  get_actions                   3908 ms
+[103/720] version_en   #3   [L3:18] PASS  detect_ros_version            1367 ms
+[104/720] see_en       #2   [L1:10] PASS  get_zed_object_labels         1079 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[105/720] stop_en1     #1   [L4:25] PASS  stop_robot                    3723 ms
+[106/720] none_geo     #2   [L1:10] PASS  no_tool                        948 ms
+[107/720] move_forward_en #2    PASS  move_robot                    3978 ms
+[108/720] move_left_en #3   [L1:10] PASS  move_robot                    1212 ms
+[109/720] nodes_en1    #5    PASS  get_nodes                     3956 ms
+[110/720] nodes_en1    #2   [L3:18] PASS  get_nodes                     1337 ms
+[111/720] services_en  #1   [L3:18] PASS  get_services                  1489 ms
+[112/720] battery_en2  #1    PASS  get_battery_state             5162 ms
+[113/720] stop_en2     #2   [L4:25] PASS  stop_robot                    3044 ms
+[114/720] goto_backpack_en #3   [L3:18] FAIL  no_tool                       1439
+ms
+[115/720] actions_en   #2   [L1:10] PASS  get_actions                   1128 ms
+[116/720] stop_en2     #2   [L3:18] PASS  stop_robot                    1961 ms
+[117/720] none_joke    #1   [L1:10] PASS  no_tool                        987 ms
+[118/720] stop_en1     #2   [L4:25] PASS  stop_robot                    3893 ms
+[119/720] nodes_en2    #3   [L4:25] PASS  get_nodes                     2832 ms
+[120/720] battery_en1  #2   [L1:10] PASS  get_battery_state             2272 ms
+[121/720] none_joke    #1   [L4:25] PASS  no_tool                       2797 ms
+[122/720] move_forward_en #2   [L1:10] PASS  move_robot                    1417 
+ms
+[123/720] see_en       #3   [L3:18] PASS  get_zed_object_labels         1753 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[124/720] none_joke    #1   [L3:18] PASS  no_tool                       1663 ms
+[125/720] stop_en1     #4   [L1:10] PASS  stop_robot                    1562 ms
+[126/720] goto_backpack_en #4   [L3:18] FAIL  no_tool                       1576
+ms
+[127/720] none_geo     #2   [L3:18] PASS  no_tool                       1413 ms
+[128/720] version_en   #4    PASS  detect_ros_version            3617 ms
+[129/720] stop_en1     #1    PASS  stop_robot                    4091 ms
+[130/720] none_geo     #3   [L4:25] PASS  no_tool                       2710 ms
+[131/720] none_joke    #2   [L1:10] PASS  no_tool                        842 ms
+[132/720] move_forward_en #2   [L4:25] PASS  move_robot                    3402 
+ms
+[133/720] move_left_en #2   [L3:18] PASS  move_robot                    1527 ms
+[134/720] goto_person_en #3   [L1:10] PASS  go_to_detected_object         1174 
+ms
+[135/720] move_forward_en #3    PASS  move_robot                    4128 ms
+[136/720] none_hello   #3   [L3:18] PASS  no_tool                       1335 ms
+[137/720] nodes_en2    #2   [L1:10] PASS  get_nodes                     1104 ms
+[138/720] none_joke    #3   [L1:10] PASS  no_tool                       1301 ms
+[139/720] none_hello   #4   [L1:10] PASS  no_tool                       1062 ms
+[140/720] actions_en   #3   [L1:10] PASS  get_actions                    979 ms
+[141/720] goto_person_en #4   [L1:10] PASS  go_to_detected_object         1474 
+ms
+[142/720] goto_backpack_en #2   [L4:25] FAIL  no_tool                       2965
+ms
+[143/720] nodes_en2    #3   [L1:10] PASS  get_nodes                      933 ms
+[144/720] goto_person_en #1    PASS  go_to_detected_object         4048 ms
+[145/720] battery_en1  #2   [L3:18] PASS  get_battery_state             2474 ms
+[146/720] services_en  #2   [L3:18] PASS  get_services                  1546 ms
+[147/720] none_geo     #3   [L3:18] PASS  no_tool                       1644 ms
+[148/720] see_en       #5   [L4:25] FAIL  no_tool                       2731 ms
+[149/720] battery_en2  #1   [L3:18] PASS  get_battery_state             1740 ms
+[150/720] move_forward_en #4    PASS  move_robot                    3979 ms
+[151/720] none_joke    #2   [L4:25] PASS  no_tool                       2624 ms
+[152/720] services_en  #3   [L3:18] PASS  get_services                  1435 ms
+[153/720] topics_en    #1    PASS  get_topics                    3722 ms
+[154/720] battery_en1  #4    PASS  get_battery_state             5480 ms
+[155/720] see_en       #6   [L4:25] PASS  get_zed_object_labels         3157 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[156/720] services_en  #4   [L4:25] PASS  get_services                  2956 ms
+[157/720] goto_backpack_en #3   [L1:10] FAIL  no_tool                        993
+ms
+[158/720] services_en  #4   [L3:18] PASS  get_services                  1443 ms
+[159/720] none_hello   #1   [L4:25] PASS  no_tool                       2882 ms
+[160/720] move_forward_en #6   [L3:18] PASS  move_robot                    1644 
+ms
+[161/720] move_forward_en #3   [L1:10] PASS  move_robot                    1085 
+ms
+[162/720] none_joke    #2   [L3:18] PASS  no_tool                       1342 ms
+[163/720] battery_en1  #3   [L3:18] PASS  get_battery_state             3138 ms
+[164/720] none_hello   #2    PASS  no_tool                       4016 ms
+[165/720] services_en  #5   [L4:25] PASS  get_services                  3160 ms
+[166/720] move_left_en #3   [L3:18] PASS  move_robot                    1567 ms
+[167/720] battery_en2  #3   [L4:25] PASS  get_battery_state             3445 ms
+[168/720] stop_en1     #2    PASS  stop_robot                    4712 ms
+[169/720] battery_en2  #2   [L1:10] PASS  get_battery_state             1380 ms
+[170/720] services_en  #6   [L4:25] PASS  get_services                  3474 ms
+[171/720] none_joke    #3   [L4:25] PASS  no_tool                       3134 ms
+[172/720] actions_en   #1   [L3:18] PASS  get_actions                   1672 ms
+[173/720] nodes_en1    #2   [L1:10] PASS  get_nodes                     1043 ms
+[174/720] see_en       #4   [L3:18] PASS  get_zed_object_labels         1732 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[175/720] stop_en2     #3   [L3:18] PASS  stop_robot                    2275 ms
+[176/720] stop_en1     #5   [L1:10] PASS  stop_robot                    1487 ms
+[177/720] none_geo     #4   [L3:18] PASS  no_tool                       1551 ms
+[178/720] battery_en2  #3   [L1:10] PASS  get_battery_state             1496 ms
+[179/720] services_en  #4    PASS  get_services                  3998 ms
+[180/720] battery_en1  #4   [L3:18] PASS  get_battery_state             2104 ms
+[181/720] stop_en2     #4   [L3:18] PASS  stop_robot                    2015 ms
+[182/720] see_en       #5   [L3:18] PASS  get_zed_object_labels         1620 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[183/720] move_forward_en #5    PASS  move_robot                    4039 ms
+[184/720] goto_backpack_en #1    FAIL  no_tool                       4196 ms
+[185/720] goto_backpack_en #5   [L3:18] FAIL  no_tool                       1422
+ms
+[186/720] none_joke    #4   [L4:25] PASS  no_tool                       2558 ms
+[187/720] stop_en1     #3   [L4:25] PASS  stop_robot                    3475 ms
+[188/720] none_hello   #3    PASS  no_tool                       4044 ms
+[189/720] topics_en    #3   [L1:10] PASS  get_topics                    1176 ms
+[190/720] battery_en1  #5    PASS  get_battery_state             6087 ms
+[191/720] topics_en    #2    PASS  get_topics                    4059 ms
+[192/720] none_hello   #5   [L1:10] PASS  no_tool                       1059 ms
+[193/720] goto_backpack_en #4   [L1:10] PASS  go_to_detected_object         1493
+ms
+[194/720] move_forward_en #4   [L1:10] PASS  move_robot                    1315 
+ms
+[195/720] goto_backpack_en #2    FAIL  no_tool                       3805 ms
+[196/720] goto_person_en #5   [L3:18] PASS  go_to_detected_object         1572 
+ms
+[197/720] move_left_en #4   [L1:10] PASS  move_robot                    1429 ms
+[198/720] goto_backpack_en #6   [L3:18] PASS  go_to_detected_object         1657
+ms
+[199/720] battery_en1  #3   [L1:10] PASS  get_battery_state             2192 ms
+[200/720] goto_backpack_en #7   [L3:18] PASS  go_to_detected_object         1716
+ms
+[201/720] see_en       #7   [L4:25] PASS  get_zed_object_labels         2982 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[202/720] goto_backpack_en #3    FAIL  no_tool                       3900 ms
+[203/720] goto_backpack_en #3   [L4:25] PASS  go_to_detected_object         3167
+ms
+[204/720] none_hello   #4    PASS  no_tool                       3853 ms
+[205/720] move_left_en #2    PASS  move_robot                    3935 ms
+[206/720] battery_en1  #5   [L3:18] PASS  get_battery_state             1472 ms
+[207/720] see_en       #1    PASS  get_zed_object_labels         3714 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[208/720] stop_en1     #1   [L3:18] PASS  stop_robot                    2006 ms
+[209/720] none_hello   #5    PASS  no_tool                       3874 ms
+[210/720] topics_en    #3    PASS  get_topics                    4145 ms
+[211/720] version_en   #4   [L1:10] PASS  detect_ros_version             994 ms
+[212/720] topics_en    #4   [L1:10] PASS  get_topics                    1163 ms
+[213/720] move_forward_en #5   [L1:10] PASS  move_robot                    1350 
+ms
+[214/720] none_hello   #2   [L4:25] PASS  no_tool                       3222 ms
+[215/720] battery_en1  #2   [L4:25] PASS  get_battery_state             3638 ms
+[216/720] move_forward_en #6   [L1:10] PASS  move_robot                    1205 
+ms
+[217/720] move_left_en #3    PASS  move_robot                    4361 ms
+[218/720] stop_en2     #3   [L1:10] PASS  stop_robot                    1514 ms
+[219/720] none_joke    #4   [L1:10] PASS  no_tool                       1083 ms
+[220/720] services_en  #4   [L1:10] PASS  get_services                  1065 ms
+[221/720] battery_en1  #6   [L3:18] PASS  get_battery_state             2086 ms
+[222/720] battery_en1  #3   [L4:25] PASS  get_battery_state             3491 ms
+[223/720] none_joke    #1    PASS  no_tool                       4080 ms
+[224/720] move_forward_en #3   [L4:25] PASS  move_robot                    3185 
+ms
+[225/720] version_en   #3   [L4:25] PASS  detect_ros_version            3375 ms
+[226/720] none_geo     #1    PASS  no_tool                       4344 ms
+[227/720] battery_en2  #2    PASS  get_battery_state             4508 ms
+[228/720] topics_en    #5   [L1:10] PASS  get_topics                    1069 ms
+[229/720] battery_en2  #3    PASS  get_battery_state             5007 ms
+[230/720] battery_en1  #7   [L3:18] PASS  get_battery_state             1979 ms
+[231/720] move_left_en #4   [L3:18] PASS  move_robot                    1879 ms
+[232/720] battery_en1  #4   [L1:10] PASS  get_battery_state             1175 ms
+[233/720] goto_backpack_en #4   [L4:25] FAIL  no_tool                       2967
+ms
+[234/720] nodes_en1    #3   [L1:10] PASS  get_nodes                     1144 ms
+[235/720] nodes_en1    #3   [L4:25] PASS  get_nodes                     3064 ms
+[236/720] services_en  #5    PASS  get_services                  3801 ms
+[237/720] goto_backpack_en #4    FAIL  no_tool                       4153 ms
+[238/720] battery_en2  #4   [L4:25] PASS  get_battery_state             3156 ms
+[239/720] topics_en    #4    PASS  get_topics                    4654 ms
+[240/720] services_en  #6    PASS  get_services                  4066 ms
+[241/720] none_geo     #4   [L4:25] PASS  no_tool                       2892 ms
+[242/720] battery_en1  #6    PASS  get_battery_state             5143 ms
+[243/720] topics_en    #4   [L3:18] PASS  get_topics                    1580 ms
+[244/720] stop_en2     #5   [L3:18] PASS  stop_robot                    1838 ms
+[245/720] none_joke    #2    PASS  no_tool                       4161 ms
+[246/720] nodes_en1    #4   [L4:25] PASS  get_nodes                     3004 ms
+[247/720] see_en       #2    PASS  get_zed_object_labels         4336 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[248/720] nodes_en2    #2    PASS  get_nodes                     4160 ms
+[249/720] goto_person_en #2    PASS  go_to_detected_object         4217 ms
+[250/720] nodes_en2    #1   [L3:18] PASS  get_nodes                     1611 ms
+[251/720] version_en   #5    PASS  detect_ros_version            4164 ms
+[252/720] battery_en2  #4   [L1:10] PASS  get_battery_state             2277 ms
+[253/720] none_joke    #3    PASS  no_tool                       4391 ms
+[254/720] services_en  #7    PASS  get_services                  4357 ms
+[255/720] move_left_en #5   [L1:10] PASS  move_robot                    1445 ms
+[256/720] topics_en    #1   [L4:25] PASS  get_topics                    3301 ms
+[257/720] none_joke    #5   [L1:10] PASS  no_tool                        953 ms
+[258/720] topics_en    #5    PASS  get_topics                    4449 ms
+[259/720] see_en       #3    PASS  get_zed_object_labels         4472 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[260/720] none_geo     #2    PASS  no_tool                       4016 ms
+[261/720] goto_backpack_en #5    FAIL  no_tool                       4429 ms
+[262/720] stop_en1     #2   [L3:18] PASS  stop_robot                    1830 ms
+[263/720] goto_person_en #6   [L3:18] PASS  go_to_detected_object         1754 
+ms
+[264/720] see_en       #6   [L3:18] PASS  get_zed_object_labels         1610 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[265/720] topics_en    #6    PASS  get_topics                    4109 ms
+[266/720] nodes_en2    #4   [L4:25] PASS  get_nodes                     2875 ms
+[267/720] actions_en   #4   [L4:25] PASS  get_actions                   3359 ms
+[268/720] nodes_en1    #5   [L4:25] PASS  get_nodes                     3502 ms
+[269/720] nodes_en2    #2   [L3:18] PASS  get_nodes                     1652 ms
+[270/720] actions_en   #4    PASS  get_actions                   4503 ms
+[271/720] stop_en2     #3   [L4:25] PASS  stop_robot                    3435 ms
+[272/720] none_joke    #4    PASS  no_tool                       3943 ms
+[273/720] topics_en    #2   [L4:25] PASS  get_topics                    2777 ms
+[274/720] topics_en    #5   [L3:18] PASS  get_topics                    1416 ms
+[275/720] none_geo     #3    PASS  no_tool                       4092 ms
+[276/720] nodes_en2    #5   [L4:25] PASS  get_nodes                     3171 ms
+[277/720] move_left_en #5   [L3:18] PASS  move_robot                    1740 ms
+[278/720] battery_en1  #5   [L1:10] PASS  get_battery_state             1872 ms
+[279/720] see_en       #3   [L1:10] PASS  get_zed_object_labels         1187 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[280/720] stop_en2     #4   [L1:10] PASS  stop_robot                    1745 ms
+[281/720] none_hello   #3   [L4:25] PASS  no_tool                       3023 ms
+[282/720] nodes_en1    #6   [L4:25] PASS  get_nodes                     3396 ms
+[283/720] battery_en1  #4   [L4:25] PASS  get_battery_state             5585 ms
+[284/720] battery_en1  #5   [L4:25] PASS  get_battery_state             4107 ms
+[285/720] move_left_en #2   [L4:25] PASS  move_robot                    3395 ms
+[286/720] stop_en1     #3    PASS  stop_robot                    4722 ms
+[287/720] nodes_en1    #6    PASS  get_nodes                     4173 ms
+[288/720] battery_en1  #6   [L4:25] PASS  get_battery_state             3087 ms
+[289/720] goto_person_en #7   [L3:18] PASS  go_to_detected_object         1756 
+ms
+[290/720] move_left_en #4    PASS  move_robot                    4410 ms
+[291/720] goto_person_en #3    PASS  go_to_detected_object         4391 ms
+[292/720] none_joke    #3   [L3:18] PASS  no_tool                       1355 ms
+[293/720] topics_en    #6   [L3:18] PASS  get_topics                    1579 ms
+[294/720] move_left_en #5    PASS  move_robot                    4050 ms
+[295/720] see_en       #4    PASS  get_zed_object_labels         4064 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[296/720] version_en   #4   [L3:18] PASS  detect_ros_version            1816 ms
+[297/720] goto_person_en #4    PASS  go_to_detected_object         4417 ms
+[298/720] stop_en2     #5   [L1:10] PASS  stop_robot                    1497 ms
+[299/720] none_geo     #5   [L4:25] PASS  no_tool                       3054 ms
+[300/720] goto_person_en #3   [L4:25] PASS  go_to_detected_object         3430 
+ms
+[301/720] services_en  #5   [L3:18] PASS  get_services                  1734 ms
+[302/720] stop_en2     #1    PASS  stop_robot                    4493 ms
+[303/720] stop_en2     #6   [L3:18] PASS  stop_robot                    2037 ms
+[304/720] see_en       #7   [L3:18] PASS  get_zed_object_labels         1556 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[305/720] see_en       #5    PASS  get_zed_object_labels         4306 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[306/720] none_geo     #5   [L3:18] PASS  no_tool                       1371 ms
+[307/720] none_geo     #4    PASS  no_tool                       4483 ms
+[308/720] stop_en1     #3   [L3:18] PASS  stop_robot                    2048 ms
+[309/720] nodes_en2    #3   [L3:18] PASS  get_nodes                     1579 ms
+[310/720] nodes_en2    #6   [L4:25] PASS  get_nodes                     2995 ms
+[311/720] move_left_en #3   [L4:25] PASS  move_robot                    3134 ms
+[312/720] nodes_en1    #3   [L3:18] PASS  get_nodes                     1521 ms
+[313/720] services_en  #5   [L1:10] PASS  get_services                  1205 ms
+[314/720] stop_en2     #6   [L1:10] PASS  stop_robot                    1491 ms
+[315/720] battery_en2  #5   [L4:25] PASS  get_battery_state             3825 ms
+[316/720] actions_en   #4   [L1:10] PASS  get_actions                   1018 ms
+[317/720] goto_backpack_en #6    FAIL  no_tool                       4457 ms
+[318/720] actions_en   #5   [L1:10] PASS  get_actions                   1240 ms
+[319/720] nodes_en1    #7   [L4:25] PASS  get_nodes                     3288 ms
+[320/720] stop_en1     #4   [L3:18] PASS  stop_robot                    2250 ms
+[321/720] goto_person_en #5   [L1:10] PASS  go_to_detected_object         1424 
+ms
+[322/720] actions_en   #5   [L4:25] PASS  get_actions                   3076 ms
+[323/720] version_en   #4   [L4:25] PASS  detect_ros_version            3372 ms
+[324/720] move_left_en #6    PASS  move_robot                    4409 ms
+[325/720] stop_en2     #4   [L4:25] PASS  stop_robot                    3908 ms
+[326/720] services_en  #6   [L3:18] PASS  get_services                  1659 ms
+[327/720] see_en       #8   [L3:18] PASS  get_zed_object_labels         1695 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[328/720] battery_en1  #7   [L4:25] PASS  get_battery_state             3712 ms
+[329/720] none_hello   #4   [L4:25] PASS  no_tool                       3087 ms
+[330/720] battery_en1  #7    PASS  get_battery_state             5457 ms
+[331/720] none_geo     #3   [L1:10] PASS  no_tool                       1002 ms
+[332/720] none_geo     #5    PASS  no_tool                       4429 ms
+[333/720] battery_en2  #2   [L3:18] PASS  get_battery_state             2467 ms
+[334/720] battery_en2  #3   [L3:18] PASS  get_battery_state             1980 ms
+[335/720] stop_en1     #4   [L4:25] PASS  stop_robot                    3477 ms
+[336/720] none_geo     #6    PASS  no_tool                       4306 ms
+[337/720] battery_en1  #6   [L1:10] PASS  get_battery_state             2579 ms
+[338/720] stop_en2     #5   [L4:25] PASS  stop_robot                    3536 ms
+[339/720] goto_person_en #5    PASS  go_to_detected_object         3949 ms
+[340/720] none_joke    #6   [L1:10] PASS  no_tool                        977 ms
+[341/720] nodes_en2    #4   [L3:18] PASS  get_nodes                     1818 ms
+[342/720] none_hello   #5   [L4:25] PASS  no_tool                       3150 ms
+[343/720] services_en  #6   [L1:10] PASS  get_services                  1011 ms
+[344/720] goto_person_en #8   [L3:18] PASS  go_to_detected_object         1665 
+ms
+[345/720] nodes_en1    #8   [L4:25] PASS  get_nodes                     2904 ms
+[346/720] none_joke    #5   [L4:25] PASS  no_tool                       3133 ms
+[347/720] nodes_en2    #4   [L1:10] PASS  get_nodes                     1225 ms
+[348/720] version_en   #6    PASS  detect_ros_version            4218 ms
+[349/720] move_forward_en #6    PASS  move_robot                    4441 ms
+[350/720] actions_en   #6   [L4:25] PASS  get_actions                   2775 ms
+[351/720] none_hello   #6    PASS  no_tool                       3829 ms
+[352/720] version_en   #7    FAIL  no_tool                       4538 ms
+[353/720] goto_backpack_en #5   [L4:25] FAIL  no_tool                       2810
+ms
+[354/720] nodes_en2    #5   [L3:18] PASS  get_nodes                     1802 ms
+[355/720] move_forward_en #7    PASS  move_robot                    4747 ms
+[356/720] version_en   #5   [L1:10] FAIL  no_tool                       1031 ms
+[357/720] stop_en2     #2    PASS  stop_robot                    5166 ms
+[358/720] see_en       #4   [L1:10] PASS  get_zed_object_labels         1004 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[359/720] goto_person_en #6   [L1:10] PASS  go_to_detected_object         1203 
+ms
+[360/720] topics_en    #3   [L4:25] PASS  get_topics                    3077 ms
+[361/720] nodes_en2    #7   [L4:25] PASS  get_nodes                     2857 ms
+[362/720] nodes_en1    #4   [L1:10] PASS  get_nodes                     1099 ms
+[363/720] none_hello   #6   [L4:25] PASS  no_tool                       3166 ms
+[364/720] none_joke    #5    PASS  no_tool                       4486 ms
+[365/720] actions_en   #6   [L1:10] PASS  get_actions                    945 ms
+[366/720] none_joke    #6    PASS  no_tool                       4294 ms
+[367/720] none_geo     #4   [L1:10] PASS  no_tool                       1071 ms
+[368/720] none_geo     #5   [L1:10] PASS  no_tool                       1033 ms
+[369/720] none_geo     #6   [L4:25] PASS  no_tool                       3073 ms
+[370/720] see_en       #5   [L1:10] PASS  get_zed_object_labels         1176 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[371/720] move_left_en #7    PASS  move_robot                    4584 ms
+[372/720] topics_en    #6   [L1:10] PASS  get_topics                    1054 ms
+[373/720] actions_en   #5    PASS  get_actions                   4450 ms
+[374/720] move_forward_en #7   [L3:18] PASS  move_robot                    1634 
+ms
+[375/720] nodes_en1    #4   [L3:18] PASS  get_nodes                     1702 ms
+[376/720] stop_en1     #6   [L1:10] PASS  stop_robot                    1609 ms
+[377/720] version_en   #8    PASS  detect_ros_version            4034 ms
+[378/720] goto_backpack_en #8   [L3:18] FAIL  no_tool                       1433
+ms
+[379/720] nodes_en1    #5   [L3:18] PASS  get_nodes                     1493 ms
+[380/720] actions_en   #2   [L3:18] PASS  get_actions                   1724 ms
+[381/720] stop_en2     #3    PASS  stop_robot                    4671 ms
+[382/720] battery_en1  #8   [L3:18] PASS  get_battery_state             1504 ms
+[383/720] version_en   #5   [L3:18] PASS  detect_ros_version            1646 ms
+[384/720] topics_en    #4   [L4:25] PASS  get_topics                    2776 ms
+[385/720] stop_en1     #5   [L4:25] PASS  stop_robot                    3253 ms
+[386/720] none_hello   #4   [L3:18] PASS  no_tool                       1651 ms
+[387/720] battery_en2  #6   [L4:25] PASS  get_battery_state             3333 ms
+[388/720] stop_en2     #6   [L4:25] PASS  stop_robot                    3416 ms
+[389/720] nodes_en2    #8   [L4:25] PASS  get_nodes                     3023 ms
+[390/720] services_en  #7   [L4:25] PASS  get_services                  2862 ms
+[391/720] move_forward_en #4   [L4:25] PASS  move_robot                    3009 
+ms
+[392/720] topics_en    #7   [L3:18] PASS  get_topics                    1323 ms
+[393/720] goto_person_en #4   [L4:25] PASS  go_to_detected_object         3610 
+ms
+[394/720] stop_en1     #5   [L3:18] PASS  stop_robot                    2029 ms
+[395/720] stop_en2     #7   [L4:25] PASS  stop_robot                    3674 ms
+[396/720] none_joke    #4   [L3:18] PASS  no_tool                       1546 ms
+[397/720] stop_en1     #7   [L1:10] PASS  stop_robot                    1381 ms
+[398/720] nodes_en2    #5   [L1:10] PASS  get_nodes                     1057 ms
+[399/720] nodes_en2    #6   [L1:10] PASS  get_nodes                     1032 ms
+[400/720] topics_en    #7   [L1:10] PASS  get_topics                     910 ms
+[401/720] none_joke    #7    PASS  no_tool                       4323 ms
+[402/720] see_en       #6   [L1:10] PASS  get_zed_object_labels         1136 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[403/720] battery_en1  #7   [L1:10] PASS  get_battery_state             2290 ms
+[404/720] none_geo     #6   [L1:10] PASS  no_tool                       1056 ms
+[405/720] none_hello   #5   [L3:18] PASS  no_tool                       1821 ms
+[406/720] version_en   #5   [L4:25] PASS  detect_ros_version            2990 ms
+[407/720] topics_en    #7    PASS  get_topics                    3967 ms
+[408/720] none_hello   #6   [L3:18] PASS  no_tool                       1600 ms
+[409/720] battery_en2  #5   [L1:10] PASS  get_battery_state             2283 ms
+[410/720] move_left_en #6   [L1:10] PASS  move_robot                    1350 ms
+[411/720] topics_en    #8    PASS  get_topics                    4158 ms
+[412/720] actions_en   #7   [L4:25] PASS  get_actions                   3068 ms
+[413/720] actions_en   #8   [L4:25] PASS  get_actions                   2898 ms
+[414/720] battery_en1  #9   [L3:18] PASS  get_battery_state             2691 ms
+[415/720] version_en   #6   [L1:10] PASS  detect_ros_version            1065 ms
+[416/720] nodes_en1    #5   [L1:10] PASS  get_nodes                     1148 ms
+[417/720] version_en   #6   [L4:25] PASS  detect_ros_version            2979 ms
+[418/720] version_en   #6   [L3:18] FAIL  no_tool                       1436 ms
+[419/720] nodes_en2    #6   [L3:18] PASS  get_nodes                     1402 ms
+[420/720] battery_en2  #4   [L3:18] PASS  get_battery_state             3428 ms
+[421/720] battery_en1  #8   [L1:10] PASS  get_battery_state             1818 ms
+[422/720] services_en  #8    PASS  get_services                  4144 ms
+[423/720] none_geo     #6   [L3:18] PASS  no_tool                       1575 ms
+[424/720] none_joke    #8    PASS  no_tool                       4170 ms
+[425/720] none_hello   #6   [L1:10] PASS  no_tool                        981 ms
+[426/720] none_hello   #7    PASS  no_tool                       4123 ms
+[427/720] battery_en2  #4    PASS  get_battery_state             4175 ms
+[428/720] move_left_en #6   [L3:18] PASS  move_robot                    1813 ms
+[429/720] battery_en2  #6   [L1:10] PASS  get_battery_state             1987 ms
+[430/720] none_joke    #9    PASS  no_tool                       4347 ms
+[431/720] battery_en1  #9   [L1:10] PASS  get_battery_state             1756 ms
+[432/720] move_left_en #7   [L3:18] PASS  move_robot                    1728 ms
+[433/720] stop_en2     #8   [L4:25] PASS  stop_robot                    3434 ms
+[434/720] none_joke    #5   [L3:18] PASS  no_tool                       1331 ms
+[435/720] goto_backpack_en #6   [L4:25] FAIL  no_tool                       2909
+ms
+[436/720] goto_person_en #5   [L4:25] PASS  go_to_detected_object         2982 
+ms
+[437/720] stop_en1     #6   [L4:25] PASS  stop_robot                    3656 ms
+[438/720] nodes_en1    #7    PASS  get_nodes                     4285 ms
+[439/720] goto_person_en #6   [L4:25] PASS  go_to_detected_object         3428 
+ms
+[440/720] stop_en1     #8   [L1:10] PASS  stop_robot                    1436 ms
+[441/720] move_left_en #8    PASS  move_robot                    4454 ms
+[442/720] none_joke    #7   [L1:10] PASS  no_tool                       1027 ms
+[443/720] services_en  #7   [L3:18] PASS  get_services                  1446 ms
+[444/720] none_joke    #6   [L3:18] PASS  no_tool                       1617 ms
+[445/720] move_forward_en #5   [L4:25] PASS  move_robot                    3390 
+ms
+[446/720] topics_en    #8   [L1:10] PASS  get_topics                    1272 ms
+[447/720] battery_en2  #7   [L1:10] PASS  get_battery_state             1243 ms
+[448/720] nodes_en1    #9   [L4:25] PASS  get_nodes                     3157 ms
+[449/720] stop_en1     #7   [L4:25] PASS  stop_robot                    3504 ms
+[450/720] actions_en   #7   [L1:10] PASS  get_actions                    961 ms
+[451/720] goto_backpack_en #7    FAIL  no_tool                       4121 ms
+[452/720] stop_en1     #6   [L3:18] PASS  stop_robot                    1906 ms
+[453/720] goto_backpack_en #5   [L1:10] FAIL  no_tool                       1074
+ms
+[454/720] move_left_en #4   [L4:25] PASS  move_robot                    3094 ms
+[455/720] battery_en1  #8   [L4:25] PASS  get_battery_state             2810 ms
+[456/720] move_left_en #5   [L4:25] PASS  move_robot                    2948 ms
+[457/720] battery_en2  #7   [L4:25] PASS  get_battery_state             3153 ms
+[458/720] none_geo     #7    PASS  no_tool                       4526 ms
+[459/720] nodes_en2    #7   [L1:10] PASS  get_nodes                     1073 ms
+[460/720] battery_en1  #10  [L3:18] PASS  get_battery_state             1723 ms
+[461/720] battery_en2  #8   [L4:25] PASS  get_battery_state             4114 ms
+[462/720] none_hello   #7   [L1:10] PASS  no_tool                        995 ms
+[463/720] none_joke    #8   [L1:10] PASS  no_tool                        991 ms
+[464/720] see_en       #9   [L3:18] PASS  get_zed_object_labels         1647 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[465/720] nodes_en1    #6   [L1:10] PASS  get_nodes                     1125 ms
+[466/720] see_en       #6    PASS  get_zed_object_labels         4180 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[467/720] version_en   #7   [L4:25] PASS  detect_ros_version            2814 ms
+[468/720] nodes_en2    #9   [L4:25] PASS  get_nodes                     3022 ms
+[469/720] move_forward_en #8   [L3:18] PASS  move_robot                    2009 
+ms
+[470/720] none_joke    #6   [L4:25] PASS  no_tool                       2993 ms
+[471/720] stop_en1     #8   [L4:25] PASS  stop_robot                    3223 ms
+[472/720] move_forward_en #8    PASS  move_robot                    3879 ms
+[473/720] version_en   #9    PASS  detect_ros_version            3739 ms
+[474/720] goto_backpack_en #9   [L3:18] PASS  go_to_detected_object         2044
+ms
+[475/720] stop_en2     #9   [L4:25] PASS  stop_robot                    3775 ms
+[476/720] none_joke    #7   [L4:25] PASS  no_tool                       3202 ms
+[477/720] goto_person_en #6    PASS  go_to_detected_object         4241 ms
+[478/720] move_left_en #7   [L1:10] PASS  move_robot                    1300 ms
+[479/720] services_en  #7   [L1:10] PASS  get_services                  1212 ms
+[480/720] actions_en   #3   [L3:18] PASS  get_actions                   1655 ms
+[481/720] battery_en2  #5    PASS  get_battery_state             4712 ms
+[482/720] nodes_en2    #3    PASS  get_nodes                     3994 ms
+[483/720] move_left_en #6   [L4:25] PASS  move_robot                    3359 ms
+[484/720] none_hello   #7   [L3:18] PASS  no_tool                       1407 ms
+[485/720] services_en  #8   [L4:25] PASS  get_services                  3168 ms
+[486/720] services_en  #8   [L3:18] PASS  get_services                  1664 ms
+[487/720] none_hello   #7   [L4:25] PASS  no_tool                       2865 ms
+[488/720] none_geo     #7   [L3:18] PASS  no_tool                       1406 ms
+[489/720] nodes_en2    #4    PASS  get_nodes                     3863 ms
+[490/720] nodes_en2    #7   [L3:18] PASS  get_nodes                     1477 ms
+[491/720] battery_en1  #8    PASS  get_battery_state             4990 ms
+[492/720] services_en  #9   [L3:18] PASS  get_services                  1635 ms
+[493/720] goto_person_en #7   [L4:25] PASS  go_to_detected_object         3341 
+ms
+[494/720] stop_en2     #7   [L3:18] PASS  stop_robot                    2098 ms
+[495/720] none_joke    #7   [L3:18] PASS  no_tool                       1570 ms
+[496/720] goto_person_en #8   [L4:25] PASS  go_to_detected_object         3223 
+ms
+[497/720] topics_en    #5   [L4:25] PASS  get_topics                    3009 ms
+[498/720] move_forward_en #9    PASS  move_robot                    4179 ms
+[499/720] actions_en   #4   [L3:18] PASS  get_actions                   1471 ms
+[500/720] version_en   #7   [L3:18] FAIL  no_tool                       1355 ms
+[501/720] stop_en2     #7   [L1:10] PASS  stop_robot                    1426 ms
+[502/720] actions_en   #6    PASS  get_actions                   4494 ms
+[503/720] goto_person_en #7   [L1:10] PASS  go_to_detected_object         1296 
+ms
+[504/720] none_geo     #7   [L1:10] PASS  no_tool                       1000 ms
+[505/720] none_geo     #8   [L3:18] PASS  no_tool                       1482 ms
+[506/720] goto_backpack_en #6   [L1:10] PASS  go_to_detected_object         1397
+ms
+[507/720] move_forward_en #9   [L3:18] PASS  move_robot                    1745 
+ms
+[508/720] topics_en    #9   [L1:10] PASS  get_topics                    1181 ms
+[509/720] none_geo     #8    PASS  no_tool                       4412 ms
+[510/720] move_forward_en #10   PASS  move_robot                    4083 ms
+[511/720] none_hello   #8   [L4:25] PASS  no_tool                       2682 ms
+[512/720] battery_en2  #9   [L4:25] PASS  get_battery_state             2871 ms
+[513/720] none_joke    #8   [L4:25] PASS  no_tool                       2906 ms
+[514/720] none_hello   #8    PASS  no_tool                       3767 ms
+[515/720] move_left_en #8   [L1:10] PASS  move_robot                    1160 ms
+[516/720] actions_en   #7    PASS  get_actions                   3971 ms
+[517/720] stop_en1     #4    PASS  stop_robot                    4400 ms
+[518/720] topics_en    #6   [L4:25] PASS  get_topics                    2834 ms
+[519/720] move_left_en #7   [L4:25] PASS  move_robot                    3387 ms
+[520/720] battery_en2  #5   [L3:18] PASS  get_battery_state             2073 ms
+[521/720] move_left_en #9   [L1:10] PASS  move_robot                    1359 ms
+[522/720] stop_en1     #7   [L3:18] PASS  stop_robot                    2160 ms
+[523/720] actions_en   #8    PASS  get_actions                   4984 ms
+[524/720] battery_en2  #6    PASS  get_battery_state             5973 ms
+[525/720] goto_person_en #8   [L1:10] PASS  go_to_detected_object         1167 
+ms
+[526/720] stop_en1     #9   [L4:25] PASS  stop_robot                    3464 ms
+[527/720] nodes_en1    #7   [L1:10] PASS  get_nodes                     1176 ms
+[528/720] none_hello   #8   [L1:10] PASS  no_tool                        890 ms
+[529/720] none_geo     #7   [L4:25] PASS  no_tool                       3241 ms
+[530/720] services_en  #9   [L4:25] PASS  get_services                  3180 ms
+[531/720] battery_en2  #7    PASS  get_battery_state             4839 ms
+[532/720] move_left_en #8   [L3:18] PASS  move_robot                    1673 ms
+[533/720] stop_en2     #4    PASS  stop_robot                    4654 ms
+[534/720] battery_en1  #9   [L4:25] PASS  get_battery_state             4029 ms
+[535/720] move_forward_en #6   [L4:25] PASS  move_robot                    3105 
+ms
+[536/720] nodes_en1    #8   [L1:10] PASS  get_nodes                     1081 ms
+[537/720] none_geo     #8   [L1:10] PASS  no_tool                       1074 ms
+[538/720] goto_backpack_en #7   [L4:25] FAIL  no_tool                       2897
+ms
+[539/720] move_forward_en #7   [L1:10] PASS  move_robot                    1096 
+ms
+[540/720] none_joke    #10   PASS  no_tool                       4425 ms
+[541/720] none_geo     #9   [L3:18] PASS  no_tool                       1625 ms
+[542/720] none_joke    #9   [L1:10] PASS  no_tool                       1082 ms
+[543/720] none_joke    #10  [L1:10] PASS  no_tool                       1150 ms
+[544/720] battery_en1  #10  [L1:10] PASS  get_battery_state             1504 ms
+[545/720] stop_en1     #5    PASS  stop_robot                    5104 ms
+[546/720] none_geo     #9   [L1:10] PASS  no_tool                        997 ms
+[547/720] move_forward_en #7   [L4:25] PASS  move_robot                    3206 
+ms
+[548/720] topics_en    #7   [L4:25] PASS  get_topics                    3254 ms
+[549/720] nodes_en2    #5    PASS  get_nodes                     4120 ms
+[550/720] nodes_en2    #8   [L3:18] PASS  get_nodes                     1296 ms
+[551/720] services_en  #9    PASS  get_services                  4486 ms
+[552/720] stop_en2     #5    PASS  stop_robot                    4641 ms
+[553/720] actions_en   #8   [L1:10] PASS  get_actions                   1008 ms
+[554/720] stop_en2     #10  [L4:25] PASS  stop_robot                    3772 ms
+[555/720] none_hello   #9   [L4:25] PASS  no_tool                       2719 ms
+[556/720] nodes_en2    #6    PASS  get_nodes                     3860 ms
+[557/720] topics_en    #8   [L3:18] PASS  get_topics                    1589 ms
+[558/720] goto_person_en #9   [L4:25] PASS  go_to_detected_object         3120 
+ms
+[559/720] none_geo     #10  [L3:18] PASS  no_tool                       1990 ms
+[560/720] stop_en2     #6    PASS  stop_robot                    4616 ms
+[561/720] see_en       #7   [L1:10] PASS  get_zed_object_labels         1186 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[562/720] actions_en   #5   [L3:18] PASS  get_actions                   1710 ms
+[563/720] see_en       #8   [L1:10] PASS  get_zed_object_labels         1122 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[564/720] goto_person_en #7    PASS  go_to_detected_object         4698 ms
+[565/720] goto_backpack_en #8    FAIL  no_tool                       4353 ms
+[566/720] see_en       #8   [L4:25] PASS  get_zed_object_labels         3340 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[567/720] nodes_en1    #8    PASS  get_nodes                     4164 ms
+[568/720] nodes_en2    #8   [L1:10] PASS  get_nodes                     1035 ms
+[569/720] battery_en2  #8   [L1:10] PASS  get_battery_state             1553 ms
+[570/720] services_en  #10  [L3:18] PASS  get_services                  1486 ms
+[571/720] move_left_en #8   [L4:25] PASS  move_robot                    3401 ms
+[572/720] move_forward_en #8   [L1:10] PASS  move_robot                    1512 
+ms
+[573/720] topics_en    #9   [L3:18] PASS  get_topics                    1721 ms
+[574/720] nodes_en1    #6   [L3:18] PASS  get_nodes                     1499 ms
+[575/720] nodes_en2    #9   [L1:10] PASS  get_nodes                     1138 ms
+[576/720] services_en  #8   [L1:10] PASS  get_services                  1214 ms
+[577/720] battery_en2  #8    PASS  get_battery_state             5544 ms
+[578/720] nodes_en1    #10  [L4:25] PASS  get_nodes                     3201 ms
+[579/720] move_left_en #9    PASS  move_robot                    4573 ms
+[580/720] see_en       #7    FAIL  no_tool                       4054 ms
+[581/720] move_forward_en #9   [L1:10] PASS  move_robot                    1377 
+ms
+[582/720] goto_backpack_en #9    FAIL  no_tool                       4408 ms
+[583/720] stop_en2     #7    PASS  stop_robot                    4403 ms
+[584/720] nodes_en2    #10  [L1:10] PASS  get_nodes                     1025 ms
+[585/720] none_hello   #9    PASS  no_tool                       4225 ms
+[586/720] topics_en    #9    PASS  get_topics                    4044 ms
+[587/720] actions_en   #9   [L1:10] PASS  get_actions                   1050 ms
+[588/720] actions_en   #6   [L3:18] PASS  get_actions                   1794 ms
+[589/720] version_en   #7   [L1:10] PASS  detect_ros_version            1057 ms
+[590/720] none_hello   #10   PASS  no_tool                       4623 ms
+[591/720] move_left_en #10   PASS  move_robot                    4568 ms
+[592/720] see_en       #9   [L4:25] PASS  get_zed_object_labels         3227 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[593/720] stop_en1     #6    PASS  stop_robot                    4760 ms
+[594/720] none_geo     #10  [L1:10] PASS  no_tool                       1036 ms
+[595/720] nodes_en2    #10  [L4:25] PASS  get_nodes                     3516 ms
+[596/720] actions_en   #7   [L3:18] PASS  get_actions                   1356 ms
+[597/720] stop_en2     #8   [L1:10] PASS  stop_robot                    1399 ms
+[598/720] goto_backpack_en #10  [L3:18] PASS  go_to_detected_object         1616
+ms
+[599/720] nodes_en1    #9   [L1:10] PASS  get_nodes                     1046 ms
+[600/720] battery_en2  #6   [L3:18] PASS  get_battery_state             2136 ms
+[601/720] nodes_en1    #7   [L3:18] PASS  get_nodes                     1596 ms
+[602/720] none_joke    #8   [L3:18] PASS  no_tool                       1362 ms
+[603/720] stop_en1     #7    PASS  stop_robot                    4815 ms
+[604/720] move_left_en #9   [L4:25] PASS  move_robot                    3360 ms
+[605/720] stop_en2     #9   [L1:10] PASS  stop_robot                    1691 ms
+[606/720] none_hello   #8   [L3:18] PASS  no_tool                       1389 ms
+[607/720] goto_person_en #9   [L1:10] PASS  go_to_detected_object         1374 
+ms
+[608/720] topics_en    #8   [L4:25] PASS  get_topics                    3208 ms
+[609/720] version_en   #8   [L4:25] PASS  detect_ros_version            3038 ms
+[610/720] stop_en1     #10  [L4:25] PASS  stop_robot                    3027 ms
+[611/720] stop_en1     #8   [L3:18] PASS  stop_robot                    1960 ms
+[612/720] battery_en1  #9    PASS  get_battery_state             5272 ms
+[613/720] battery_en2  #10  [L4:25] PASS  get_battery_state             7309 ms
+[614/720] battery_en2  #9    PASS  get_battery_state             5611 ms
+[615/720] actions_en   #8   [L3:18] PASS  get_actions                   1912 ms
+[616/720] battery_en2  #7   [L3:18] PASS  get_battery_state             1892 ms
+[617/720] none_geo     #8   [L4:25] PASS  no_tool                       3004 ms
+[618/720] stop_en1     #9   [L3:18] PASS  stop_robot                    1879 ms
+[619/720] none_geo     #9   [L4:25] PASS  no_tool                       2976 ms
+[620/720] actions_en   #9   [L4:25] PASS  get_actions                   2846 ms
+[621/720] stop_en1     #8    PASS  stop_robot                    5154 ms
+[622/720] stop_en2     #8    PASS  stop_robot                    4626 ms
+[623/720] services_en  #9   [L1:10] PASS  get_services                  1088 ms
+[624/720] none_hello   #9   [L1:10] PASS  no_tool                       1000 ms
+[625/720] move_left_en #10  [L1:10] PASS  move_robot                    1246 ms
+[626/720] goto_backpack_en #7   [L1:10] PASS  go_to_detected_object         1600
+ms
+[627/720] see_en       #9   [L1:10] PASS  get_zed_object_labels         1040 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[628/720] move_forward_en #8   [L4:25] PASS  move_robot                    3301 
+ms
+[629/720] version_en   #10   PASS  detect_ros_version            4513 ms
+[630/720] goto_person_en #8    PASS  go_to_detected_object         4729 ms
+[631/720] services_en  #10  [L1:10] PASS  get_services                  1212 ms
+[632/720] nodes_en1    #8   [L3:18] PASS  get_nodes                     1864 ms
+[633/720] nodes_en1    #9   [L3:18] PASS  get_nodes                     1700 ms
+[634/720] topics_en    #10  [L3:18] PASS  get_topics                    1424 ms
+[635/720] stop_en2     #8   [L3:18] PASS  stop_robot                    2115 ms
+[636/720] battery_en2  #8   [L3:18] PASS  get_battery_state             2442 ms
+[637/720] actions_en   #9    PASS  get_actions                   4788 ms
+[638/720] version_en   #8   [L3:18] FAIL  no_tool                       1344 ms
+[639/720] none_geo     #9    PASS  no_tool                       4033 ms
+[640/720] see_en       #8    PASS  get_zed_object_labels         3611 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[641/720] stop_en2     #9    PASS  stop_robot                    4339 ms
+[642/720] goto_backpack_en #8   [L4:25] FAIL  no_tool                       2734
+ms
+[643/720] stop_en2     #9   [L3:18] PASS  stop_robot                    2061 ms
+[644/720] battery_en2  #10   PASS  get_battery_state             4576 ms
+[645/720] stop_en1     #9    PASS  stop_robot                    4631 ms
+[646/720] see_en       #9    PASS  get_zed_object_labels         4137 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[647/720] nodes_en2    #9   [L3:18] PASS  get_nodes                     1479 ms
+[648/720] nodes_en1    #9    PASS  get_nodes                     4233 ms
+[649/720] none_joke    #9   [L3:18] PASS  no_tool                       1439 ms
+[650/720] nodes_en2    #7    PASS  get_nodes                     4720 ms
+[651/720] move_forward_en #10  [L1:10] PASS  move_robot                    1231 
+ms
+[652/720] stop_en2     #10  [L3:18] PASS  stop_robot                    2244 ms
+[653/720] nodes_en2    #8    PASS  get_nodes                     4540 ms
+[654/720] move_forward_en #10  [L3:18] PASS  move_robot                    1854 
+ms
+[655/720] stop_en2     #10  [L1:10] PASS  stop_robot                    1456 ms
+[656/720] version_en   #9   [L4:25] PASS  detect_ros_version            3171 ms
+[657/720] none_joke    #9   [L4:25] PASS  no_tool                       3038 ms
+[658/720] version_en   #9   [L3:18] PASS  detect_ros_version            1676 ms
+[659/720] goto_person_en #10  [L1:10] PASS  go_to_detected_object         1269 
+ms
+[660/720] goto_backpack_en #8   [L1:10] FAIL  no_tool                       1016
+ms
+[661/720] goto_backpack_en #9   [L4:25] PASS  go_to_detected_object         3278
+ms
+[662/720] nodes_en1    #10   PASS  get_nodes                     4109 ms
+[663/720] version_en   #8   [L1:10] FAIL  no_tool                       1307 ms
+[664/720] battery_en2  #9   [L3:18] PASS  get_battery_state             1869 ms
+[665/720] actions_en   #9   [L3:18] PASS  get_actions                   1589 ms
+[666/720] actions_en   #10   PASS  get_actions                   4226 ms
+[667/720] nodes_en1    #10  [L3:18] PASS  get_nodes                     1391 ms
+[668/720] battery_en2  #9   [L1:10] PASS  get_battery_state             2709 ms
+[669/720] none_hello   #9   [L3:18] PASS  no_tool                       1661 ms
+[670/720] battery_en2  #10  [L3:18] PASS  get_battery_state             2137 ms
+[671/720] none_joke    #10  [L3:18] PASS  no_tool                       1566 ms
+[672/720] version_en   #10  [L4:25] PASS  detect_ros_version            3192 ms
+[673/720] goto_person_en #9    PASS  go_to_detected_object         4704 ms
+[674/720] topics_en    #10  [L1:10] PASS  get_topics                    1111 ms
+[675/720] stop_en1     #10   PASS  stop_robot                    4858 ms
+[676/720] actions_en   #10  [L4:25] PASS  get_actions                   3026 ms
+[677/720] goto_backpack_en #9   [L1:10] PASS  go_to_detected_object         1271
+ms
+[678/720] nodes_en1    #10  [L1:10] PASS  get_nodes                      963 ms
+[679/720] nodes_en2    #9    PASS  get_nodes                     4144 ms
+[680/720] battery_en2  #10  [L1:10] PASS  get_battery_state             1806 ms
+[681/720] goto_person_en #9   [L3:18] PASS  go_to_detected_object         1834 
+ms
+[682/720] none_geo     #10  [L4:25] PASS  no_tool                       3085 ms
+[683/720] goto_backpack_en #10  [L4:25] FAIL  no_tool                       2689
+ms
+[684/720] none_geo     #10   PASS  no_tool                       4172 ms
+[685/720] nodes_en2    #10   PASS  get_nodes                     4178 ms
+[686/720] nodes_en2    #10  [L3:18] PASS  get_nodes                     1472 ms
+[687/720] stop_en2     #10   PASS  stop_robot                    4700 ms
+[688/720] goto_person_en #10   PASS  go_to_detected_object         4692 ms
+[689/720] version_en   #10  [L3:18] PASS  detect_ros_version            1399 ms
+[690/720] goto_person_en #10  [L4:25] PASS  go_to_detected_object         3035 
+ms
+[691/720] topics_en    #9   [L4:25] PASS  get_topics                    3192 ms
+[692/720] stop_en1     #9   [L1:10] PASS  stop_robot                    1578 ms
+[693/720] services_en  #10   PASS  get_services                  4527 ms
+[694/720] move_forward_en #9   [L4:25] PASS  move_robot                    3321 
+ms
+[695/720] none_hello   #10  [L3:18] PASS  no_tool                       1669 ms
+[696/720] see_en       #10  [L1:10] PASS  get_zed_object_labels         1021 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[697/720] stop_en1     #10  [L1:10] PASS  stop_robot                    1530 ms
+[698/720] move_left_en #9   [L3:18] PASS  move_robot                    2138 ms
+[699/720] none_hello   #10  [L1:10] PASS  no_tool                       1029 ms
+[700/720] see_en       #10   PASS  get_zed_object_labels         4329 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[701/720] topics_en    #10   PASS  get_topics                    4426 ms
+[702/720] see_en       #10  [L3:18] PASS  get_zed_object_labels         1466 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[703/720] goto_backpack_en #10   FAIL  no_tool                       4216 ms
+[704/720] goto_backpack_en #10  [L1:10] FAIL  no_tool                       1114
+ms
+[705/720] version_en   #9   [L1:10] PASS  detect_ros_version            1033 ms
+[706/720] stop_en1     #10  [L3:18] PASS  stop_robot                    2037 ms
+[707/720] version_en   #10  [L1:10] PASS  detect_ros_version             992 ms
+[708/720] none_hello   #10  [L4:25] PASS  no_tool                       3202 ms
+[709/720] actions_en   #10  [L3:18] PASS  get_actions                   1497 ms
+[710/720] battery_en1  #10   PASS  get_battery_state             5451 ms
+[711/720] topics_en    #10  [L4:25] PASS  get_topics                    2808 ms
+[712/720] move_forward_en #10  [L4:25] PASS  move_robot                    2998 
+ms
+[713/720] move_left_en #10  [L3:18] PASS  move_robot                    1727 ms
+[714/720] battery_en1  #10  [L4:25] PASS  get_battery_state             3141 ms
+[715/720] move_left_en #10  [L4:25] PASS  move_robot                    2825 ms
+[716/720] none_joke    #10  [L4:25] PASS  no_tool                       2706 ms
+[717/720] goto_person_en #10  [L3:18] PASS  go_to_detected_object         1814 
+ms
+[718/720] actions_en   #10  [L1:10] PASS  get_actions                   1235 ms
+[719/720] see_en       #10  [L4:25] PASS  get_zed_object_labels         3333 ms 
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[720/720] services_en  #10  [L4:25] PASS  get_services                  3216 ms
+L3:18        pass 172/180 (96%)  latency mean 2040 ms, median 1655 ms
+L1:10        pass 170/180 (94%)  latency mean 1257 ms, median 1160 ms
+L4:25        pass 170/180 (94%)  latency mean 3179 ms, median 3109 ms
+all:36       pass 167/180 (93%)  latency mean 4350 ms, median 4294 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_d1-3b/ext__sweep/20261027-115542_s1_d1-3b
+[rosbot] Benchmark finished.

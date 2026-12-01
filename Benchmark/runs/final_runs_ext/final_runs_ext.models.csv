@@ -1,0 +1,5 @@
+model,status,exit_code,batch,started_at,ended_at,detail
+lfm2.5-thinking:1.2b-bf16,done,0,final_runs_ext_lfm2.5-thinking-1.2b-bf16,2026-11-03T09:24:06,2026-11-03T10:13:36,1 attempt(s)
+qwen3.5:0.8b-bf16,done,0,final_runs_ext_qwen3.5-0.8b-bf16,2026-11-03T10:13:36,2026-11-03T10:55:09,1 attempt(s)
+qwen3.5:2b-q8_0,done,0,final_runs_ext_qwen3.5-2b-q8_0,2026-11-03T10:55:09,2026-11-03T11:53:16,1 attempt(s)
+nemotron-3-nano:4b-q4_K_M,done,0,final_runs_ext_nemotron-3-nano-4b-q4_K_M,2026-11-03T11:53:16,2026-11-03T12:53:41,1 attempt(s)

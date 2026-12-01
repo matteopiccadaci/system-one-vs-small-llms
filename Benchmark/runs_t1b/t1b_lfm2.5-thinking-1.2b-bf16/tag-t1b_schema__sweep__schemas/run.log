@@ -1,0 +1,145 @@
+# 2026-11-27T07:45:32 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 300 --schema-variants server enum --selection-only --require-tegrastats --out /home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_schema__sweep__schemas --note batch=t1b_lfm2.5-thinking-1.2b-bf16 run=tag-t1b_schema__sweep__schemas --query-tags t1b_schema --tool-set L1 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1115 MiB available with 'lfm2.5-thinking:1.2b-bf16' already loaded (file
+2235 MiB = 2.3 GB).
+Run folder: 
+/home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_schema__sweep__s
+chemas/20261127-074535_llm_lfm2.5-thinking-1.2b-bf16
+tegrastats: recording
+80 request(s): 4 tool set(s) x 4 query(ies) x 5; at least 7 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/80] goto_suitcase_en #1    PASS  go_to_detected_object         9219 ms
+[  2/80] hard         #1    PASS  go_to_detected_object         9865 ms
+[  3/80] hard         #2    PASS  go_to_detected_object         9376 ms
+[  4/80] goto_backpack_en #1    PASS  go_to_detected_object        30770 ms
+[  5/80] hard         #1   [L1~enum:5] FAIL  move_robot                   48572 
+ms
+[  6/80] goto_backpack_en #1   [L1~enum:5] FAIL  move_robot                   
+29732 ms
+[  7/80] goto_person_en #1    PASS  go_to_detected_object         7160 ms
+[  8/80] goto_backpack_en #1   [L1~server:5] FAIL  no_tool                      
+31999 ms
+[  9/80] goto_person_en #2    FAIL  -                            10639 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 10/80] hard         #3    PASS  go_to_detected_object        43364 ms
+[ 11/80] goto_suitcase_en #1    PASS  go_to_detected_object         7026 ms
+[ 12/80] goto_person_en #1   [L1~server:5] FAIL  no_tool                       
+9066 ms
+[ 13/80] goto_suitcase_en #1   [L1~enum:5] PASS  go_to_detected_object         
+9494 ms
+[ 14/80] goto_person_en #1   [L1~enum:5] FAIL  no_tool                      
+24071 ms
+[ 15/80] hard         #1   [L1~server:5] FAIL  no_tool                      
+44160 ms
+[ 16/80] goto_backpack_en #2   [L1~server:5] FAIL  no_tool                      
+16807 ms
+[ 17/80] goto_backpack_en #2    PASS  go_to_detected_object        14592 ms
+[ 18/80] goto_suitcase_en #2    PASS  go_to_detected_object         7152 ms
+[ 19/80] hard         #1    PASS  go_to_detected_object         8988 ms
+[ 20/80] goto_suitcase_en #1   [L1~server:5] FAIL  no_tool                      
+7432 ms
+[ 21/80] goto_person_en #1    PASS  go_to_detected_object         9614 ms
+[ 22/80] hard         #2   [L1~server:5] FAIL  no_tool                      
+18613 ms
+[ 23/80] goto_suitcase_en #2    PASS  go_to_detected_object         7039 ms
+[ 24/80] goto_backpack_en #1    PASS  go_to_detected_object        18733 ms
+[ 25/80] hard         #2   [L1~enum:5] FAIL  no_tool                      16213 
+ms
+[ 26/80] goto_person_en #2   [L1~server:5] PASS  go_to_detected_object         
+6736 ms
+[ 27/80] goto_backpack_en #3   [L1~server:5] FAIL  no_tool                      
+28676 ms
+[ 28/80] hard         #2    PASS  go_to_detected_object        37173 ms
+[ 29/80] goto_person_en #2   [L1~enum:5] FAIL  -                           
+300113 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 30/80] goto_suitcase_en #2   [L1~server:5] PASS  go_to_detected_object        
+12086 ms
+[ 31/80] goto_suitcase_en #3    PASS  go_to_detected_object         8375 ms
+[ 32/80] goto_backpack_en #2    FAIL  -                           300121 ms  
+Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 33/80] goto_person_en #3   [L1~enum:5] FAIL  no_tool                      
+44083 ms
+[ 34/80] goto_suitcase_en #3    PASS  go_to_detected_object        11086 ms
+[ 35/80] hard         #3   [L1~server:5] FAIL  -                           
+300081 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 36/80] hard         #4   [L1~server:5] FAIL  -                           
+300112 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 37/80] goto_suitcase_en #3   [L1~server:5] PASS  go_to_detected_object        
+6239 ms
+[ 38/80] goto_suitcase_en #4    PASS  go_to_detected_object         6804 ms
+[ 39/80] goto_person_en #4   [L1~enum:5] FAIL  no_tool                       
+7302 ms
+[ 40/80] goto_suitcase_en #5    PASS  go_to_detected_object         8615 ms
+[ 41/80] goto_person_en #2    PASS  go_to_detected_object         9548 ms
+[ 42/80] goto_backpack_en #4   [L1~server:5] FAIL  no_tool                      
+64281 ms
+[ 43/80] hard         #4    PASS  go_to_detected_object        32065 ms
+[ 44/80] goto_suitcase_en #2   [L1~enum:5] PASS  go_to_detected_object         
+6207 ms
+[ 45/80] hard         #3   [L1~enum:5] FAIL  no_tool                      32231 
+ms
+[ 46/80] goto_person_en #3    PASS  go_to_detected_object         7152 ms
+[ 47/80] hard         #4   [L1~enum:5] FAIL  no_tool                      24023 
+ms
+[ 48/80] goto_backpack_en #3    PASS  go_to_detected_object        10114 ms
+[ 49/80] goto_suitcase_en #3   [L1~enum:5] PASS  go_to_detected_object         
+6280 ms
+[ 50/80] goto_backpack_en #2   [L1~enum:5] FAIL  -                           
+300117 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 51/80] hard         #5   [L1~enum:5] FAIL  -                           300113 
+ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 52/80] hard         #5    PASS  go_to_detected_object        12548 ms
+[ 53/80] hard         #5   [L1~server:5] FAIL  -                           
+300034 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 54/80] goto_person_en #3    PASS  go_to_detected_object        42249 ms
+[ 55/80] goto_person_en #3   [L1~server:5] FAIL  no_tool                      
+12397 ms
+[ 56/80] goto_suitcase_en #4   [L1~server:5] FAIL  -                           
+300115 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 57/80] goto_person_en #4   [L1~server:5] FAIL  no_tool                       
+7930 ms
+[ 58/80] goto_suitcase_en #4    PASS  go_to_detected_object         9773 ms
+[ 59/80] goto_backpack_en #3    PASS  go_to_detected_object        11640 ms
+[ 60/80] goto_backpack_en #4    PASS  go_to_detected_object         8356 ms
+[ 61/80] goto_backpack_en #5    FAIL  move_robot                   33376 ms
+[ 62/80] goto_backpack_en #3   [L1~enum:5] FAIL  -                           
+300109 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 63/80] goto_suitcase_en #5    PASS  go_to_detected_object         8098 ms
+[ 64/80] goto_backpack_en #4   [L1~enum:5] FAIL  -                           
+300108 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 65/80] goto_backpack_en #5   [L1~server:5] FAIL  no_tool                      
+9438 ms
+[ 66/80] goto_person_en #4    PASS  go_to_detected_object         8814 ms
+[ 67/80] goto_suitcase_en #4   [L1~enum:5] PASS  go_to_detected_object        
+14073 ms
+[ 68/80] goto_suitcase_en #5   [L1~server:5] PASS  go_to_detected_object        
+9856 ms
+[ 69/80] hard         #3    PASS  go_to_detected_object        11248 ms
+[ 70/80] goto_person_en #5   [L1~enum:5] FAIL  -                            
+10612 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 71/80] goto_person_en #4    PASS  go_to_detected_object        39751 ms
+[ 72/80] hard         #4    PASS  go_to_detected_object        12720 ms
+[ 73/80] goto_suitcase_en #5   [L1~enum:5] PASS  go_to_detected_object        
+12012 ms
+[ 74/80] goto_backpack_en #4    PASS  go_to_detected_object        12469 ms
+[ 75/80] hard         #5    PASS  go_to_detected_object        15007 ms
+[ 76/80] goto_person_en #5    PASS  go_to_detected_object         6654 ms
+[ 77/80] goto_backpack_en #5   [L1~enum:5] FAIL  -                           
+300105 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 78/80] goto_person_en #5   [L1~server:5] FAIL  no_tool                       
+7561 ms
+[ 79/80] goto_backpack_en #5    FAIL  move_robot                   14458 ms
+[ 80/80] goto_person_en #5    PASS  go_to_detected_object         6865 ms
+all~server:36 pass 19/20 (95%)  latency mean 17013 ms, median 10114 ms
+L1~enum:5    pass 5/20 (25%)  latency mean 104278 ms, median 29732 ms
+all~enum:36  pass 17/20 (85%)  latency mean 26918 ms, median 10639 ms
+L1~server:5  pass 4/20 (20%)  latency mean 74681 ms, median 16807 ms
+Saved in 
+/home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_schema__sweep__s
+chemas/20261127-074535_llm_lfm2.5-thinking-1.2b-bf16
+[rosbot] Benchmark finished.

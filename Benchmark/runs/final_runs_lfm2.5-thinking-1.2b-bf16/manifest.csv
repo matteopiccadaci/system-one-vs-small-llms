@@ -1,0 +1,4 @@
+label,status,exit_code,started_at,ended_at,run_folder
+simple__sweep,done,0,2026-10-29T20:06:31,2026-10-29T20:36:03,/home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/simple__sweep/20261029-200635_llm_lfm2.5-thinking-1.2b-bf16
+medium__sweep,done,0,2026-10-29T20:36:03,2026-10-29T20:58:36,/home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/medium__sweep/20261029-203610_llm_lfm2.5-thinking-1.2b-bf16
+hard__sweep,done,0,2026-10-29T20:58:36,2026-10-29T21:23:48,/home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/hard__sweep/20261029-205841_llm_lfm2.5-thinking-1.2b-bf16

@@ -1,0 +1,17 @@
+[Unit]
+Description=ROS 2 rosbridge websocket
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=husarion
+Group=husarion
+WorkingDirectory=/home/husarion
+ExecStart=/home/husarion/MCP/ollama-mcp-client/deploy/systemd/start_rosbridge.sh
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+ext__sweep,done,0,2026-11-03T09:28:05,2026-11-03T10:13:34,/home/husarion/benchmarks/final_runs_ext/final_runs_ext_lfm2.5-thinking-1.2b-bf16/ext__sweep/20261103-092809_llm_lfm2.5-thinking-1.2b-bf16

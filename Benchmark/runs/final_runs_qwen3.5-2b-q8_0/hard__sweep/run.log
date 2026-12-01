@@ -1,0 +1,82 @@
+# 2026-10-29T15:41:38 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_qwen3.5-2b-q8_0/hard__sweep --note batch=final_runs_qwen3.5-2b-q8_0 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1256 MiB available with 'qwen3.5:2b-q8_0' already loaded (file 2559 MiB 
+= 2.7 GB).
+Run folder: 
+/home/husarion/benchmarks/final_runs_qwen3.5-2b-q8_0/hard__sweep/20261029-154144
+_llm_qwen3.5-2b-q8_0
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] hard         #1    PASS  go_to_detected_object        15795 ms
+[  2/50] hard         #1   [L1:5] FAIL  go_to_detected_object        10188 ms
+[  3/50] hard         #1   [L3:18] FAIL  go_to_detected_object        11863 ms
+[  4/50] hard         #1   [L2:10] FAIL  go_to_detected_object        10031 ms
+[  5/50] hard         #1   [L4:25] FAIL  -                            10614 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  6/50] hard         #2   [L2:10] PASS  go_to_detected_object        62963 ms
+[  7/50] hard         #2   [L1:5] FAIL  go_to_detected_object        10287 ms
+[  8/50] hard         #2   [L3:18] FAIL  go_to_detected_object        14507 ms
+[  9/50] hard         #2    PASS  go_to_detected_object        11918 ms
+[ 10/50] hard         #3   [L1:5] FAIL  go_to_detected_object        10466 ms
+[ 11/50] hard         #2   [L4:25] FAIL  go_to_detected_object        12656 ms
+[ 12/50] hard         #3   [L4:25] FAIL  -                            21821 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/50] hard         #3   [L3:18] FAIL  go_to_detected_object        56410 ms
+[ 14/50] hard         #3    PASS  go_to_detected_object        14034 ms
+[ 15/50] hard         #4   [L1:5] FAIL  get_zed_object_labels         5758 ms
+[ 16/50] hard         #4   [L4:25] FAIL  go_to_detected_object        14312 ms
+[ 17/50] hard         #3   [L2:10] PASS  go_to_detected_object        23499 ms
+[ 18/50] hard         #4   [L3:18] FAIL  -                           120096 ms  
+Chat request timed out: no answer after 120 s (ReadTimeout).
+[ 19/50] hard         #4    PASS  go_to_detected_object        58376 ms
+[ 20/50] hard         #4   [L2:10] FAIL  go_to_detected_object         8434 ms
+[ 21/50] hard         #5   [L2:10] FAIL  go_to_detected_object         9904 ms
+[ 22/50] hard         #5   [L3:18] FAIL  go_to_detected_object         9440 ms
+[ 23/50] hard         #5    FAIL  go_to_detected_object        13278 ms
+[ 24/50] hard         #5   [L1:5] FAIL  -                            10592 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 25/50] hard         #6   [L1:5] FAIL  go_to_detected_object        51378 ms
+[ 26/50] hard         #7   [L1:5] PASS  go_to_detected_object        10004 ms
+[ 27/50] hard         #6    PASS  go_to_detected_object        17051 ms
+[ 28/50] hard         #7    FAIL  get_zed_object_labels        11748 ms
+[ 29/50] hard         #5   [L4:25] FAIL  go_to_detected_object        17931 ms
+[ 30/50] hard         #6   [L2:10] FAIL  go_to_detected_object         8525 ms
+[ 31/50] hard         #6   [L3:18] FAIL  -                            10585 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 32/50] hard         #8    PASS  go_to_detected_object        58576 ms
+[ 33/50] hard         #8   [L1:5] FAIL  go_to_detected_object        22521 ms
+[ 34/50] hard         #6   [L4:25] FAIL  go_to_detected_object        19431 ms
+[ 35/50] hard         #7   [L2:10] PASS  go_to_detected_object        10841 ms
+[ 36/50] hard         #9   [L1:5] FAIL  go_to_detected_object         9868 ms
+[ 37/50] hard         #9    FAIL  -                            14136 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 38/50] hard         #8   [L2:10] PASS  go_to_detected_object        56717 ms
+[ 39/50] hard         #7   [L4:25] FAIL  go_to_detected_object         8730 ms
+[ 40/50] hard         #7   [L3:18] FAIL  go_to_detected_object        14223 ms
+[ 41/50] hard         #8   [L4:25] FAIL  get_zed_object_labels        10156 ms
+[ 42/50] hard         #9   [L2:10] PASS  go_to_detected_object         5976 ms
+[ 43/50] hard         #8   [L3:18] FAIL  -                            10581 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 44/50] hard         #9   [L4:25] PASS  go_to_detected_object        56218 ms
+[ 45/50] hard         #10  [L4:25] PASS  go_to_detected_object        15481 ms
+[ 46/50] hard         #10  [L2:10] FAIL  go_to_detected_object        17335 ms
+[ 47/50] hard         #10  [L1:5] FAIL  go_to_detected_object        11558 ms
+[ 48/50] hard         #9   [L3:18] PASS  go_to_detected_object        13653 ms
+[ 49/50] hard         #10   FAIL  -                            10662 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 50/50] hard         #10  [L3:18] FAIL  go_to_detected_object        70810 ms
+all:36       pass 6/10 (60%)  latency mean 22557 ms, median 14136 ms
+L1:5         pass 1/10 (10%)  latency mean 15262 ms, median 10466 ms
+L3:18        pass 1/10 (10%)  latency mean 33217 ms, median 14223 ms
+L2:10        pass 5/10 (50%)  latency mean 21423 ms, median 10841 ms
+L4:25        pass 2/10 (20%)  latency mean 18735 ms, median 15481 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_qwen3.5-2b-q8_0/hard__sweep/20261029-154144
+_llm_qwen3.5-2b-q8_0
+[rosbot] Benchmark finished.

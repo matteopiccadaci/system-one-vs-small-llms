@@ -1,0 +1,649 @@
+{
+  "run_id": "20261126-185423_llm_qwen3.5-4b-q4_K_M",
+  "started_at": "2026-11-26T18:54:23",
+  "completed": true,
+  "kind": "planning",
+  "backend": "llm",
+  "model": "qwen3.5:4b-q4_K_M",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "model_size_bytes": 3324173934,
+  "ollama_version": "0.40.6",
+  "ollama_host": "http://127.0.0.1:11434",
+  "ollama_options": {
+    "num_ctx": 8192
+  },
+  "request_timeout_s": 300.0,
+  "ollama_runtime": {
+    "parameters": "presence_penalty               1.5\ntemperature                    1\ntop_k                          20\ntop_p                          0.95",
+    "context_length_max": 262144,
+    "loaded_context_length": null
+  },
+  "hostname": "husarion",
+  "queries": {
+    "go_then_right": "Go towards the backpack, then go right.",
+    "battery_then_forward": "Check the battery, then move forward.",
+    "look_then_person": "Tell me what you see, then go to the person.",
+    "person_then_stop": "Go towards the person, then stop.",
+    "left_then_right": "Turn left, then turn right.",
+    "battery_and_look": "Check the battery and tell me what you see.",
+    "look_backpack_left": "Tell me what you see, go towards the backpack, then go left.",
+    "topics_nodes_battery": "List the topics, the nodes, then check the battery."
+  },
+  "queries_spec": [
+    {
+      "id": "go_then_right",
+      "text": "Go towards the backpack, then go right.",
+      "lang": "en",
+      "ordered": true,
+      "tags": [
+        "plan",
+        "two_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "go_to_detected_object"
+          ],
+          "args": {
+            "target_object": [
+              "backpack"
+            ]
+          }
+        },
+        {
+          "tools": [
+            "move_robot"
+          ],
+          "args": {
+            "direction": [
+              "right"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "battery_then_forward",
+      "text": "Check the battery, then move forward.",
+      "lang": "en",
+      "ordered": true,
+      "tags": [
+        "plan",
+        "two_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "get_battery_state"
+          ]
+        },
+        {
+          "tools": [
+            "move_robot"
+          ],
+          "args": {
+            "direction": [
+              "forward"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "look_then_person",
+      "text": "Tell me what you see, then go to the person.",
+      "lang": "en",
+      "ordered": true,
+      "tags": [
+        "plan",
+        "two_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "look_around"
+          ]
+        },
+        {
+          "tools": [
+            "go_to_detected_object"
+          ],
+          "args": {
+            "target_object": [
+              "person"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "person_then_stop",
+      "text": "Go towards the person, then stop.",
+      "lang": "en",
+      "ordered": true,
+      "tags": [
+        "plan",
+        "two_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "go_to_detected_object"
+          ],
+          "args": {
+            "target_object": [
+              "person"
+            ]
+          }
+        },
+        {
+          "tools": [
+            "stop_robot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left_then_right",
+      "text": "Turn left, then turn right.",
+      "lang": "en",
+      "ordered": true,
+      "tags": [
+        "plan",
+        "two_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "move_robot"
+          ],
+          "args": {
+            "direction": [
+              "left"
+            ]
+          }
+        },
+        {
+          "tools": [
+            "move_robot"
+          ],
+          "args": {
+            "direction": [
+              "right"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "battery_and_look",
+      "text": "Check the battery and tell me what you see.",
+      "lang": "en",
+      "ordered": false,
+      "tags": [
+        "plan",
+        "two_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "get_battery_state"
+          ]
+        },
+        {
+          "tools": [
+            "look_around"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "look_backpack_left",
+      "text": "Tell me what you see, go towards the backpack, then go left.",
+      "lang": "en",
+      "ordered": true,
+      "tags": [
+        "plan",
+        "three_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "look_around"
+          ]
+        },
+        {
+          "tools": [
+            "go_to_detected_object"
+          ],
+          "args": {
+            "target_object": [
+              "backpack"
+            ]
+          }
+        },
+        {
+          "tools": [
+            "move_robot"
+          ],
+          "args": {
+            "direction": [
+              "left"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "topics_nodes_battery",
+      "text": "List the topics, the nodes, then check the battery.",
+      "lang": "en",
+      "ordered": true,
+      "tags": [
+        "plan",
+        "three_steps"
+      ],
+      "steps": [
+        {
+          "tools": [
+            "get_topics"
+          ]
+        },
+        {
+          "tools": [
+            "get_nodes"
+          ]
+        },
+        {
+          "tools": [
+            "get_battery_state"
+          ]
+        }
+      ]
+    }
+  ],
+  "queries_fingerprint": "6394309c76fe38f2",
+  "required_tools": [
+    "go_to_detected_object",
+    "move_robot",
+    "get_battery_state",
+    "look_around",
+    "stop_robot",
+    "get_topics",
+    "get_nodes"
+  ],
+  "n": 3,
+  "max_steps": 5,
+  "delay_s": 5.0,
+  "order": "interleaved",
+  "seed": 0,
+  "tool_order": "shuffle",
+  "strict_args": false,
+  "executes_tools": false,
+  "warmup": true,
+  "tools": {
+    "count": 36,
+    "fingerprint": "121ada5db163c750"
+  },
+  "prompts_fingerprint": "b5f6470732899f92",
+  "prompts": {
+    "s1_instructions": "Select the next robot tool or action to execute to fulfill the user request, taking into account the actions already done. Choose 'no_tool' when everything the user asked has been done, or when no robot action or sensor query is requested.",
+    "s1_no_tool": "Nothing more to do: everything the user asked has been done, or no robotic action or tool is required.",
+    "llm_system": "You are a ROS assistant. Use available tools for factual answers. Respond in natural language, using the same language as the user. A request may need several tool calls, one after the other: call the next tool needed, and when everything the user asked has been done, answer without calling any tool."
+  },
+  "nvpmodel": "",
+  "memory_available_mb_at_start": 5120,
+  "note": "T1-A+ paper2 On-CPS qwen3.5:4b-q4_K_M",
+  "versions": {
+    "python": "3.10.12",
+    "httpx": "0.28.1"
+  },
+  "tool_sets": [
+    {
+      "label": "L1",
+      "count": 7,
+      "seed": null,
+      "chars": 2907,
+      "fingerprint": "e16d65fa07b9b545",
+      "tools": [
+        "get_nodes",
+        "get_topics",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L2",
+      "count": 10,
+      "seed": null,
+      "chars": 3309,
+      "fingerprint": "3cd4102d05ff38a2",
+      "tools": [
+        "get_actions",
+        "detect_ros_version",
+        "get_nodes",
+        "get_services",
+        "get_topics",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L3",
+      "count": 18,
+      "seed": null,
+      "chars": 5696,
+      "fingerprint": "29a5199383a4150f",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "detect_ros_version",
+        "get_nodes",
+        "get_node_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L4",
+      "count": 25,
+      "seed": null,
+      "chars": 12939,
+      "fingerprint": "409054569af9afab",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "detect_ros_version",
+        "get_nodes",
+        "get_node_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "all",
+      "count": 36,
+      "seed": null,
+      "chars": 17660,
+      "fingerprint": "121ada5db163c750",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    }
+  ],
+  "schedule": {
+    "requests": 120,
+    "fingerprint": "bcc68e6ac4f22535"
+  },
+  "clock": "synchronized",
+  "tegrastats": {
+    "interval_ms": 1000,
+    "log": "tegrastats.log",
+    "status": "recording"
+  },
+  "requests": 120,
+  "baseline": {
+    "start": "2026-11-26T18:54:25",
+    "end": "2026-11-26T18:54:55"
+  },
+  "measurement_start": "2026-11-26T18:56:16",
+  "finished_at": "2026-11-26T20:35:47",
+  "tegrastats_lines": 6029,
+  "summary": {
+    "all": {
+      "n": 120,
+      "passed_pct": 55.0,
+      "first_ok_pct": 67.5,
+      "tools_ok_pct": 55.0,
+      "steps_made_mean": 1.45,
+      "latency_s_mean": 44.789954725,
+      "input_tokens_mean": 7337.975609756098,
+      "errors": {
+        "too_short": 14,
+        "request_failed": 38,
+        "wrong_order": 2
+      }
+    },
+    "tool_sets": {
+      "L1": {
+        "n": 24,
+        "passed_pct": 70.83333333333333,
+        "first_ok_pct": 79.16666666666667,
+        "tools_ok_pct": 70.83333333333333,
+        "steps_made_mean": 1.875,
+        "latency_s_mean": 40.302408291666666,
+        "input_tokens_mean": 3606.8,
+        "errors": {
+          "too_short": 2,
+          "wrong_order": 1,
+          "request_failed": 4
+        }
+      },
+      "L2": {
+        "n": 24,
+        "passed_pct": 45.833333333333336,
+        "first_ok_pct": 54.166666666666664,
+        "tools_ok_pct": 45.833333333333336,
+        "steps_made_mean": 1.125,
+        "latency_s_mean": 38.422135125000004,
+        "input_tokens_mean": 3411.230769230769,
+        "errors": {
+          "request_failed": 11,
+          "too_short": 2
+        }
+      },
+      "L3": {
+        "n": 24,
+        "passed_pct": 62.5,
+        "first_ok_pct": 75.0,
+        "tools_ok_pct": 62.5,
+        "steps_made_mean": 1.5833333333333333,
+        "latency_s_mean": 40.9207495,
+        "input_tokens_mean": 5645.777777777777,
+        "errors": {
+          "too_short": 3,
+          "request_failed": 6
+        }
+      },
+      "L4": {
+        "n": 24,
+        "passed_pct": 50.0,
+        "first_ok_pct": 75.0,
+        "tools_ok_pct": 50.0,
+        "steps_made_mean": 1.5416666666666667,
+        "latency_s_mean": 63.066277458333325,
+        "input_tokens_mean": 10550.555555555555,
+        "errors": {
+          "request_failed": 6,
+          "wrong_order": 1,
+          "too_short": 5
+        }
+      },
+      "all": {
+        "n": 24,
+        "passed_pct": 45.833333333333336,
+        "first_ok_pct": 54.166666666666664,
+        "tools_ok_pct": 45.833333333333336,
+        "steps_made_mean": 1.125,
+        "latency_s_mean": 41.23820324999999,
+        "input_tokens_mean": 14899.846153846154,
+        "errors": {
+          "request_failed": 11,
+          "too_short": 2
+        }
+      }
+    },
+    "queries": {
+      "person_then_stop": {
+        "n": 15,
+        "passed_pct": 40.0,
+        "first_ok_pct": 60.0,
+        "tools_ok_pct": 40.0,
+        "steps_made_mean": 1.0,
+        "latency_s_mean": 47.07440646666666,
+        "input_tokens_mean": 7835.0,
+        "errors": {
+          "too_short": 3,
+          "request_failed": 6
+        }
+      },
+      "look_then_person": {
+        "n": 15,
+        "passed_pct": 46.666666666666664,
+        "first_ok_pct": 46.666666666666664,
+        "tools_ok_pct": 46.666666666666664,
+        "steps_made_mean": 0.9333333333333333,
+        "latency_s_mean": 28.297391266666665,
+        "input_tokens_mean": 5062.142857142857,
+        "errors": {
+          "request_failed": 8
+        }
+      },
+      "battery_then_forward": {
+        "n": 15,
+        "passed_pct": 66.66666666666667,
+        "first_ok_pct": 66.66666666666667,
+        "tools_ok_pct": 66.66666666666667,
+        "steps_made_mean": 1.3333333333333333,
+        "latency_s_mean": 32.40094406666666,
+        "input_tokens_mean": 5940.5,
+        "errors": {
+          "request_failed": 5
+        }
+      },
+      "battery_and_look": {
+        "n": 15,
+        "passed_pct": 0.0,
+        "first_ok_pct": 73.33333333333333,
+        "tools_ok_pct": 0.0,
+        "steps_made_mean": 0.7333333333333333,
+        "latency_s_mean": 28.02656780000001,
+        "input_tokens_mean": 5813.272727272727,
+        "errors": {
+          "too_short": 11,
+          "request_failed": 4
+        }
+      },
+      "go_then_right": {
+        "n": 15,
+        "passed_pct": 60.0,
+        "first_ok_pct": 60.0,
+        "tools_ok_pct": 60.0,
+        "steps_made_mean": 1.4,
+        "latency_s_mean": 50.269999733333336,
+        "input_tokens_mean": 9655.0,
+        "errors": {
+          "request_failed": 5,
+          "wrong_order": 1
+        }
+      },
+      "topics_nodes_battery": {
+        "n": 15,
+        "passed_pct": 86.66666666666667,
+        "first_ok_pct": 86.66666666666667,
+        "tools_ok_pct": 86.66666666666667,
+        "steps_made_mean": 2.6,
+        "latency_s_mean": 56.58460806666667,
+        "input_tokens_mean": 5013.2307692307695,
+        "errors": {
+          "request_failed": 2
+        }
+      },
+      "look_backpack_left": {
+        "n": 15,
+        "passed_pct": 53.333333333333336,
+        "first_ok_pct": 60.0,
+        "tools_ok_pct": 53.333333333333336,
+        "steps_made_mean": 1.8666666666666667,
+        "latency_s_mean": 61.734581333333324,
+        "input_tokens_mean": 13268.222222222223,
+        "errors": {
+          "request_failed": 6,
+          "wrong_order": 1
+        }
+      },
+      "left_then_right": {
+        "n": 15,
+        "passed_pct": 86.66666666666667,
+        "first_ok_pct": 86.66666666666667,
+        "tools_ok_pct": 86.66666666666667,
+        "steps_made_mean": 1.7333333333333334,
+        "latency_s_mean": 53.93113906666667,
+        "input_tokens_mean": 7021.307692307692,
+        "errors": {
+          "request_failed": 2
+        }
+      }
+    }
+  }
+}

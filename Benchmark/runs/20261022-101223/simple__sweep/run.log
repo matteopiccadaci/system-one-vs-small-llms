@@ -1,0 +1,11 @@
+# 2026-10-22T10:12:44 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/20261022-101223/simple__sweep --note batch=20261022-101223 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 50
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+The model 'tev1:4b' needs about 5237 MiB (file 4397 MiB = 4.6 GB) but only 5109 
+MiB of memory are available, and 100 MiB must stay free for the rest. Loading it
+could freeze the robot: it has no swap. Free memory (README, 'Memory': for 
+example stop the ZED or the graphical session) or install a smaller model; to 
+try anyway use --no-memory-check.
+[rosbot] Benchmark finished.

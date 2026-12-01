@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+simple__sweep,done,0,2026-11-03T08:32:48,2026-11-03T08:38:58,/home/husarion/benchmarks/final_runs_retry_granite4-350m/simple__sweep/20261103-083252_llm_granite4-350m

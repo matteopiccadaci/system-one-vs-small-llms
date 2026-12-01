@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "System One vs small LLMs for MCP tool selection on a robot: code, data and analysis"
+type: software
+authors:
+  - family-names: Piccadaci
+    given-names: Matteo
+    affiliation: University of Messina
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - System One
+  - small language models
+  - Model Context Protocol
+  - tool selection
+  - ROS 2
+  - edge robotics

@@ -1,0 +1,103 @@
+# 2026-11-23T13:21:34 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/id-see_en__sweep --note batch=look_around2_nemotron-3-nano-4b-q4_K_M run=id-see_en__sweep rename look_around --queries see_en --tool-set L1 L2 L3 L4 all
+[rosbot] Starting the ZED (camera_model: zed2); right after power-on this can take 1-2 minutes...
+[rosbot] waiting for the pose on /zed/zed_node/pose ...
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 942 MiB available with 'nemotron-3-nano:4b-q4_K_M' already loaded (file 
+2706 MiB = 2.8 GB).
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/id
+-see_en__sweep/20261123-132207_llm_nemotron-3-nano-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: Ollama chat HTTP 500: model runner has unexpectedly stopped, 
+this may be due to resource limitations or an internal error, check ollama 
+server logs for details
+[  1/50] see_en       #1    PASS  look_around                  58106 ms
+[  2/50] see_en       #1   [L1:5] PASS  look_around                   9757 ms
+[  3/50] see_en       #1   [L3:18] PASS  look_around                  10448 ms
+[  4/50] see_en       #1   [L2:10] FAIL  -                            10464 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  5/50] see_en       #1   [L4:25] PASS  look_around                  53183 ms
+[  6/50] see_en       #2   [L2:10] PASS  look_around                   6878 ms
+[  7/50] see_en       #2   [L1:5] PASS  look_around                  10841 ms
+[  8/50] see_en       #2   [L3:18] PASS  look_around                  15826 ms
+[  9/50] see_en       #2    FAIL  -                            10555 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 10/50] see_en       #3   [L1:5] PASS  look_around                  46385 ms
+[ 11/50] see_en       #2   [L4:25] PASS  look_around                  15598 ms
+[ 12/50] see_en       #3   [L4:25] PASS  look_around                  15449 ms
+[ 13/50] see_en       #3   [L3:18] FAIL  -                            14909 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 14/50] see_en       #3    PASS  look_around                  58258 ms
+[ 15/50] see_en       #4   [L1:5] PASS  look_around                  14051 ms
+[ 16/50] see_en       #4   [L4:25] PASS  look_around                  18345 ms
+[ 17/50] see_en       #3   [L2:10] FAIL  -                            10451 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 18/50] see_en       #4   [L3:18] PASS  look_around                  47094 ms
+[ 19/50] see_en       #4    PASS  look_around                  21111 ms
+[ 20/50] see_en       #4   [L2:10] PASS  look_around                   7928 ms
+[ 21/50] see_en       #5   [L2:10] FAIL  -                            10412 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+# 2026-11-24T11:46:40 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/id-see_en__sweep --note batch=look_around2_nemotron-3-nano-4b-q4_K_M run=id-see_en__sweep rename look_around --queries see_en --tool-set L1 L2 L3 L4 all --resume /home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/id-see_en__sweep/20261123-132207_llm_nemotron-3-nano-4b-q4_K_M
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5497 MiB available; 'nemotron-3-nano:4b-q4_K_M' needs about 3377 MiB 
+(file 2706 MiB = 2.8 GB) and 100 MiB are kept for the rest.
+Resuming 20261123-132207_llm_nemotron-3-nano-4b-q4_K_M: 21 done, 29 to go.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/id
+-see_en__sweep/20261123-132207_llm_nemotron-3-nano-4b-q4_K_M
+tegrastats: recording
+29 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 2 min of pauses 
+between requests.
+Warm-up request (not measured)...
+[  1/29] see_en       #5   [L3:18] PASS  look_around                  11141 ms
+[  2/29] see_en       #5    PASS  look_around                  20689 ms
+[  3/29] see_en       #5   [L1:5] PASS  look_around                  10897 ms
+[  4/29] see_en       #6   [L1:5] PASS  look_around                   8603 ms
+[  5/29] see_en       #7   [L1:5] FAIL  -                              925 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  6/29] see_en       #6    PASS  look_around                  58481 ms
+[  7/29] see_en       #7    PASS  look_around                  18982 ms
+[  8/29] see_en       #5   [L4:25] PASS  look_around                  15577 ms
+[  9/29] see_en       #6   [L2:10] PASS  look_around                   7936 ms
+[ 10/29] see_en       #6   [L3:18] PASS  look_around                   8617 ms
+[ 11/29] see_en       #8    FAIL  -                             1203 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 12/29] see_en       #8   [L1:5] PASS  look_around                  47540 ms
+[ 13/29] see_en       #6   [L4:25] PASS  look_around                  16155 ms
+[ 14/29] see_en       #7   [L2:10] PASS  look_around                   8804 ms
+[ 15/29] see_en       #9   [L1:5] PASS  look_around                   9020 ms
+[ 16/29] see_en       #9    PASS  look_around                  21156 ms
+[ 17/29] see_en       #8   [L2:10] PASS  look_around                   7704 ms
+[ 18/29] see_en       #7   [L4:25] FAIL  -                              399 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 19/29] see_en       #7   [L3:18] PASS  look_around                  54055 ms
+[ 20/29] see_en       #8   [L4:25] PASS  look_around                  18377 ms
+[ 21/29] see_en       #9   [L2:10] PASS  look_around                   8304 ms
+[ 22/29] see_en       #8   [L3:18] FAIL  -                            10566 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 23/29] see_en       #9   [L4:25] PASS  look_around                  52357 ms
+[ 24/29] see_en       #10  [L4:25] PASS  look_around                  16469 ms
+[ 25/29] see_en       #10  [L2:10] PASS  look_around                   8253 ms
+[ 26/29] see_en       #10  [L1:5] FAIL  -                            12384 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 27/29] see_en       #9   [L3:18] PASS  look_around                  47595 ms
+[ 28/29] see_en       #10   PASS  look_around                  20605 ms
+[ 29/29] see_en       #10  [L3:18] PASS  look_around                  11361 ms
+L3:18        pass 5/6 (83%)  latency mean 23889 ms, median 11361 ms
+all:36       pass 5/6 (83%)  latency mean 23519 ms, median 20689 ms
+L1:5         pass 4/6 (67%)  latency mean 14895 ms, median 10897 ms
+L4:25        pass 5/6 (83%)  latency mean 19889 ms, median 16469 ms
+L2:10        pass 5/5 (100%)  latency mean 8200 ms, median 8253 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/id
+-see_en__sweep/20261123-132207_llm_nemotron-3-nano-4b-q4_K_M
+[rosbot] Benchmark finished.

@@ -1,0 +1,74 @@
+# 2026-10-26T10:32:29 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/20261026-101749/medium__sweep --note batch=20261026-101749 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 741 MiB available with 'tev1:4b-q4_K_M' already loaded (file 2655 MiB = 
+2.8 GB).
+Run folder: 
+/home/husarion/benchmarks/20261026-101749/medium__sweep/20261026-103234_s1_tev1-
+4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] medium       #1    FAIL  no_tool                       6478 ms
+[  2/50] medium       #1   [L1:5] PASS  get_zed_object_labels         2058 ms
+[  3/50] medium       #1   [L3:18] PASS  get_zed_object_labels         3071 ms
+[  4/50] medium       #1   [L2:10] PASS  get_zed_object_labels         2188 ms
+[  5/50] medium       #1   [L4:25] FAIL  no_tool                       4807 ms
+[  6/50] medium       #2   [L2:10] PASS  get_zed_object_labels         1950 ms
+[  7/50] medium       #2   [L1:5] PASS  get_zed_object_labels         1656 ms
+[  8/50] medium       #2   [L3:18] FAIL  no_tool                       2844 ms
+[  9/50] medium       #2    FAIL  no_tool                       6615 ms
+[ 10/50] medium       #3   [L1:5] PASS  get_zed_object_labels         1423 ms
+[ 11/50] medium       #2   [L4:25] FAIL  no_tool                       4942 ms
+[ 12/50] medium       #3   [L4:25] PASS  get_zed_object_labels         4993 ms
+[ 13/50] medium       #3   [L3:18] PASS  get_zed_object_labels         2942 ms
+[ 14/50] medium       #3    FAIL  no_tool                       6620 ms
+[ 15/50] medium       #4   [L1:5] PASS  get_zed_object_labels         1623 ms
+[ 16/50] medium       #4   [L4:25] FAIL  no_tool                       4914 ms
+[ 17/50] medium       #3   [L2:10] PASS  get_zed_object_labels         2093 ms
+[ 18/50] medium       #4   [L3:18] PASS  get_zed_object_labels         2899 ms
+[ 19/50] medium       #4    FAIL  no_tool                       6638 ms
+[ 20/50] medium       #4   [L2:10] PASS  get_zed_object_labels         2153 ms
+[ 21/50] medium       #5   [L2:10] PASS  get_zed_object_labels         2128 ms
+[ 22/50] medium       #5   [L3:18] FAIL  no_tool                       2713 ms
+[ 23/50] medium       #5    FAIL  no_tool                       6550 ms
+[ 24/50] medium       #5   [L1:5] PASS  get_zed_object_labels         1564 ms
+[ 25/50] medium       #6   [L1:5] PASS  get_zed_object_labels         1548 ms
+[ 26/50] medium       #7   [L1:5] PASS  get_zed_object_labels         1581 ms
+[ 27/50] medium       #6    PASS  get_zed_object_labels         6779 ms
+[ 28/50] medium       #7    PASS  get_zed_object_labels         6829 ms
+[ 29/50] medium       #5   [L4:25] PASS  get_zed_object_labels         5002 ms
+[ 30/50] medium       #6   [L2:10] PASS  get_zed_object_labels         2119 ms
+[ 31/50] medium       #6   [L3:18] PASS  get_zed_object_labels         2910 ms
+[ 32/50] medium       #8    FAIL  no_tool                       6564 ms
+[ 33/50] medium       #8   [L1:5] PASS  get_zed_object_labels         1440 ms
+[ 34/50] medium       #6   [L4:25] FAIL  no_tool                       4861 ms
+[ 35/50] medium       #7   [L2:10] PASS  get_zed_object_labels         2051 ms
+[ 36/50] medium       #9   [L1:5] PASS  get_zed_object_labels         1552 ms
+[ 37/50] medium       #9    FAIL  no_tool                       6587 ms
+[ 38/50] medium       #8   [L2:10] PASS  get_zed_object_labels         2124 ms
+[ 39/50] medium       #7   [L4:25] FAIL  no_tool                       5115 ms
+[ 40/50] medium       #7   [L3:18] PASS  get_zed_object_labels         2910 ms
+[ 41/50] medium       #8   [L4:25] FAIL  no_tool                       4859 ms
+[ 42/50] medium       #9   [L2:10] PASS  get_zed_object_labels         1950 ms
+[ 43/50] medium       #8   [L3:18] FAIL  no_tool                       2842 ms
+[ 44/50] medium       #9   [L4:25] FAIL  no_tool                       4876 ms
+[ 45/50] medium       #10  [L4:25] PASS  get_zed_object_labels         5183 ms
+[ 46/50] medium       #10  [L2:10] PASS  get_zed_object_labels         2141 ms
+[ 47/50] medium       #10  [L1:5] PASS  get_zed_object_labels         1482 ms
+[ 48/50] medium       #9   [L3:18] FAIL  no_tool                       2764 ms
+[ 49/50] medium       #10   FAIL  no_tool                       6678 ms
+[ 50/50] medium       #10  [L3:18] PASS  get_zed_object_labels         2901 ms
+all:36       pass 2/10 (20%)  latency mean 6634 ms, median 6620 ms
+L1:5         pass 10/10 (100%)  latency mean 1593 ms, median 1564 ms
+L3:18        pass 6/10 (60%)  latency mean 2879 ms, median 2901 ms
+L2:10        pass 10/10 (100%)  latency mean 2090 ms, median 2124 ms
+L4:25        pass 3/10 (30%)  latency mean 4955 ms, median 4942 ms
+Saved in 
+/home/husarion/benchmarks/20261026-101749/medium__sweep/20261026-103234_s1_tev1-
+4b-q4_K_M
+[rosbot] Benchmark finished.

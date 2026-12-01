@@ -1,0 +1,89 @@
+# 2026-11-03T08:32:48 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_retry_granite4-350m/simple__sweep --note batch=final_runs_retry_granite4-350m run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5599 MiB available; 'granite4:350m' needs about 1143 MiB (file 676 MiB =
+0.7 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_retry_granite4-350m/simple__sweep/20261103-
+083252_llm_granite4-350m
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10    0.8 s  about 0.1 min in all
+    2/10    0.4 s
+    3/10    0.4 s
+    4/10    0.5 s
+    5/10    0.4 s
+    6/10    0.4 s
+    7/10    0.4 s
+    8/10    0.4 s
+    9/10    0.5 s
+   10/10    0.4 s
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {'get_topics': 10}, 'identical_choice': True, 'max_probability_diff':
+None, 'tool_set': 'L1'}
+[  1/50] simple       #1    PASS  get_topics                    1444 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                     811 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                     957 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                     780 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    1325 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                     809 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                     741 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                     963 ms
+[  9/50] simple       #2    FAIL  get_topic_details             1953 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                     847 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    1324 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    1399 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    1000 ms
+[ 14/50] simple       #3    PASS  get_topics                    1698 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                     806 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                    1293 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                     798 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                     921 ms
+[ 19/50] simple       #4    PASS  get_topics                    1683 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                     876 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                     770 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                     944 ms
+[ 23/50] simple       #5    PASS  get_topics                    1627 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                     854 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                     705 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                     759 ms
+[ 27/50] simple       #6    FAIL  get_topic_details             1883 ms
+[ 28/50] simple       #7    PASS  get_topics                    1682 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    1413 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                     839 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                     920 ms
+[ 32/50] simple       #8    PASS  get_topics                    1657 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                     856 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    1395 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                     863 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                     746 ms
+[ 37/50] simple       #9    PASS  get_topics                    1664 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                     847 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                    1342 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                    1006 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    1383 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                     814 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                     944 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    1353 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    1406 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                     819 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                     749 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                     962 ms
+[ 49/50] simple       #10   PASS  get_topics                    1647 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                     976 ms
+all:36       pass 8/10 (80%)  latency mean 1694 ms, median 1682 ms
+L1:6         pass 10/10 (100%)  latency mean 787 ms, median 806 ms
+L3:18        pass 10/10 (100%)  latency mean 959 ms, median 962 ms
+L2:10        pass 10/10 (100%)  latency mean 822 ms, median 819 ms
+L4:25        pass 10/10 (100%)  latency mean 1363 ms, median 1383 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_retry_granite4-350m/simple__sweep/20261103-
+083252_llm_granite4-350m
+[rosbot] Benchmark finished.

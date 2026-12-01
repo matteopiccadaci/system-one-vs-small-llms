@@ -1,0 +1,9 @@
+label,status,exit_code,started_at,ended_at,run_folder
+simple__sweep,failed,1,2026-10-29T08:33:18,2026-10-29T08:33:30,/home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep/20261028-103046_llm_granite4-350m
+medium__sweep,done,0,2026-10-29T08:33:30,2026-10-29T08:39:48,/home/husarion/benchmarks/final_runs_granite4-350m/medium__sweep/20261029-083334_llm_granite4-350m
+hard__sweep,done,0,2026-10-29T08:39:48,2026-10-29T08:46:09,/home/husarion/benchmarks/final_runs_granite4-350m/hard__sweep/20261029-083953_llm_granite4-350m
+ext__sweep,done,0,2026-10-29T08:46:09,2026-10-29T10:13:26,/home/husarion/benchmarks/final_runs_granite4-350m/ext__sweep/20261029-084616_llm_granite4-350m
+simple__sweep,failed,1,2026-10-29T10:14:18,2026-10-29T10:14:28,/home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep/20261028-103046_llm_granite4-350m
+medium__sweep,skipped,0,2026-10-29T10:14:28,2026-10-29T10:14:28,/home/husarion/benchmarks/final_runs_granite4-350m/medium__sweep/20261029-083334_llm_granite4-350m
+hard__sweep,skipped,0,2026-10-29T10:14:28,2026-10-29T10:14:28,/home/husarion/benchmarks/final_runs_granite4-350m/hard__sweep/20261029-083953_llm_granite4-350m
+ext__sweep,skipped,0,2026-10-29T10:14:28,2026-10-29T10:14:28,/home/husarion/benchmarks/final_runs_granite4-350m/ext__sweep/20261029-084616_llm_granite4-350m

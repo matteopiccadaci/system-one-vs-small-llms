@@ -1,0 +1,78 @@
+# 2026-10-26T10:18:15 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/20261026-101749/simple__sweep --note batch=20261026-101749 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 50
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5604 MiB available; 'tev1:4b-q4_K_M' needs about 3320 MiB (file 2655 MiB
+= 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/20261026-101749/simple__sweep/20261026-101819_s1_tev1-
+4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (50 identical requests)...
+determinism: {'requests': 50, 'text': 'Which are the available topics?', 
+'choices': {'get_topics': 50}, 'identical_choice': True, 'max_probability_diff':
+0.0}
+[  1/50] simple       #1    PASS  get_topics                    6566 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                    1600 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                    2963 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                    2021 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    5029 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                    1906 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                    1616 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                    2937 ms
+[  9/50] simple       #2    PASS  get_topics                    6686 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                    1466 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    5104 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    4971 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    2806 ms
+[ 14/50] simple       #3    PASS  get_topics                    6510 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                    1688 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                    4985 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                    1973 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                    2987 ms
+[ 19/50] simple       #4    PASS  get_topics                    6918 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                    2127 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                    2042 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                    2940 ms
+[ 23/50] simple       #5    PASS  get_topics                    6783 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                    1419 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                    1589 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                    1666 ms
+[ 27/50] simple       #6    PASS  get_topics                    6811 ms
+[ 28/50] simple       #7    PASS  get_topics                    6672 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    4986 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                    2004 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                    2790 ms
+[ 32/50] simple       #8    PASS  get_topics                    6922 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                    1491 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    4902 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                    1918 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                    1429 ms
+[ 37/50] simple       #9    PASS  get_topics                    6775 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                    1851 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                    4893 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                    2874 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    4973 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                    1996 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                    2836 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    5137 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    4835 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                    1892 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                    1596 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                    2863 ms
+[ 49/50] simple       #10   PASS  get_topics                    6698 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                    2850 ms
+all:36       pass 10/10 (100%)  latency mean 6734 ms, median 6775 ms
+L1:6         pass 10/10 (100%)  latency mean 1556 ms, median 1596 ms
+L3:18        pass 10/10 (100%)  latency mean 2885 ms, median 2874 ms
+L2:10        pass 10/10 (100%)  latency mean 1973 ms, median 1996 ms
+L4:25        pass 10/10 (100%)  latency mean 4981 ms, median 4985 ms
+Saved in 
+/home/husarion/benchmarks/20261026-101749/simple__sweep/20261026-101819_s1_tev1-
+4b-q4_K_M
+[rosbot] Benchmark finished.

@@ -1,0 +1,176 @@
+{
+  "run_id": "20261111-204132_llm_qwen3.5-2b-q8_0",
+  "started_at": "2026-11-11T20:41:32",
+  "completed": true,
+  "backend": "llm",
+  "model": "qwen3.5:2b-q8_0",
+  "model_digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+  "model_size_bytes": 2683396812,
+  "ollama_version": "0.40.6",
+  "ollama_host": "http://127.0.0.1:11434",
+  "ollama_options": null,
+  "request_timeout_s": 300.0,
+  "ollama_runtime": {
+    "parameters": "presence_penalty               1.5\ntemperature                    1\ntop_k                          20\ntop_p                          0.95",
+    "context_length_max": 262144,
+    "loaded_context_length": null
+  },
+  "hostname": "husarion",
+  "queries": {
+    "medium": "What do you see?",
+    "see_en": "Which objects are in front of you?",
+    "see_it": "Cosa vedi davanti a te?"
+  },
+  "queries_spec": [
+    {
+      "id": "medium",
+      "text": "What do you see?",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "args": {},
+      "tags": [
+        "legacy",
+        "perception"
+      ],
+      "group": "look_around"
+    },
+    {
+      "id": "see_en",
+      "text": "Which objects are in front of you?",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "perception"
+      ],
+      "group": "look_around"
+    },
+    {
+      "id": "see_it",
+      "text": "Cosa vedi davanti a te?",
+      "lang": "it",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "perception"
+      ],
+      "group": "look_around"
+    }
+  ],
+  "queries_fingerprint": "aa394dfabb8f5c7c",
+  "expected_tool": {
+    "medium": "look_around",
+    "see_en": "look_around",
+    "see_it": "look_around"
+  },
+  "expected_args": {
+    "medium": {},
+    "see_en": {},
+    "see_it": {}
+  },
+  "required_tools": [
+    "look_around"
+  ],
+  "n": 50,
+  "delay_s": 5.0,
+  "order": "blocks",
+  "seed": 0,
+  "tool_order": "server",
+  "selection_only": false,
+  "strict_args": false,
+  "dry_run": true,
+  "warmup": true,
+  "tools": {
+    "count": 36,
+    "fingerprint": "121ada5db163c750"
+  },
+  "prompts_fingerprint": "2621363c0e066449",
+  "nvpmodel": "",
+  "battery_at_start": {
+    "topic": "/battery_state",
+    "voltage": 12.61,
+    "percentage": null,
+    "power_supply_status": 1
+  },
+  "memory_available_mb_at_start": 5760,
+  "note": "rename look_around qwen3.5:2b-q8_0",
+  "versions": {
+    "python": "3.10.12",
+    "mcp": "2.3.0",
+    "httpx": "0.28.1"
+  },
+  "tool_sets": [
+    {
+      "label": "all",
+      "count": 36,
+      "seed": null,
+      "chars": 17660,
+      "fingerprint": "121ada5db163c750",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    }
+  ],
+  "cache_policy": "warm: the tools are the start of the prompt, so Ollama can reuse its cache inside a block",
+  "schedule": {
+    "requests": 150,
+    "fingerprint": "92f052c588fc6a24"
+  },
+  "clock": "synchronized",
+  "tegrastats": {
+    "interval_ms": 1000,
+    "log": "tegrastats.log",
+    "status": "recording"
+  },
+  "requests": 150,
+  "baseline": {
+    "start": "2026-11-11T20:41:38",
+    "end": "2026-11-11T20:42:08"
+  },
+  "measurement_start": "2026-11-11T20:45:09",
+  "finished_at": "2026-11-12T01:23:21",
+  "tegrastats_lines": 16785
+}

@@ -1,0 +1,11 @@
+A,tev1:0.8b-bf16,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-092659_s1_tev1-0.8b-bf16,2026-11-26 09:45:25
+A,tev1:4b-q4_K_M,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-095017_s1_tev1-4b-q4_K_M,2026-11-26 10:27:59
+A,d1:3b,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-103704_s1_d1-3b,2026-11-26 10:57:38
+A,d1-omni:600m-bf16,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-110018_s1_d1-omni-600m-bf16,2026-11-26 11:13:19
+A,granite4:350m,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-111446_llm_granite4-350m,2026-11-26 11:37:19
+A,granite4:3b,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-114056_llm_granite4-3b,2026-11-26 12:16:25
+A,qwen3.5:0.8b-bf16,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-122009_llm_qwen3.5-0.8b-bf16,2026-11-26 13:38:47
+A,qwen3.5:2b-q8_0,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-134314_llm_qwen3.5-2b-q8_0,2026-11-26 14:56:20
+A,nemotron-3-nano:4b-q4_K_M,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-150132_llm_nemotron-3-nano-4b-q4_K_M,2026-11-26 16:44:48
+A,lfm2.5-thinking:1.2b-bf16,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-164859_llm_lfm2.5-thinking-1.2b-bf16,2026-11-26 18:48:47
+A,qwen3.5:4b-q4_K_M,done,0,/home/husarion/MultiStepPlanning/runs_t1a/20261126-185423_llm_qwen3.5-4b-q4_K_M,2026-11-26 20:35:48

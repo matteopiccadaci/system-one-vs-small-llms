@@ -1,0 +1,146 @@
+# 2026-11-27T05:45:23 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 300 --schema-variants server enum --selection-only --require-tegrastats --out /home/husarion/benchmarks/t1b_granite4-350m/tag-t1b_schema__sweep__schemas --note batch=t1b_granite4-350m run=tag-t1b_schema__sweep__schemas --query-tags t1b_schema --tool-set L1 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4430 MiB available with 'granite4:350m' already loaded (file 676 MiB = 
+0.7 GB).
+Run folder: 
+/home/husarion/benchmarks/t1b_granite4-350m/tag-t1b_schema__sweep__schemas/20261
+127-054527_llm_granite4-350m
+tegrastats: recording
+80 request(s): 4 tool set(s) x 4 query(ies) x 5; at least 7 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/80] goto_suitcase_en #1    FAIL  move_robot                    2332 ms
+[  2/80] hard         #1    PASS  go_to_detected_object         2102 ms
+[  3/80] hard         #2    PASS  go_to_detected_object         2369 ms
+[  4/80] goto_backpack_en #1    FAIL  detect_ros_version            1759 ms
+[  5/80] hard         #1   [L1~enum:5] PASS  go_to_detected_object          992 
+ms
+[  6/80] goto_backpack_en #1   [L1~enum:5] FAIL  look_around                   
+1396 ms
+[  7/80] goto_person_en #1    FAIL  move_robot                    2244 ms
+[  8/80] goto_backpack_en #1   [L1~server:5] FAIL  look_around                  
+1151 ms
+[  9/80] goto_person_en #2    PASS  go_to_detected_object         1835 ms
+[ 10/80] hard         #3    PASS  go_to_detected_object         2178 ms
+[ 11/80] goto_suitcase_en #1    PASS  go_to_detected_object         2255 ms
+[ 12/80] goto_person_en #1   [L1~server:5] PASS  go_to_detected_object         
+1026 ms
+[ 13/80] goto_suitcase_en #1   [L1~enum:5] PASS  go_to_detected_object         
+1033 ms
+[ 14/80] goto_person_en #1   [L1~enum:5] FAIL  look_around                    
+772 ms
+[ 15/80] hard         #1   [L1~server:5] PASS  go_to_detected_object         
+1691 ms
+[ 16/80] goto_backpack_en #2   [L1~server:5] FAIL  look_around                  
+1247 ms
+[ 17/80] goto_backpack_en #2    FAIL  go_to_detected_object         1846 ms
+[ 18/80] goto_suitcase_en #2    PASS  go_to_detected_object         1950 ms
+[ 19/80] hard         #1    PASS  go_to_detected_object         1517 ms
+[ 20/80] goto_suitcase_en #1   [L1~server:5] PASS  go_to_detected_object        
+1023 ms
+[ 21/80] goto_person_en #1    PASS  go_to_detected_object         2256 ms
+[ 22/80] hard         #2   [L1~server:5] PASS  go_to_detected_object         
+1072 ms
+[ 23/80] goto_suitcase_en #2    FAIL  get_topic_type                1805 ms
+[ 24/80] goto_backpack_en #1    FAIL  get_node_details              2521 ms  
+Missing required tool arguments: node
+[ 25/80] hard         #2   [L1~enum:5] PASS  go_to_detected_object          859 
+ms
+[ 26/80] goto_person_en #2   [L1~server:5] PASS  go_to_detected_object          
+946 ms
+[ 27/80] goto_backpack_en #3   [L1~server:5] FAIL  look_around                  
+734 ms
+[ 28/80] hard         #2    PASS  go_to_detected_object         2616 ms
+[ 29/80] goto_person_en #2   [L1~enum:5] FAIL  look_around                   
+1410 ms
+[ 30/80] goto_suitcase_en #2   [L1~server:5] PASS  go_to_detected_object        
+1027 ms
+[ 31/80] goto_suitcase_en #3    PASS  go_to_detected_object         1856 ms
+[ 32/80] goto_backpack_en #2    FAIL  get_message_details           1385 ms
+[ 33/80] goto_person_en #3   [L1~enum:5] PASS  go_to_detected_object         
+1020 ms
+[ 34/80] goto_suitcase_en #3    PASS  go_to_detected_object         1447 ms
+[ 35/80] hard         #3   [L1~server:5] PASS  go_to_detected_object          
+971 ms
+[ 36/80] hard         #4   [L1~server:5] PASS  go_to_detected_object          
+949 ms
+[ 37/80] goto_suitcase_en #3   [L1~server:5] PASS  go_to_detected_object        
+946 ms
+[ 38/80] goto_suitcase_en #4    FAIL  get_action_status             1941 ms
+[ 39/80] goto_person_en #4   [L1~enum:5] PASS  go_to_detected_object          
+982 ms
+[ 40/80] goto_suitcase_en #5    FAIL  move_robot                    2023 ms
+[ 41/80] goto_person_en #2    PASS  go_to_detected_object         1731 ms
+[ 42/80] goto_backpack_en #4   [L1~server:5] FAIL  move_robot                   
+1658 ms
+[ 43/80] hard         #4    PASS  go_to_detected_object         2296 ms
+[ 44/80] goto_suitcase_en #2   [L1~enum:5] PASS  go_to_detected_object         
+1003 ms
+[ 45/80] hard         #3   [L1~enum:5] PASS  go_to_detected_object          979 
+ms
+[ 46/80] goto_person_en #3    PASS  go_to_detected_object         2113 ms
+[ 47/80] hard         #4   [L1~enum:5] PASS  go_to_detected_object         1115 
+ms
+[ 48/80] goto_backpack_en #3    FAIL  get_node_details              2218 ms  
+Missing required tool arguments: node
+[ 49/80] goto_suitcase_en #3   [L1~enum:5] PASS  go_to_detected_object          
+927 ms
+[ 50/80] goto_backpack_en #2   [L1~enum:5] FAIL  look_around                    
+873 ms
+[ 51/80] hard         #5   [L1~enum:5] PASS  go_to_detected_object          910 
+ms
+[ 52/80] hard         #5    PASS  go_to_detected_object         2312 ms
+[ 53/80] hard         #5   [L1~server:5] FAIL  -                              
+644 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 54/80] goto_person_en #3    PASS  go_to_detected_object        16208 ms
+[ 55/80] goto_person_en #3   [L1~server:5] PASS  go_to_detected_object          
+996 ms
+[ 56/80] goto_suitcase_en #4   [L1~server:5] PASS  go_to_detected_object        
+935 ms
+[ 57/80] goto_person_en #4   [L1~server:5] PASS  go_to_detected_object          
+937 ms
+[ 58/80] goto_suitcase_en #4    FAIL  get_action_status             1872 ms
+[ 59/80] goto_backpack_en #3    FAIL  get_node_details              1984 ms
+[ 60/80] goto_backpack_en #4    FAIL  get_parameters                2170 ms  
+Missing required tool arguments: node_name
+[ 61/80] goto_backpack_en #5    FAIL  look_around                   2051 ms
+[ 62/80] goto_backpack_en #3   [L1~enum:5] FAIL  look_around                   
+1431 ms
+[ 63/80] goto_suitcase_en #5    FAIL  move_robot                    2232 ms
+[ 64/80] goto_backpack_en #4   [L1~enum:5] FAIL  move_robot                    
+1390 ms
+[ 65/80] goto_backpack_en #5   [L1~server:5] PASS  go_to_detected_object        
+923 ms
+[ 66/80] goto_person_en #4    PASS  go_to_detected_object         2038 ms
+[ 67/80] goto_suitcase_en #4   [L1~enum:5] PASS  go_to_detected_object          
+981 ms
+[ 68/80] goto_suitcase_en #5   [L1~server:5] PASS  go_to_detected_object        
+983 ms
+[ 69/80] hard         #3    PASS  go_to_detected_object         2026 ms
+[ 70/80] goto_person_en #5   [L1~enum:5] PASS  go_to_detected_object         
+1022 ms
+[ 71/80] goto_person_en #4    PASS  go_to_detected_object         2266 ms
+[ 72/80] hard         #4    PASS  go_to_detected_object         2105 ms
+[ 73/80] goto_suitcase_en #5   [L1~enum:5] PASS  go_to_detected_object          
+997 ms
+[ 74/80] goto_backpack_en #4    FAIL  get_parameters                1758 ms
+[ 75/80] hard         #5    PASS  go_to_detected_object         1887 ms
+[ 76/80] goto_person_en #5    PASS  go_to_detected_object         2084 ms
+[ 77/80] goto_backpack_en #5   [L1~enum:5] PASS  go_to_detected_object         
+1005 ms
+[ 78/80] goto_person_en #5   [L1~server:5] PASS  go_to_detected_object         
+1678 ms
+[ 79/80] goto_backpack_en #5    FAIL  look_around                   1593 ms
+[ 80/80] goto_person_en #5    PASS  go_to_detected_object         1813 ms
+all~server:36 pass 12/20 (60%)  latency mean 2747 ms, median 2178 ms
+L1~enum:5    pass 14/20 (70%)  latency mean 1055 ms, median 1003 ms
+all~enum:36  pass 11/20 (55%)  latency mean 2002 ms, median 2038 ms
+L1~server:5  pass 15/20 (75%)  latency mean 1077 ms, median 996 ms
+Saved in 
+/home/husarion/benchmarks/t1b_granite4-350m/tag-t1b_schema__sweep__schemas/20261
+127-054527_llm_granite4-350m
+[rosbot] Benchmark finished.

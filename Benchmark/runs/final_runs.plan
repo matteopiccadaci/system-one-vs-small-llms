@@ -1,0 +1,7 @@
+granite4:350m simple,medium,hard,ext SELECTION_ONLY=1
+granite4:3b simple,medium,hard,ext SELECTION_ONLY=1
+qwen3.5:0.8b-bf16 simple,medium,hard SELECTION_ONLY=1 REQUEST_TIMEOUT=120
+qwen3.5:2b-q8_0 simple,medium,hard SELECTION_ONLY=1 REQUEST_TIMEOUT=120
+qwen3.5:4b-q4_K_M simple,medium,hard SELECTION_ONLY=1 REQUEST_TIMEOUT=120
+nemotron-3-nano:4b-q4_K_M simple,medium,hard SELECTION_ONLY=1 REQUEST_TIMEOUT=120
+lfm2.5-thinking:1.2b-bf16 simple,medium,hard SELECTION_ONLY=1 REQUEST_TIMEOUT=120

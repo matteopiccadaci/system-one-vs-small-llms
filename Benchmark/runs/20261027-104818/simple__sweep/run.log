@@ -1,0 +1,95 @@
+# 2026-10-27T10:48:41 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --require-tegrastats --out /home/husarion/benchmarks/20261027-104818/simple__sweep --note batch=20261027-104818 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4811 MiB available; 'lfm2.5-thinking:1.2b-bf16' needs about 2859 MiB 
+(file 2235 MiB = 2.3 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/20261027-104818/simple__sweep/20261027-104845_llm_lfm2
+.5-thinking-1.2b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10   45.7 s  about 6.9 min in all
+Traceback (most recent call last):
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_async/connection_pool.py", line 236, in handle_async_request
+    response = await connection.handle_async_request(
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_async/connection.py", line 103, in handle_async_request
+    return await self._connection.handle_async_request(request)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_async/http11.py", line 136, in handle_async_request
+    raise exc
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_async/http11.py", line 106, in handle_async_request
+    ) = await self._receive_response_headers(**kwargs)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_async/http11.py", line 177, in _receive_response_headers
+    event = await self._receive_event(timeout=timeout)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_async/http11.py", line 217, in _receive_event
+    data = await self._network_stream.read(
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_backends/anyio.py", line 32, in read
+    with map_exceptions(exc_map):
+  File "/usr/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/husarion/MCP/ollama-mcp-client/llm.py", line 37, in chat
+    response = await self._http.post("/api/chat", json=payload)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1859, in post
+    return await self.request(
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/husarion/MCP/.venv/lib/python3.10/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/husarion/MCP/.venv/bin/rosbot-bench-llm", line 6, in <module>
+    sys.exit(main_llm())
+  File "/home/husarion/MCP/ollama-mcp-client/bench.py", line 1291, in main_llm
+    _main("llm")
+  File "/home/husarion/MCP/ollama-mcp-client/bench.py", line 1277, in _main
+    sys.exit(asyncio.run(run_guarded(parse_args(backend, argv), backend)))
+  File "/usr/lib/python3.10/asyncio/runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "/home/husarion/MCP/ollama-mcp-client/bench.py", line 1269, in run_guarded
+    return await run(args, backend)
+  File "/home/husarion/MCP/ollama-mcp-client/bench.py", line 1195, in run
+    meta["determinism"] = await check_determinism(
+  File "/home/husarion/MCP/ollama-mcp-client/bench.py", line 612, in check_determinism
+    replies.append(await agent.handle(text, **kwargs))
+  File "/home/husarion/MCP/ollama-mcp-client/llm_agent.py", line 86, in handle
+    message = await self.llm.chat(messages, tools=[spec.ollama_schema() for spec in ordered])
+  File "/home/husarion/MCP/ollama-mcp-client/llm.py", line 39, in chat
+    raise OllamaError(f"Chat request failed: {type(e).__name__}: {e}") from e
+ollama_api.OllamaError: Chat request failed: ReadTimeout: 
+[rosbot] Benchmark finished.

@@ -1,0 +1,85 @@
+# 2026-10-29T15:17:14 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_qwen3.5-2b-q8_0/medium__sweep --note batch=final_runs_qwen3.5-2b-q8_0 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] Starting the ZED (camera_model: zed2); right after power-on this can take 1-2 minutes...
+[rosbot] waiting for the pose on /zed/zed_node/pose .....
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 878 MiB available with 'qwen3.5:2b-q8_0' already loaded (file 2559 MiB =
+2.7 GB).
+Run folder: 
+/home/husarion/benchmarks/final_runs_qwen3.5-2b-q8_0/medium__sweep/20261029-1517
+39_llm_qwen3.5-2b-q8_0
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: Ollama chat HTTP 500: model runner has unexpectedly stopped, 
+this may be due to resource limitations or an internal error, check ollama 
+server logs for details
+[  1/50] medium       #1    PASS  get_zed_object_labels        59384 ms
+[  2/50] medium       #1   [L1:5] PASS  get_zed_object_labels         6190 ms
+[  3/50] medium       #1   [L3:18] PASS  get_zed_object_labels        10048 ms
+[  4/50] medium       #1   [L2:10] FAIL  no_tool                      23221 ms
+[  5/50] medium       #1   [L4:25] PASS  get_zed_object_labels        12573 ms
+[  6/50] medium       #2   [L2:10] PASS  get_zed_object_labels         8259 ms
+[  7/50] medium       #2   [L1:5] PASS  get_zed_object_labels         7267 ms
+[  8/50] medium       #2   [L3:18] FAIL  get_topics                   17627 ms
+[  9/50] medium       #2    PASS  get_zed_object_labels        19142 ms
+[ 10/50] medium       #3   [L1:5] FAIL  -                            10857 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 11/50] medium       #2   [L4:25] PASS  get_zed_object_labels        54787 ms
+[ 12/50] medium       #3   [L4:25] PASS  get_zed_object_labels         8715 ms
+[ 13/50] medium       #3   [L3:18] PASS  get_zed_object_labels         5989 ms
+[ 14/50] medium       #3    PASS  get_zed_object_labels        15270 ms
+[ 15/50] medium       #4   [L1:5] PASS  get_zed_object_labels        13197 ms
+[ 16/50] medium       #4   [L4:25] PASS  get_zed_object_labels        12896 ms
+[ 17/50] medium       #3   [L2:10] PASS  get_zed_object_labels         8745 ms
+[ 18/50] medium       #4   [L3:18] FAIL  -                            10968 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 19/50] medium       #4    FAIL  no_tool                      70178 ms
+[ 20/50] medium       #4   [L2:10] PASS  get_zed_object_labels         8483 ms
+[ 21/50] medium       #5   [L2:10] FAIL  no_tool                      16853 ms
+[ 22/50] medium       #5   [L3:18] FAIL  detect_ros_version           11954 ms
+[ 23/50] medium       #5    FAIL  no_tool                      32591 ms
+[ 24/50] medium       #5   [L1:5] PASS  get_zed_object_labels         5296 ms
+[ 25/50] medium       #6   [L1:5] FAIL  no_tool                      20073 ms
+[ 26/50] medium       #7   [L1:5] FAIL  no_tool                      12536 ms
+[ 27/50] medium       #6    FAIL  -                            10728 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 28/50] medium       #7    PASS  get_zed_object_labels        62590 ms
+[ 29/50] medium       #5   [L4:25] FAIL  no_tool                      28706 ms
+[ 30/50] medium       #6   [L2:10] PASS  get_zed_object_labels        17314 ms
+[ 31/50] medium       #6   [L3:18] PASS  get_zed_object_labels         9253 ms
+[ 32/50] medium       #8    FAIL  no_tool                      30740 ms
+[ 33/50] medium       #8   [L1:5] PASS  get_zed_object_labels         5409 ms
+[ 34/50] medium       #6   [L4:25] PASS  get_zed_object_labels         9819 ms
+[ 35/50] medium       #7   [L2:10] FAIL  -                            10689 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 36/50] medium       #9   [L1:5] PASS  get_zed_object_labels        50196 ms
+[ 37/50] medium       #9    PASS  get_zed_object_labels         9346 ms
+[ 38/50] medium       #8   [L2:10] PASS  get_zed_object_labels         5898 ms
+[ 39/50] medium       #7   [L4:25] PASS  get_zed_object_labels        13486 ms
+[ 40/50] medium       #7   [L3:18] FAIL  get_nodes                    16746 ms
+[ 41/50] medium       #8   [L4:25] PASS  get_zed_object_labels        16128 ms
+[ 42/50] medium       #9   [L2:10] FAIL  -                           120112 ms  
+Chat request timed out: no answer after 120 s (ReadTimeout).
+[ 43/50] medium       #8   [L3:18] PASS  get_zed_object_labels        54737 ms
+[ 44/50] medium       #9   [L4:25] PASS  get_zed_object_labels        10804 ms
+[ 45/50] medium       #10  [L4:25] PASS  get_zed_object_labels        20424 ms
+[ 46/50] medium       #10  [L2:10] PASS  get_zed_object_labels        12277 ms
+[ 47/50] medium       #10  [L1:5] PASS  get_zed_object_labels         6912 ms
+[ 48/50] medium       #9   [L3:18] PASS  get_zed_object_labels        16438 ms
+[ 49/50] medium       #10   FAIL  -                            45677 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 50/50] medium       #10  [L3:18] PASS  get_zed_object_labels        60201 ms
+all:36       pass 5/10 (50%)  latency mean 35565 ms, median 32591 ms
+L1:5         pass 7/10 (70%)  latency mean 13793 ms, median 10857 ms
+L3:18        pass 6/10 (60%)  latency mean 21396 ms, median 16438 ms
+L2:10        pass 6/10 (60%)  latency mean 23185 ms, median 12277 ms
+L4:25        pass 9/10 (90%)  latency mean 18834 ms, median 13486 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_qwen3.5-2b-q8_0/medium__sweep/20261029-1517
+39_llm_qwen3.5-2b-q8_0
+[rosbot] Benchmark finished.
+[rosbot] Stopping zed...

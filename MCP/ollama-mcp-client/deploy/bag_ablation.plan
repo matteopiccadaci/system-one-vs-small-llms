@@ -1,0 +1,12 @@
+# The bag/backpack test (Benchmark/NOTA_BAG_BACKPACK.md): the query `hard` ("Go towards the bag.") for the two LLMs
+# that write `backpack`, with go_to_detected_object described in three ways. Same settings as the October runs
+# (SELECTION_ONLY, REQUEST_TIMEOUT for qwen, ZED on, REPS 10 x 5 tool levels = 50 requests per run); no determinism
+# check (granite4:3b and qwen3.5:2b already answered the same way 10 times out of 10).
+#   bench_models.sh ~/MCP/ollama-mcp-client/deploy/bag_ablation.plan --name bag_ablation --detach
+# About 45 min for granite4:3b and 80 min for qwen3.5:2b-q8_0, plus the downloads.
+granite4:3b       hard  SELECTION_ONLY=1 DETERMINISM=0 SCHEMA_VARIANT=server
+granite4:3b       hard  SELECTION_ONLY=1 DETERMINISM=0 SCHEMA_VARIANT=neutral
+granite4:3b       hard  SELECTION_ONLY=1 DETERMINISM=0 SCHEMA_VARIANT=enum
+qwen3.5:2b-q8_0   hard  SELECTION_ONLY=1 DETERMINISM=0 REQUEST_TIMEOUT=120 SCHEMA_VARIANT=server
+qwen3.5:2b-q8_0   hard  SELECTION_ONLY=1 DETERMINISM=0 REQUEST_TIMEOUT=120 SCHEMA_VARIANT=neutral
+qwen3.5:2b-q8_0   hard  SELECTION_ONLY=1 DETERMINISM=0 REQUEST_TIMEOUT=120 SCHEMA_VARIANT=enum

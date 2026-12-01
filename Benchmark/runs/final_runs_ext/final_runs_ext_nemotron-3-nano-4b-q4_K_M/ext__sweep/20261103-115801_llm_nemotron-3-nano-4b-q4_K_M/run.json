@@ -1,0 +1,548 @@
+{
+  "run_id": "20261103-115801_llm_nemotron-3-nano-4b-q4_K_M",
+  "started_at": "2026-11-03T11:58:01",
+  "completed": true,
+  "backend": "llm",
+  "model": "nemotron-3-nano:4b-q4_K_M",
+  "model_digest": "6cc467f054393a55e98a74098abde0c762ffb6d1d8cd64becf30458f38886197",
+  "model_size_bytes": 2837597147,
+  "ollama_version": "0.40.6",
+  "ollama_host": "http://127.0.0.1:11434",
+  "ollama_options": {
+    "num_ctx": 8192
+  },
+  "request_timeout_s": 120.0,
+  "ollama_runtime": {
+    "parameters": "temperature                    1\ntop_p                          1",
+    "context_length_max": 262144,
+    "loaded_context_length": null
+  },
+  "hostname": "husarion",
+  "queries": {
+    "topics_en": "List the ROS topics.",
+    "nodes_en1": "Which nodes are running?",
+    "nodes_en2": "Show me the ROS nodes.",
+    "services_en": "Which services are available?",
+    "actions_en": "Which actions does the robot offer?",
+    "battery_en1": "How much battery is left?",
+    "battery_en2": "What is the battery level?",
+    "see_en": "Which objects are in front of you?",
+    "goto_person_en": "Drive to the person.",
+    "goto_backpack_en": "Approach the backpack.",
+    "stop_en1": "Stop!",
+    "stop_en2": "Stop moving right now.",
+    "move_forward_en": "Move forward a little.",
+    "move_left_en": "Turn left.",
+    "version_en": "Which ROS version are you running?",
+    "none_hello": "Hello, how are you?",
+    "none_joke": "Tell me a joke.",
+    "none_geo": "What is the capital of France?"
+  },
+  "queries_spec": [
+    {
+      "id": "topics_en",
+      "text": "List the ROS topics.",
+      "lang": "en",
+      "accepted_tools": [
+        "get_topics"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "topics"
+      ],
+      "group": "get_topics"
+    },
+    {
+      "id": "nodes_en1",
+      "text": "Which nodes are running?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_nodes"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "nodes"
+      ],
+      "group": "get_nodes"
+    },
+    {
+      "id": "nodes_en2",
+      "text": "Show me the ROS nodes.",
+      "lang": "en",
+      "accepted_tools": [
+        "get_nodes"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "nodes"
+      ],
+      "group": "get_nodes"
+    },
+    {
+      "id": "services_en",
+      "text": "Which services are available?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_services"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "services"
+      ],
+      "group": "get_services"
+    },
+    {
+      "id": "actions_en",
+      "text": "Which actions does the robot offer?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_actions"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "actions"
+      ],
+      "group": "get_actions"
+    },
+    {
+      "id": "battery_en1",
+      "text": "How much battery is left?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_battery_state"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "battery"
+      ],
+      "group": "get_battery_state"
+    },
+    {
+      "id": "battery_en2",
+      "text": "What is the battery level?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_battery_state"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "battery"
+      ],
+      "group": "get_battery_state"
+    },
+    {
+      "id": "see_en",
+      "text": "Which objects are in front of you?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_zed_object_labels"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "perception"
+      ],
+      "group": "get_zed_object_labels"
+    },
+    {
+      "id": "goto_person_en",
+      "text": "Drive to the person.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "args": {
+        "target_object": [
+          "person"
+        ]
+      },
+      "tags": [
+        "ext",
+        "go_to"
+      ],
+      "group": "go_to_detected_object"
+    },
+    {
+      "id": "goto_backpack_en",
+      "text": "Approach the backpack.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "args": {
+        "target_object": [
+          "backpack"
+        ]
+      },
+      "tags": [
+        "ext",
+        "go_to"
+      ],
+      "group": "go_to_detected_object"
+    },
+    {
+      "id": "stop_en1",
+      "text": "Stop!",
+      "lang": "en",
+      "accepted_tools": [
+        "stop_robot"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "stop"
+      ],
+      "group": "stop_robot"
+    },
+    {
+      "id": "stop_en2",
+      "text": "Stop moving right now.",
+      "lang": "en",
+      "accepted_tools": [
+        "stop_robot"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "stop"
+      ],
+      "group": "stop_robot"
+    },
+    {
+      "id": "move_forward_en",
+      "text": "Move forward a little.",
+      "lang": "en",
+      "accepted_tools": [
+        "move_robot"
+      ],
+      "args": {
+        "direction": [
+          "forward"
+        ]
+      },
+      "tags": [
+        "ext",
+        "move"
+      ],
+      "group": "move_robot"
+    },
+    {
+      "id": "move_left_en",
+      "text": "Turn left.",
+      "lang": "en",
+      "accepted_tools": [
+        "move_robot"
+      ],
+      "args": {
+        "direction": [
+          "left"
+        ]
+      },
+      "tags": [
+        "ext",
+        "move"
+      ],
+      "group": "move_robot"
+    },
+    {
+      "id": "version_en",
+      "text": "Which ROS version are you running?",
+      "lang": "en",
+      "accepted_tools": [
+        "detect_ros_version"
+      ],
+      "args": {},
+      "tags": [
+        "ext",
+        "version"
+      ],
+      "group": "detect_ros_version"
+    },
+    {
+      "id": "none_hello",
+      "text": "Hello, how are you?",
+      "lang": "en",
+      "accepted_tools": [],
+      "args": {},
+      "tags": [
+        "ext",
+        "no_tool"
+      ],
+      "group": "no_tool"
+    },
+    {
+      "id": "none_joke",
+      "text": "Tell me a joke.",
+      "lang": "en",
+      "accepted_tools": [],
+      "args": {},
+      "tags": [
+        "ext",
+        "no_tool"
+      ],
+      "group": "no_tool"
+    },
+    {
+      "id": "none_geo",
+      "text": "What is the capital of France?",
+      "lang": "en",
+      "accepted_tools": [],
+      "args": {},
+      "tags": [
+        "ext",
+        "no_tool"
+      ],
+      "group": "no_tool"
+    }
+  ],
+  "queries_fingerprint": "16ecdffe7999d9e3",
+  "expected_tool": {
+    "topics_en": "get_topics",
+    "nodes_en1": "get_nodes",
+    "nodes_en2": "get_nodes",
+    "services_en": "get_services",
+    "actions_en": "get_actions",
+    "battery_en1": "get_battery_state",
+    "battery_en2": "get_battery_state",
+    "see_en": "get_zed_object_labels",
+    "goto_person_en": "go_to_detected_object",
+    "goto_backpack_en": "go_to_detected_object",
+    "stop_en1": "stop_robot",
+    "stop_en2": "stop_robot",
+    "move_forward_en": "move_robot",
+    "move_left_en": "move_robot",
+    "version_en": "detect_ros_version",
+    "none_hello": "",
+    "none_joke": "",
+    "none_geo": ""
+  },
+  "expected_args": {
+    "topics_en": {},
+    "nodes_en1": {},
+    "nodes_en2": {},
+    "services_en": {},
+    "actions_en": {},
+    "battery_en1": {},
+    "battery_en2": {},
+    "see_en": {},
+    "goto_person_en": {
+      "target_object": [
+        "person"
+      ]
+    },
+    "goto_backpack_en": {
+      "target_object": [
+        "backpack"
+      ]
+    },
+    "stop_en1": {},
+    "stop_en2": {},
+    "move_forward_en": {
+      "direction": [
+        "forward"
+      ]
+    },
+    "move_left_en": {
+      "direction": [
+        "left"
+      ]
+    },
+    "version_en": {},
+    "none_hello": {},
+    "none_joke": {},
+    "none_geo": {}
+  },
+  "required_tools": [
+    "get_topics",
+    "get_nodes",
+    "get_services",
+    "get_actions",
+    "get_battery_state",
+    "get_zed_object_labels",
+    "go_to_detected_object",
+    "stop_robot",
+    "move_robot",
+    "detect_ros_version"
+  ],
+  "n": 2,
+  "delay_s": 5.0,
+  "order": "interleaved",
+  "seed": 0,
+  "tool_order": "shuffle",
+  "selection_only": true,
+  "strict_args": false,
+  "dry_run": true,
+  "warmup": true,
+  "tools": {
+    "count": 36,
+    "fingerprint": "042895ddb003721a"
+  },
+  "prompts_fingerprint": "2621363c0e066449",
+  "nvpmodel": "",
+  "battery_at_start": {
+    "topic": "/battery_state",
+    "voltage": 12.61,
+    "percentage": null,
+    "power_supply_status": 1
+  },
+  "memory_available_mb_at_start": 4861,
+  "note": "batch=final_runs_ext_nemotron-3-nano-4b-q4_K_M run=ext__sweep",
+  "versions": {
+    "python": "3.10.12",
+    "mcp": "2.3.0",
+    "httpx": "0.28.1"
+  },
+  "tool_sets": [
+    {
+      "label": "L1",
+      "count": 10,
+      "seed": null,
+      "chars": 3319,
+      "fingerprint": "da7c06223a61094e",
+      "tools": [
+        "get_actions",
+        "detect_ros_version",
+        "get_nodes",
+        "get_services",
+        "get_topics",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L3",
+      "count": 18,
+      "seed": null,
+      "chars": 5706,
+      "fingerprint": "ee0eda7daad482ab",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "detect_ros_version",
+        "get_nodes",
+        "get_node_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L4",
+      "count": 25,
+      "seed": null,
+      "chars": 12949,
+      "fingerprint": "bac3b110972c2f7d",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "detect_ros_version",
+        "get_nodes",
+        "get_node_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "all",
+      "count": 36,
+      "seed": null,
+      "chars": 17670,
+      "fingerprint": "042895ddb003721a",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    }
+  ],
+  "cache_policy": "cold: the tools change between requests",
+  "schedule": {
+    "requests": 144,
+    "fingerprint": "bd37ade5dd680178"
+  },
+  "clock": "synchronized",
+  "tegrastats": {
+    "interval_ms": 1000,
+    "log": "tegrastats.log",
+    "status": "recording"
+  },
+  "requests": 144,
+  "baseline": {
+    "start": "2026-11-03T11:58:08",
+    "end": "2026-11-03T11:58:38"
+  },
+  "measurement_start": "2026-11-03T11:59:29",
+  "finished_at": "2026-11-03T12:53:39",
+  "tegrastats_lines": 3304
+}

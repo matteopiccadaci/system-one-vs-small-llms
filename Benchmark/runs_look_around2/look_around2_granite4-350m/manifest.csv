@@ -1,0 +1,5 @@
+label,status,exit_code,started_at,ended_at,run_folder
+medium__sweep,failed,1,2026-11-17T08:59:54,2026-11-17T09:00:02,/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep/20261117-085359_llm_granite4-350m
+id-see_en__sweep,done,0,2026-11-17T09:00:02,2026-11-17T09:06:20,/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/id-see_en__sweep/20261117-090006_llm_granite4-350m
+medium__sweep,resumed,0,2026-11-23T12:02:18,2026-11-23T12:06:33,/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep/20261123-120027_llm_granite4-350m
+id-see_en__sweep,skipped,0,2026-11-23T12:06:33,2026-11-23T12:06:33,/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/id-see_en__sweep/20261117-090006_llm_granite4-350m

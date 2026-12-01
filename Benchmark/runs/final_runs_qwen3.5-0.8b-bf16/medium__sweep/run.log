@@ -1,0 +1,76 @@
+# 2026-10-29T14:22:07 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_qwen3.5-0.8b-bf16/medium__sweep --note batch=final_runs_qwen3.5-0.8b-bf16 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4638 MiB available with 'qwen3.5:0.8b-bf16' already loaded (file 1684 
+MiB = 1.8 GB).
+Run folder: 
+/home/husarion/benchmarks/final_runs_qwen3.5-0.8b-bf16/medium__sweep/20261029-14
+2214_llm_qwen3.5-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] medium       #1    PASS  get_zed_object_labels        41290 ms
+[  2/50] medium       #1   [L1:5] PASS  get_zed_object_labels         7600 ms
+[  3/50] medium       #1   [L3:18] FAIL  get_topics                    6858 ms
+[  4/50] medium       #1   [L2:10] PASS  get_zed_object_labels        27276 ms
+[  5/50] medium       #1   [L4:25] FAIL  get_services                 11695 ms
+[  6/50] medium       #2   [L2:10] PASS  get_zed_object_labels         8962 ms
+[  7/50] medium       #2   [L1:5] FAIL  get_battery_state             9843 ms
+[  8/50] medium       #2   [L3:18] FAIL  no_tool                      21711 ms
+[  9/50] medium       #2    FAIL  no_tool                      28865 ms
+[ 10/50] medium       #3   [L1:5] PASS  get_zed_object_labels        15717 ms
+[ 11/50] medium       #2   [L4:25] PASS  get_zed_object_labels         8228 ms
+[ 12/50] medium       #3   [L4:25] PASS  get_zed_object_labels        11267 ms
+[ 13/50] medium       #3   [L3:18] FAIL  get_nodes                    32485 ms
+[ 14/50] medium       #3    PASS  get_zed_object_labels        10716 ms
+[ 15/50] medium       #4   [L1:5] FAIL  no_tool                      18425 ms
+[ 16/50] medium       #4   [L4:25] FAIL  get_nodes                    15700 ms
+[ 17/50] medium       #3   [L2:10] PASS  get_zed_object_labels        19445 ms
+[ 18/50] medium       #4   [L3:18] FAIL  -                            10586 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 19/50] medium       #4    FAIL  no_tool                      45594 ms
+[ 20/50] medium       #4   [L2:10] FAIL  go_to_detected_object        17310 ms
+[ 21/50] medium       #5   [L2:10] PASS  get_zed_object_labels        22596 ms
+[ 22/50] medium       #5   [L3:18] PASS  get_zed_object_labels         9654 ms
+[ 23/50] medium       #5    FAIL  get_topics                   15777 ms
+[ 24/50] medium       #5   [L1:5] PASS  get_zed_object_labels        11546 ms
+[ 25/50] medium       #6   [L1:5] FAIL  get_battery_state            15477 ms
+[ 26/50] medium       #7   [L1:5] FAIL  no_tool                      23445 ms
+[ 27/50] medium       #6    FAIL  analyze_previously_received_image     13037 ms
+[ 28/50] medium       #7    FAIL  no_tool                      21756 ms
+[ 29/50] medium       #5   [L4:25] FAIL  no_tool                      26096 ms
+[ 30/50] medium       #6   [L2:10] PASS  get_zed_object_labels         8545 ms
+[ 31/50] medium       #6   [L3:18] FAIL  get_nodes                     8806 ms
+[ 32/50] medium       #8    PASS  get_zed_object_labels        14073 ms
+[ 33/50] medium       #8   [L1:5] PASS  get_zed_object_labels        18668 ms
+[ 34/50] medium       #6   [L4:25] FAIL  no_tool                      10481 ms
+[ 35/50] medium       #7   [L2:10] FAIL  get_nodes                     9643 ms
+[ 36/50] medium       #9   [L1:5] FAIL  -                            10558 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 37/50] medium       #9    FAIL  no_tool                      57323 ms
+[ 38/50] medium       #8   [L2:10] FAIL  no_tool                      25403 ms
+[ 39/50] medium       #7   [L4:25] FAIL  get_nodes                    13469 ms
+[ 40/50] medium       #7   [L3:18] PASS  get_zed_object_labels        27809 ms
+[ 41/50] medium       #8   [L4:25] PASS  get_zed_object_labels        12916 ms
+[ 42/50] medium       #9   [L2:10] PASS  get_zed_object_labels        15332 ms
+[ 43/50] medium       #8   [L3:18] FAIL  get_nodes                    14478 ms
+[ 44/50] medium       #9   [L4:25] FAIL  no_tool                      34938 ms
+[ 45/50] medium       #10  [L4:25] PASS  get_zed_object_labels        20688 ms
+[ 46/50] medium       #10  [L2:10] PASS  get_zed_object_labels        15179 ms
+[ 47/50] medium       #10  [L1:5] PASS  get_zed_object_labels        13486 ms
+[ 48/50] medium       #9   [L3:18] FAIL  get_topics                   27336 ms
+[ 49/50] medium       #10   FAIL  no_tool                      24195 ms
+[ 50/50] medium       #10  [L3:18] PASS  get_zed_object_labels        20443 ms
+all:36       pass 3/10 (30%)  latency mean 27263 ms, median 24195 ms
+L1:5         pass 5/10 (50%)  latency mean 14477 ms, median 15477 ms
+L3:18        pass 3/10 (30%)  latency mean 18017 ms, median 20443 ms
+L2:10        pass 7/10 (70%)  latency mean 16969 ms, median 17310 ms
+L4:25        pass 4/10 (40%)  latency mean 16548 ms, median 13469 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_qwen3.5-0.8b-bf16/medium__sweep/20261029-14
+2214_llm_qwen3.5-0.8b-bf16
+[rosbot] Benchmark finished.

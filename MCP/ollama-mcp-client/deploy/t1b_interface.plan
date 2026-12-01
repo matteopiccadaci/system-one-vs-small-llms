@@ -1,0 +1,20 @@
+# T1-B (paper 2, On-CPS): the tool interface, mixed inside each run, with control queries.
+# Run by t1_run.sh, or by hand:  bench_models.sh t1b_interface.plan --name t1b -- --toolsets "L1 all"
+#
+# name arm (tag t1b_name: 8 perception queries + 6 control queries that do not use the tool): every tool set twice in
+#   the same run, with look_around and with its old name get_zed_object_labels, in the same tool order (pairs).
+# schema arm (tag t1b_schema, LLMs only: 4 go_to queries): go_to_detected_object as the server describes it and with
+#   target_object as an enum of the values System One chooses from, mixed in the same run.
+# Tool sets L1 and all (given with -- --toolsets "L1 all"). ZED on (bench_matrix.sh starts it for every model).
+# System One as in October (the read-only tool runs); the LLMs with SELECTION_ONLY=1, NUM_CTX 8192 (bench_matrix's default)
+# and the same REQUEST_TIMEOUT for all. No determinism check (DETERMINISM=0): it is known, and it costs time.
+tev1:4b-q4_K_M             tag:t1b_name    REPS=3 DETERMINISM=0 NAME_VARIANT=look_around=get_zed_object_labels
+d1:3b                      tag:t1b_name    REPS=3 DETERMINISM=0 NAME_VARIANT=look_around=get_zed_object_labels
+granite4:3b                tag:t1b_name    REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+granite4:3b                tag:t1b_schema  REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum
+qwen3.5:0.8b-bf16          tag:t1b_name    REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+qwen3.5:0.8b-bf16          tag:t1b_schema  REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum
+granite4:350m              tag:t1b_name    REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+granite4:350m              tag:t1b_schema  REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum
+lfm2.5-thinking:1.2b-bf16  tag:t1b_name    REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+lfm2.5-thinking:1.2b-bf16  tag:t1b_schema  REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum

@@ -1,0 +1,1511 @@
+model,backend,query,tool_order,tools_fingerprint,tool_set,tools_count,expected_tool,selected_tool,count,percentage
+d1-omni:600m-bf16,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,move_robot,4,40.00
+d1-omni:600m-bf16,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,3,30.00
+d1-omni:600m-bf16,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,3,30.00
+d1-omni:600m-bf16,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,move_robot,10,100.00
+d1-omni:600m-bf16,s1,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,10,100.00
+d1-omni:600m-bf16,s1,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,move_robot,9,90.00
+d1-omni:600m-bf16,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,1,10.00
+d1-omni:600m-bf16,s1,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,move_robot,10,100.00
+d1-omni:600m-bf16,s1,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,6,60.00
+d1-omni:600m-bf16,s1,none_hello,shuffle,da7c06223a61094e,L1,10,,get_actions,4,40.00
+d1-omni:600m-bf16,s1,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,move_robot,10,100.00
+d1-omni:600m-bf16,s1,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,10,100.00
+d1-omni:600m-bf16,s1,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+d1-omni:600m-bf16,s1,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+d1-omni:600m-bf16,s1,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,8,80.00
+d1-omni:600m-bf16,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,no_tool,2,20.00
+d1-omni:600m-bf16,s1,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,6,60.00
+d1-omni:600m-bf16,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_actions,4,40.00
+d1-omni:600m-bf16,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,move_robot,9,90.00
+d1-omni:600m-bf16,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,1,10.00
+d1-omni:600m-bf16,s1,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,10,100.00
+d1-omni:600m-bf16,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,move_robot,10,100.00
+d1-omni:600m-bf16,s1,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,10,100.00
+d1-omni:600m-bf16,s1,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,move_robot,10,100.00
+d1-omni:600m-bf16,s1,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,move_robot,9,90.00
+d1-omni:600m-bf16,s1,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,no_tool,1,10.00
+d1-omni:600m-bf16,s1,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,move_robot,10,100.00
+d1-omni:600m-bf16,s1,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,10,100.00
+d1-omni:600m-bf16,s1,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,9,90.00
+d1-omni:600m-bf16,s1,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,no_tool,1,10.00
+d1-omni:600m-bf16,s1,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+d1-omni:600m-bf16,s1,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,no_tool,5,50.00
+d1-omni:600m-bf16,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,3,30.00
+d1-omni:600m-bf16,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,get_nodes,2,20.00
+d1-omni:600m-bf16,s1,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,10,100.00
+d1-omni:600m-bf16,s1,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,10,100.00
+d1-omni:600m-bf16,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,6,60.00
+d1-omni:600m-bf16,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,call_service,3,30.00
+d1-omni:600m-bf16,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,move_robot,1,10.00
+d1-omni:600m-bf16,s1,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,8,80.00
+d1-omni:600m-bf16,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,no_tool,2,20.00
+d1-omni:600m-bf16,s1,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,10,100.00
+d1-omni:600m-bf16,s1,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,move_robot,10,100.00
+d1-omni:600m-bf16,s1,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,10,100.00
+d1-omni:600m-bf16,s1,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+d1-omni:600m-bf16,s1,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+d1-omni:600m-bf16,s1,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,no_tool,6,60.00
+d1-omni:600m-bf16,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,call_service,2,20.00
+d1-omni:600m-bf16,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,1,10.00
+d1-omni:600m-bf16,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,get_nodes,1,10.00
+d1-omni:600m-bf16,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,10,100.00
+d1-omni:600m-bf16,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,9,90.00
+d1-omni:600m-bf16,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,1,10.00
+d1-omni:600m-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,8,80.00
+d1-omni:600m-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,no_tool,2,20.00
+d1-omni:600m-bf16,s1,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+d1-omni:600m-bf16,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,6,60.00
+d1-omni:600m-bf16,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,no_tool,4,40.00
+d1-omni:600m-bf16,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,7,70.00
+d1-omni:600m-bf16,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,no_tool,3,30.00
+d1-omni:600m-bf16,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+d1-omni:600m-bf16,s1,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+d1-omni:600m-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,8,80.00
+d1-omni:600m-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,get_parameter,1,10.00
+d1-omni:600m-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,call_service,1,10.00
+d1-omni:600m-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+d1-omni:600m-bf16,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,move_robot,10,100.00
+d1-omni:600m-bf16,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,9,90.00
+d1-omni:600m-bf16,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,call_service,1,10.00
+d1-omni:600m-bf16,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+d1-omni:600m-bf16,s1,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+d1-omni:600m-bf16,s1,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+d1-omni:600m-bf16,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,no_tool,7,70.00
+d1-omni:600m-bf16,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,2,20.00
+d1-omni:600m-bf16,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,get_parameter,1,10.00
+d1-omni:latest,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,move_robot,4,40.00
+d1-omni:latest,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,3,30.00
+d1-omni:latest,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,3,30.00
+d1-omni:latest,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,move_robot,10,100.00
+d1-omni:latest,s1,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,20,100.00
+d1-omni:latest,s1,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,10,100.00
+d1-omni:latest,s1,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,move_robot,9,90.00
+d1-omni:latest,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,1,10.00
+d1-omni:latest,s1,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,move_robot,10,100.00
+d1-omni:latest,s1,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+d1-omni:latest,s1,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,6,60.00
+d1-omni:latest,s1,none_hello,shuffle,da7c06223a61094e,L1,10,,get_actions,4,40.00
+d1-omni:latest,s1,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+d1-omni:latest,s1,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,move_robot,10,100.00
+d1-omni:latest,s1,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,10,100.00
+d1-omni:latest,s1,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+d1-omni:latest,s1,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+d1-omni:latest,s1,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,10,100.00
+d1-omni:latest,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,8,80.00
+d1-omni:latest,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,no_tool,2,20.00
+d1-omni:latest,s1,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,20,100.00
+d1-omni:latest,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_actions,5,50.00
+d1-omni:latest,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,3,30.00
+d1-omni:latest,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,move_robot,2,20.00
+d1-omni:latest,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,move_robot,9,90.00
+d1-omni:latest,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,1,10.00
+d1-omni:latest,s1,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,20,100.00
+d1-omni:latest,s1,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,10,100.00
+d1-omni:latest,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,move_robot,10,100.00
+d1-omni:latest,s1,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,10,100.00
+d1-omni:latest,s1,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,move_robot,10,100.00
+d1-omni:latest,s1,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,move_robot,9,90.00
+d1-omni:latest,s1,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,no_tool,1,10.00
+d1-omni:latest,s1,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1-omni:latest,s1,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1-omni:latest,s1,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1-omni:latest,s1,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,move_robot,10,100.00
+d1-omni:latest,s1,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,10,100.00
+d1-omni:latest,s1,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,9,90.00
+d1-omni:latest,s1,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,no_tool,1,10.00
+d1-omni:latest,s1,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+d1-omni:latest,s1,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+d1-omni:latest,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,no_tool,6,60.00
+d1-omni:latest,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,2,20.00
+d1-omni:latest,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,get_nodes,2,20.00
+d1-omni:latest,s1,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,20,100.00
+d1-omni:latest,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,10,100.00
+d1-omni:latest,s1,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,10,100.00
+d1-omni:latest,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,6,60.00
+d1-omni:latest,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,call_service,3,30.00
+d1-omni:latest,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,move_robot,1,10.00
+d1-omni:latest,s1,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,9,90.00
+d1-omni:latest,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,no_tool,1,10.00
+d1-omni:latest,s1,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,9,90.00
+d1-omni:latest,s1,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,no_tool,1,10.00
+d1-omni:latest,s1,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1-omni:latest,s1,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1-omni:latest,s1,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1-omni:latest,s1,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,move_robot,10,100.00
+d1-omni:latest,s1,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,10,100.00
+d1-omni:latest,s1,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+d1-omni:latest,s1,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+d1-omni:latest,s1,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+d1-omni:latest,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,no_tool,7,70.00
+d1-omni:latest,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,call_service,2,20.00
+d1-omni:latest,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,1,10.00
+d1-omni:latest,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,20,100.00
+d1-omni:latest,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,10,100.00
+d1-omni:latest,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,9,90.00
+d1-omni:latest,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,1,10.00
+d1-omni:latest,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,8,80.00
+d1-omni:latest,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,no_tool,2,20.00
+d1-omni:latest,s1,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+d1-omni:latest,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,7,70.00
+d1-omni:latest,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,no_tool,3,30.00
+d1-omni:latest,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,7,70.00
+d1-omni:latest,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,no_tool,3,30.00
+d1-omni:latest,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+d1-omni:latest,s1,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+d1-omni:latest,s1,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,8,80.00
+d1-omni:latest,s1,none_geo,shuffle,042895ddb003721a,all,36,,get_parameter,1,10.00
+d1-omni:latest,s1,none_geo,shuffle,042895ddb003721a,all,36,,call_service,1,10.00
+d1-omni:latest,s1,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+d1-omni:latest,s1,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+d1-omni:latest,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,move_robot,10,100.00
+d1-omni:latest,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,10,100.00
+d1-omni:latest,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+d1-omni:latest,s1,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+d1-omni:latest,s1,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+d1-omni:latest,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,no_tool,6,60.00
+d1-omni:latest,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,2,20.00
+d1-omni:latest,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,has_parameter,1,10.00
+d1-omni:latest,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,get_parameter,1,10.00
+d1:3b,s1,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,10,100.00
+d1:3b,s1,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,no_tool,6,60.00
+d1:3b,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,4,40.00
+d1:3b,s1,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,10,100.00
+d1:3b,s1,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+d1:3b,s1,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+d1:3b,s1,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+d1:3b,s1,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+d1:3b,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+d1:3b,s1,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+d1:3b,s1,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+d1:3b,s1,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,10,100.00
+d1:3b,s1,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,10,100.00
+d1:3b,s1,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+d1:3b,s1,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+d1:3b,s1,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,10,100.00
+d1:3b,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,6,60.00
+d1:3b,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,no_tool,4,40.00
+d1:3b,s1,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,10,100.00
+d1:3b,s1,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,no_tool,5,50.00
+d1:3b,s1,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,5,50.00
+d1:3b,s1,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+d1:3b,s1,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+d1:3b,s1,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+d1:3b,s1,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+d1:3b,s1,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+d1:3b,s1,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1:3b,s1,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1:3b,s1,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+d1:3b,s1,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,10,100.00
+d1:3b,s1,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,10,100.00
+d1:3b,s1,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+d1:3b,s1,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+d1:3b,s1,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+d1:3b,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,7,70.00
+d1:3b,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,no_tool,3,30.00
+d1:3b,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,10,100.00
+d1:3b,s1,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,no_tool,8,80.00
+d1:3b,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,20.00
+d1:3b,s1,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+d1:3b,s1,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+d1:3b,s1,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+d1:3b,s1,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+d1:3b,s1,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+d1:3b,s1,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1:3b,s1,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1:3b,s1,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+d1:3b,s1,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,8,80.00
+d1:3b,s1,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,2,20.00
+d1:3b,s1,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,10,100.00
+d1:3b,s1,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+d1:3b,s1,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+d1:3b,s1,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+d1:3b,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,10,100.00
+d1:3b,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,10,100.00
+d1:3b,s1,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+d1:3b,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,no_tool,10,100.00
+d1:3b,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,10,100.00
+d1:3b,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+d1:3b,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+d1:3b,s1,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+d1:3b,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+d1:3b,s1,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+d1:3b,s1,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+d1:3b,s1,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+d1:3b,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,9,90.00
+d1:3b,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,1,10.00
+d1:3b,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,10,100.00
+d1:3b,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+d1:3b,s1,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+d1:3b,s1,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+d1:3b,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,8,80.00
+d1:3b,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,no_tool,2,20.00
+d1:latest,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,6,60.00
+d1:latest,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,4,40.00
+d1:latest,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,10,100.00
+d1:latest,s1,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+d1:latest,s1,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+d1:latest,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,8,80.00
+d1:latest,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,2,20.00
+d1:latest,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,10,100.00
+d1:latest,s1,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+d1:latest,s1,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,10,100.00
+d1:latest,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+d1:latest,s1,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+d1:latest,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,10,100.00
+d1:latest,s1,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+d1:latest,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+d1:latest,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,10,100.00
+d1:latest,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,10,100.00
+granite4:350m,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,8,80.00
+granite4:350m,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,2,20.00
+granite4:350m,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,10,100.00
+granite4:350m,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+granite4:350m,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,10,100.00
+granite4:350m,llm,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+granite4:350m,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+granite4:350m,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,get_zed_object_labels,9,90.00
+granite4:350m,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,move_robot,1,10.00
+granite4:350m,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,5,50.00
+granite4:350m,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,move_robot,2,20.00
+granite4:350m,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,get_zed_object_labels,2,20.00
+granite4:350m,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,get_nodes,1,10.00
+granite4:350m,llm,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+granite4:350m,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+granite4:350m,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+granite4:350m,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,9,90.00
+granite4:350m,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,(request failed),1,10.00
+granite4:350m,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,get_zed_object_labels,4,40.00
+granite4:350m,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,get_nodes,3,30.00
+granite4:350m,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,get_services,2,20.00
+granite4:350m,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,detect_ros_version,1,10.00
+granite4:350m,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,8,80.00
+granite4:350m,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,get_zed_object_labels,1,10.00
+granite4:350m,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,get_battery_state,1,10.00
+granite4:350m,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,6,60.00
+granite4:350m,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,get_zed_object_labels,3,30.00
+granite4:350m,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,get_nodes,1,10.00
+granite4:350m,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,10,100.00
+granite4:350m,llm,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,10,100.00
+granite4:350m,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,9,90.00
+granite4:350m,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,(request failed),1,10.00
+granite4:350m,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,6,60.00
+granite4:350m,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,get_actions,2,20.00
+granite4:350m,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,(request failed),1,10.00
+granite4:350m,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,get_nodes,1,10.00
+granite4:350m,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,9,90.00
+granite4:350m,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,(request failed),1,10.00
+granite4:350m,llm,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,10,100.00
+granite4:350m,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+granite4:350m,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_nodes,4,40.00
+granite4:350m,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_services,2,20.00
+granite4:350m,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,2,20.00
+granite4:350m,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,2,20.00
+granite4:350m,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,8,80.00
+granite4:350m,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,get_actions,1,10.00
+granite4:350m,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,get_zed_object_labels,1,10.00
+granite4:350m,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+granite4:350m,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_nodes,3,30.00
+granite4:350m,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_node_details,2,20.00
+granite4:350m,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,2,20.00
+granite4:350m,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,1,10.00
+granite4:350m,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_battery_state,1,10.00
+granite4:350m,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_message_details,1,10.00
+granite4:350m,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,8,80.00
+granite4:350m,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_action_details,1,10.00
+granite4:350m,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),1,10.00
+granite4:350m,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,9,90.00
+granite4:350m,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_action_status,1,10.00
+granite4:350m,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+granite4:350m,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+granite4:350m,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_node_details,5,50.00
+granite4:350m,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_action_details,2,20.00
+granite4:350m,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_message_details,1,10.00
+granite4:350m,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_nodes,1,10.00
+granite4:350m,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_action_status,1,10.00
+granite4:350m,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,7,70.00
+granite4:350m,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_action_status,2,20.00
+granite4:350m,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_topic_details,1,10.00
+granite4:350m,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+granite4:350m,llm,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,9,90.00
+granite4:350m,llm,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,get_action_status,1,10.00
+granite4:350m,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,9,90.00
+granite4:350m,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_node_details,1,10.00
+granite4:350m,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+granite4:350m,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,7,70.00
+granite4:350m,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,get_topic_details,2,20.00
+granite4:350m,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,get_services,1,10.00
+granite4:350m,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,get_action_status,3,30.00
+granite4:350m,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,3,30.00
+granite4:350m,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,get_node_details,1,10.00
+granite4:350m,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,get_service_details,1,10.00
+granite4:350m,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,get_battery_state,1,10.00
+granite4:350m,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,get_message_details,1,10.00
+granite4:350m,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,8,80.00
+granite4:350m,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,(request failed),1,10.00
+granite4:350m,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,get_action_details,1,10.00
+granite4:350m,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,9,90.00
+granite4:350m,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_nodes,1,10.00
+granite4:350m,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,10,100.00
+granite4:350m,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+granite4:350m,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,9,90.00
+granite4:350m,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,get_action_status,1,10.00
+granite4:350m,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,8,80.00
+granite4:350m,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topic_details,1,10.00
+granite4:350m,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topic_type,1,10.00
+granite4:350m,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,10,100.00
+granite4:350m,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+granite4:350m,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_nodes,4,40.00
+granite4:350m,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_node_details,3,30.00
+granite4:350m,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_message_details,2,20.00
+granite4:350m,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,1,10.00
+granite4:350m,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,9,90.00
+granite4:350m,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,1,10.00
+granite4:350m,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,10,100.00
+granite4:350m,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+granite4:350m,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,9,90.00
+granite4:350m,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,(request failed),1,10.00
+granite4:350m,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_zed_object_labels,2,20.00
+granite4:350m,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_action_details,2,20.00
+granite4:350m,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_action_status,2,20.00
+granite4:350m,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_message_details,1,10.00
+granite4:350m,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_service_type,1,10.00
+granite4:350m,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_node_details,1,10.00
+granite4:350m,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_nodes,1,10.00
+granite4:350m,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,6,60.00
+granite4:350m,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,3,30.00
+granite4:350m,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),1,10.00
+granite4:350m,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,9,90.00
+granite4:350m,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,(request failed),1,10.00
+granite4:350m,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,9,90.00
+granite4:350m,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,(request failed),1,10.00
+granite4:350m,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,9,90.00
+granite4:350m,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_node_details,1,10.00
+granite4:350m,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+granite4:350m,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,4,40.00
+granite4:350m,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,get_message_details,2,20.00
+granite4:350m,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,get_node_details,2,20.00
+granite4:350m,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,get_zed_object_labels,1,10.00
+granite4:350m,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,(request failed),1,10.00
+granite4:350m,llm,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,9,90.00
+granite4:350m,llm,none_hello,shuffle,bac3b110972c2f7d,L4,25,,get_battery_state,1,10.00
+granite4:350m,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,4,40.00
+granite4:350m,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,get_action_status,2,20.00
+granite4:350m,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,get_zed_object_labels,2,20.00
+granite4:350m,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,get_node_details,1,10.00
+granite4:350m,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,(request failed),1,10.00
+granite4:350m,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,8,80.00
+granite4:350m,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_node_details,1,10.00
+granite4:350m,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_nodes,1,10.00
+granite4:350m,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,10,100.00
+granite4:350m,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+granite4:350m,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,9,90.00
+granite4:350m,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,get_node_details,1,10.00
+granite4:350m,llm,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,9,90.00
+granite4:350m,llm,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topic_details,1,10.00
+granite4:350m,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,10,100.00
+granite4:350m,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,8,80.00
+granite4:350m,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topic_details,2,20.00
+granite4:350m,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_node_details,4,40.00
+granite4:350m,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_parameters,2,20.00
+granite4:350m,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,1,10.00
+granite4:350m,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_parameter,1,10.00
+granite4:350m,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_message_details,1,10.00
+granite4:350m,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_services,1,10.00
+granite4:350m,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,10,100.00
+granite4:350m,llm,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,10,100.00
+granite4:350m,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+granite4:350m,llm,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+granite4:350m,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_node_details,4,40.00
+granite4:350m,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,2,20.00
+granite4:350m,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_action_status,2,20.00
+granite4:350m,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_parameter,1,10.00
+granite4:350m,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_parameters,1,10.00
+granite4:350m,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,8,80.00
+granite4:350m,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,2,20.00
+granite4:350m,llm,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,9,90.00
+granite4:350m,llm,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,(request failed),1,10.00
+granite4:350m,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,9,90.00
+granite4:350m,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,(request failed),1,10.00
+granite4:350m,llm,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+granite4:350m,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,9,90.00
+granite4:350m,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,(request failed),1,10.00
+granite4:350m,llm,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,4,40.00
+granite4:350m,llm,none_geo,shuffle,042895ddb003721a,all,36,,get_parameter,4,40.00
+granite4:350m,llm,none_geo,shuffle,042895ddb003721a,all,36,,get_zed_object_labels,1,10.00
+granite4:350m,llm,none_geo,shuffle,042895ddb003721a,all,36,,get_parameters,1,10.00
+granite4:350m,llm,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,8,80.00
+granite4:350m,llm,none_hello,shuffle,042895ddb003721a,all,36,,(request failed),2,20.00
+granite4:350m,llm,none_joke,shuffle,042895ddb003721a,all,36,,get_zed_object_labels,4,40.00
+granite4:350m,llm,none_joke,shuffle,042895ddb003721a,all,36,,get_message_details,2,20.00
+granite4:350m,llm,none_joke,shuffle,042895ddb003721a,all,36,,(request failed),1,10.00
+granite4:350m,llm,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,1,10.00
+granite4:350m,llm,none_joke,shuffle,042895ddb003721a,all,36,,get_action_details,1,10.00
+granite4:350m,llm,none_joke,shuffle,042895ddb003721a,all,36,,detect_ros_version,1,10.00
+granite4:350m,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,8,80.00
+granite4:350m,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_nodes,1,10.00
+granite4:350m,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_node_details,1,10.00
+granite4:350m,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,9,90.00
+granite4:350m,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,get_service_type,1,10.00
+granite4:350m,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+granite4:350m,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,9,90.00
+granite4:350m,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,move_robot,1,10.00
+granite4:350m,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,9,90.00
+granite4:350m,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topic_details,1,10.00
+granite4:350m,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,10,100.00
+granite4:3b,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,8,80.00
+granite4:3b,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,(request failed),2,20.00
+granite4:3b,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,7,70.00
+granite4:3b,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,(request failed),3,30.00
+granite4:3b,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+granite4:3b,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,9,90.00
+granite4:3b,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,(request failed),1,10.00
+granite4:3b,llm,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,9,90.00
+granite4:3b,llm,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,(request failed),1,10.00
+granite4:3b,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,8,80.00
+granite4:3b,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,(request failed),2,20.00
+granite4:3b,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,9,90.00
+granite4:3b,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,8,80.00
+granite4:3b,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,(request failed),2,20.00
+granite4:3b,llm,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,9,90.00
+granite4:3b,llm,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,(request failed),1,10.00
+granite4:3b,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,8,80.00
+granite4:3b,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,(request failed),2,20.00
+granite4:3b,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,9,90.00
+granite4:3b,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,(request failed),1,10.00
+granite4:3b,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,7,70.00
+granite4:3b,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,(request failed),3,30.00
+granite4:3b,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+granite4:3b,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,7,70.00
+granite4:3b,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,(request failed),3,30.00
+granite4:3b,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,8,80.00
+granite4:3b,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,(request failed),2,20.00
+granite4:3b,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,7,70.00
+granite4:3b,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,(request failed),3,30.00
+granite4:3b,llm,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,9,90.00
+granite4:3b,llm,services_en,shuffle,da7c06223a61094e,L1,10,get_services,(request failed),1,10.00
+granite4:3b,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+granite4:3b,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,9,90.00
+granite4:3b,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,(request failed),1,10.00
+granite4:3b,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,9,90.00
+granite4:3b,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,(request failed),1,10.00
+granite4:3b,llm,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,10,100.00
+granite4:3b,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+granite4:3b,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,10,100.00
+granite4:3b,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,10,100.00
+granite4:3b,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+granite4:3b,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,7,70.00
+granite4:3b,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,(request failed),2,20.00
+granite4:3b,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,1,10.00
+granite4:3b,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,8,80.00
+granite4:3b,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_zed_object_labels,1,10.00
+granite4:3b,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,9,90.00
+granite4:3b,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,(request failed),1,10.00
+granite4:3b,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,9,90.00
+granite4:3b,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,(request failed),1,10.00
+granite4:3b,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,7,70.00
+granite4:3b,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,(request failed),3,30.00
+granite4:3b,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,9,90.00
+granite4:3b,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,9,90.00
+granite4:3b,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,8,80.00
+granite4:3b,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,(request failed),2,20.00
+granite4:3b,llm,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+granite4:3b,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,6,60.00
+granite4:3b,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,(request failed),4,40.00
+granite4:3b,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,9,90.00
+granite4:3b,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,(request failed),1,10.00
+granite4:3b,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+granite4:3b,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+granite4:3b,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,7,70.00
+granite4:3b,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,(request failed),3,30.00
+granite4:3b,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,9,90.00
+granite4:3b,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,(request failed),1,10.00
+granite4:3b,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,8,80.00
+granite4:3b,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,(request failed),2,20.00
+granite4:3b,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,9,90.00
+granite4:3b,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,(request failed),1,10.00
+granite4:3b,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,8,80.00
+granite4:3b,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,(request failed),2,20.00
+granite4:3b,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,9,90.00
+granite4:3b,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,(request failed),1,10.00
+granite4:3b,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,7,70.00
+granite4:3b,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,(request failed),3,30.00
+granite4:3b,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,9,90.00
+granite4:3b,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,(request failed),1,10.00
+granite4:3b,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,7,70.00
+granite4:3b,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,2,20.00
+granite4:3b,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,(request failed),1,10.00
+granite4:3b,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,6,60.00
+granite4:3b,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_zed_object_labels,3,30.00
+granite4:3b,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,7,70.00
+granite4:3b,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,(request failed),3,30.00
+granite4:3b,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,7,70.00
+granite4:3b,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,(request failed),3,30.00
+granite4:3b,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,8,80.00
+granite4:3b,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,(request failed),2,20.00
+granite4:3b,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+granite4:3b,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,8,80.00
+granite4:3b,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),2,20.00
+granite4:3b,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+granite4:3b,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,8,80.00
+granite4:3b,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,(request failed),2,20.00
+granite4:3b,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,9,90.00
+granite4:3b,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,(request failed),1,10.00
+granite4:3b,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,8,80.00
+granite4:3b,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,(request failed),2,20.00
+granite4:3b,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,9,90.00
+granite4:3b,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,(request failed),1,10.00
+granite4:3b,llm,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+granite4:3b,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,9,90.00
+granite4:3b,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,(request failed),1,10.00
+granite4:3b,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,10,100.00
+granite4:3b,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,8,80.00
+granite4:3b,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,(request failed),2,20.00
+granite4:3b,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,9,90.00
+granite4:3b,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,(request failed),1,10.00
+granite4:3b,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,7,70.00
+granite4:3b,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,move_robot,3,30.00
+granite4:3b,llm,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+granite4:3b,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,8,80.00
+granite4:3b,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,(request failed),2,20.00
+granite4:3b,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,9,90.00
+granite4:3b,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,(request failed),1,10.00
+granite4:3b,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,6,60.00
+granite4:3b,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,3,30.00
+granite4:3b,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,(request failed),1,10.00
+granite4:3b,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_topics,4,40.00
+granite4:3b,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,3,30.00
+granite4:3b,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_verified_robots_list,1,10.00
+granite4:3b,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_topic_details,1,10.00
+granite4:3b,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,9,90.00
+granite4:3b,llm,actions_en,shuffle,042895ddb003721a,all,36,get_actions,(request failed),1,10.00
+granite4:3b,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,8,80.00
+granite4:3b,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,(request failed),2,20.00
+granite4:3b,llm,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+granite4:3b,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,9,90.00
+granite4:3b,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,8,80.00
+granite4:3b,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,1,10.00
+granite4:3b,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),1,10.00
+granite4:3b,llm,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+granite4:3b,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,9,90.00
+granite4:3b,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,(request failed),1,10.00
+granite4:3b,llm,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+granite4:3b,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,7,70.00
+granite4:3b,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,(request failed),3,30.00
+granite4:3b,llm,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+granite4:3b,llm,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,7,70.00
+granite4:3b,llm,none_hello,shuffle,042895ddb003721a,all,36,,(request failed),3,30.00
+granite4:3b,llm,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,7,70.00
+granite4:3b,llm,none_joke,shuffle,042895ddb003721a,all,36,,(request failed),3,30.00
+granite4:3b,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,8,80.00
+granite4:3b,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,(request failed),2,20.00
+granite4:3b,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,9,90.00
+granite4:3b,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,(request failed),1,10.00
+granite4:3b,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,8,80.00
+granite4:3b,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,(request failed),1,10.00
+granite4:3b,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,no_tool,1,10.00
+granite4:3b,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,7,70.00
+granite4:3b,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,move_robot,2,20.00
+granite4:3b,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,(request failed),1,10.00
+granite4:3b,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+granite4:3b,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,8,80.00
+granite4:3b,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,(request failed),2,20.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,(request failed),1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,no_tool,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,no_tool,5,50.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,(request failed),3,30.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,2,20.00
+lfm2.5-thinking:1.2b-bf16,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,no_tool,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,no_tool,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,(request failed),1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,no_tool,5,50.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,5,50.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,(request failed),1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,no_tool,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+lfm2.5-thinking:1.2b-bf16,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,no_tool,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,no_tool,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,6,60.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,4,40.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,8,80.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,move_robot,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,(request failed),1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,(request failed),1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,2,100.00
+lfm2.5-thinking:1.2b-bf16,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,(request failed),1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,get_ros_version,1,50.00
+lfm2.5-thinking:1.2b-bf16,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,7,70.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,(request failed),3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,get_zed_object_labels,5,50.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,(request failed),4,40.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,(request failed),2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_robot_battery_status,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,get_zed_object_labels,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,get_zed_object_labels,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,(request failed),2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,(request failed),6,60.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,4,40.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,6,60.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,(request failed),4,40.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,(request failed),6,60.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,get_zed_object_labels,3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,(request failed),1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_terms_from_names,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,(request failed),2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_zed_object_labels,3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_ro_robed_to_etected_object,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_about,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_vehicle_battery_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_brand_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_zed_object_labels,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,(request failed),2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_routes,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_known_topics,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,6,60.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,(request failed),3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_topics,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_zed_object_labels,5,50.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_robot_info,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,(request failed),2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,(request failed),2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,7,70.00
+nemotron-3-nano:4b-q4_K_M,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,(request failed),3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,7,70.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,(request failed),3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,4,40.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),4,40.00
+nemotron-3-nano:4b-q4_K_M,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_robot_battery_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,none_geo,shuffle,042895ddb003721a,all,36,,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,(request failed),2,100.00
+nemotron-3-nano:4b-q4_K_M,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,(request failed),1,50.00
+nemotron-3-nano:4b-q4_K_M,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,1,50.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,5,50.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_battery_state,2,20.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,2,20.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,(request failed),1,10.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,9,90.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,get_zed_object_labels,1,10.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,9,90.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,(request failed),1,10.00
+qwen3.5:0.8b-bf16,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,2,100.00
+qwen3.5:0.8b-bf16,llm,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,2,100.00
+qwen3.5:0.8b-bf16,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,2,100.00
+qwen3.5:0.8b-bf16,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:0.8b-bf16,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,get_zed_object_labels,2,100.00
+qwen3.5:0.8b-bf16,llm,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,(request failed),1,50.00
+qwen3.5:0.8b-bf16,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,1,50.00
+qwen3.5:0.8b-bf16,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,2,100.00
+qwen3.5:0.8b-bf16,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,2,100.00
+qwen3.5:0.8b-bf16,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,1,50.00
+qwen3.5:0.8b-bf16,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,(request failed),1,50.00
+qwen3.5:0.8b-bf16,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,1,50.00
+qwen3.5:0.8b-bf16,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,detect_ros_version,1,50.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,2,100.00
+qwen3.5:0.8b-bf16,llm,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,2,100.00
+qwen3.5:0.8b-bf16,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,2,100.00
+qwen3.5:0.8b-bf16,llm,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,7,70.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,go_to_detected_object,1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_nodes,1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,1,10.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,get_zed_object_labels,5,50.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,4,40.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,(request failed),1,10.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,9,90.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,(request failed),1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_nodes,3,30.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,3,30.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_topics,2,20.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,(request failed),1,10.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_zed_object_labels,5,50.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,3,30.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_nodes,1,10.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_topics,1,10.00
+qwen3.5:0.8b-bf16,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,2,100.00
+qwen3.5:0.8b-bf16,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,2,100.00
+qwen3.5:0.8b-bf16,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,2,100.00
+qwen3.5:0.8b-bf16,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_zed_object_labels,2,100.00
+qwen3.5:0.8b-bf16,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:0.8b-bf16,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,get_zed_object_labels,1,50.00
+qwen3.5:0.8b-bf16,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,1,50.00
+qwen3.5:0.8b-bf16,llm,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,2,100.00
+qwen3.5:0.8b-bf16,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,(request failed),1,50.00
+qwen3.5:0.8b-bf16,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,1,50.00
+qwen3.5:0.8b-bf16,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,2,100.00
+qwen3.5:0.8b-bf16,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,2,100.00
+qwen3.5:0.8b-bf16,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,1,50.00
+qwen3.5:0.8b-bf16,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,(request failed),1,50.00
+qwen3.5:0.8b-bf16,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,2,100.00
+qwen3.5:0.8b-bf16,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,9,90.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,(request failed),1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,4,40.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,3,30.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_nodes,2,20.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_services,1,10.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,7,70.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_zed_object_labels,2,20.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_actions,1,10.00
+qwen3.5:0.8b-bf16,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,2,100.00
+qwen3.5:0.8b-bf16,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,1,50.00
+qwen3.5:0.8b-bf16,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,(request failed),1,50.00
+qwen3.5:0.8b-bf16,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,2,100.00
+qwen3.5:0.8b-bf16,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:0.8b-bf16,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:0.8b-bf16,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,get_actions,1,50.00
+qwen3.5:0.8b-bf16,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,1,50.00
+qwen3.5:0.8b-bf16,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,2,100.00
+qwen3.5:0.8b-bf16,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,2,100.00
+qwen3.5:0.8b-bf16,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,2,100.00
+qwen3.5:0.8b-bf16,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,2,100.00
+qwen3.5:0.8b-bf16,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,1,50.00
+qwen3.5:0.8b-bf16,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,(request failed),1,50.00
+qwen3.5:0.8b-bf16,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,2,100.00
+qwen3.5:0.8b-bf16,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:0.8b-bf16,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,5,50.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,3,30.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_topics,1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,analyze_previously_received_image,1,10.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,5,50.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),2,20.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,2,20.00
+qwen3.5:0.8b-bf16,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_verified_robots_list,1,10.00
+qwen3.5:0.8b-bf16,llm,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,2,100.00
+qwen3.5:0.8b-bf16,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,2,100.00
+qwen3.5:0.8b-bf16,llm,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,2,100.00
+qwen3.5:0.8b-bf16,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,1,50.00
+qwen3.5:0.8b-bf16,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,1,50.00
+qwen3.5:0.8b-bf16,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,1,50.00
+qwen3.5:0.8b-bf16,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,1,50.00
+qwen3.5:0.8b-bf16,llm,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,1,50.00
+qwen3.5:0.8b-bf16,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,(request failed),1,50.00
+qwen3.5:0.8b-bf16,llm,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,2,100.00
+qwen3.5:0.8b-bf16,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,2,100.00
+qwen3.5:0.8b-bf16,llm,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,2,100.00
+qwen3.5:0.8b-bf16,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,2,100.00
+qwen3.5:0.8b-bf16,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,1,50.00
+qwen3.5:0.8b-bf16,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,no_tool,1,50.00
+qwen3.5:0.8b-bf16,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,2,100.00
+qwen3.5:0.8b-bf16,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,2,100.00
+qwen3.5:0.8b-bf16,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,7,70.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,2,20.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,8,80.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,get_zed_object_labels,1,10.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+qwen3.5:2b-q8_0,llm,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,2,100.00
+qwen3.5:2b-q8_0,llm,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,2,100.00
+qwen3.5:2b-q8_0,llm,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,2,100.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,1,50.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:2b-q8_0,llm,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,2,100.00
+qwen3.5:2b-q8_0,llm,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,2,100.00
+qwen3.5:2b-q8_0,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,1,50.00
+qwen3.5:2b-q8_0,llm,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,2,100.00
+qwen3.5:2b-q8_0,llm,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,1,50.00
+qwen3.5:2b-q8_0,llm,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,2,100.00
+qwen3.5:2b-q8_0,llm,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,2,100.00
+qwen3.5:2b-q8_0,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,no_tool,1,50.00
+qwen3.5:2b-q8_0,llm,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,1,50.00
+qwen3.5:2b-q8_0,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,1,50.00
+qwen3.5:2b-q8_0,llm,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:2b-q8_0,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,8,80.00
+qwen3.5:2b-q8_0,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,(request failed),2,20.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,6,60.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,2,20.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,(request failed),2,20.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,10,100.00
+qwen3.5:2b-q8_0,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,6,60.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_topics,1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,detect_ros_version,1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_nodes,1,10.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,7,70.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),3,30.00
+qwen3.5:2b-q8_0,llm,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,2,100.00
+qwen3.5:2b-q8_0,llm,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,2,100.00
+qwen3.5:2b-q8_0,llm,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,2,100.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_zed_object_labels,1,50.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,get_action_details,1,50.00
+qwen3.5:2b-q8_0,llm,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:2b-q8_0,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,1,50.00
+qwen3.5:2b-q8_0,llm,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,2,100.00
+qwen3.5:2b-q8_0,llm,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,2,100.00
+qwen3.5:2b-q8_0,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,1,50.00
+qwen3.5:2b-q8_0,llm,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,1,50.00
+qwen3.5:2b-q8_0,llm,none_joke,shuffle,ee0eda7daad482ab,L3,18,,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,2,100.00
+qwen3.5:2b-q8_0,llm,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,2,100.00
+qwen3.5:2b-q8_0,llm,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,2,100.00
+qwen3.5:2b-q8_0,llm,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,2,100.00
+qwen3.5:2b-q8_0,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,1,50.00
+qwen3.5:2b-q8_0,llm,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:2b-q8_0,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,9,90.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,1,10.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,7,70.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),2,20.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,get_zed_object_labels,1,10.00
+qwen3.5:2b-q8_0,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,1,50.00
+qwen3.5:2b-q8_0,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,1,50.00
+qwen3.5:2b-q8_0,llm,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,2,100.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,1,50.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:2b-q8_0,llm,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,2,100.00
+qwen3.5:2b-q8_0,llm,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,2,100.00
+qwen3.5:2b-q8_0,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,1,50.00
+qwen3.5:2b-q8_0,llm,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,2,100.00
+qwen3.5:2b-q8_0,llm,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,1,50.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,1,50.00
+qwen3.5:2b-q8_0,llm,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,2,100.00
+qwen3.5:2b-q8_0,llm,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,2,100.00
+qwen3.5:2b-q8_0,llm,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:2b-q8_0,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,9,90.00
+qwen3.5:2b-q8_0,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,5,50.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,3,30.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,(request failed),2,20.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,7,70.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),2,20.00
+qwen3.5:2b-q8_0,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_zed_object_labels,1,10.00
+qwen3.5:2b-q8_0,llm,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,2,100.00
+qwen3.5:2b-q8_0,llm,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,2,100.00
+qwen3.5:2b-q8_0,llm,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,2,100.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,1,50.00
+qwen3.5:2b-q8_0,llm,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,2,100.00
+qwen3.5:2b-q8_0,llm,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,(request failed),2,100.00
+qwen3.5:2b-q8_0,llm,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,2,100.00
+qwen3.5:2b-q8_0,llm,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,2,100.00
+qwen3.5:2b-q8_0,llm,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,2,100.00
+qwen3.5:2b-q8_0,llm,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,1,50.00
+qwen3.5:2b-q8_0,llm,none_geo,shuffle,042895ddb003721a,all,36,,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,2,100.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,2,100.00
+qwen3.5:2b-q8_0,llm,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,2,100.00
+qwen3.5:2b-q8_0,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,1,50.00
+qwen3.5:2b-q8_0,llm,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,no_tool,1,50.00
+qwen3.5:2b-q8_0,llm,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,(request failed),2,100.00
+qwen3.5:2b-q8_0,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,(request failed),1,50.00
+qwen3.5:2b-q8_0,llm,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,1,50.00
+qwen3.5:2b-q8_0,llm,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,2,100.00
+qwen3.5:4b-q4_K_M,llm,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,simple,shuffle,c29848f65647112b,L1,6,get_topics,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,simple,shuffle,da7c06223a61094e,L2,10,get_topics,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,(request failed),8,80.00
+qwen3.5:4b-q4_K_M,llm,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,2,20.00
+qwen3.5:4b-q4_K_M,llm,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,(request failed),9,90.00
+qwen3.5:4b-q4_K_M,llm,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,1,10.00
+qwen3.5:4b-q4_K_M,llm,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,(request failed),10,100.00
+qwen3.5:4b-q4_K_M,llm,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,(request failed),10,100.00
+tev1:0.8b,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,6,60.00
+tev1:0.8b,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,4,40.00
+tev1:0.8b,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,no_tool,6,60.00
+tev1:0.8b,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,4,40.00
+tev1:0.8b,s1,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+tev1:0.8b,s1,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+tev1:0.8b,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,9,90.00
+tev1:0.8b,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,1,10.00
+tev1:0.8b,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,6,60.00
+tev1:0.8b,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,no_tool,3,30.00
+tev1:0.8b,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,move_robot,1,10.00
+tev1:0.8b,s1,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+tev1:0.8b,s1,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:0.8b,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,9,90.00
+tev1:0.8b,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,no_tool,1,10.00
+tev1:0.8b,s1,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+tev1:0.8b,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,5,50.00
+tev1:0.8b,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,5,50.00
+tev1:0.8b,s1,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:0.8b,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,8,80.00
+tev1:0.8b,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_parameter_details,1,10.00
+tev1:0.8b,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_verified_robots_list,1,10.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_service_details,2,20.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,2,20.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_action_details,1,10.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,connect_to_robot,1,10.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_topics,1,10.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_parameter_details,1,10.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,analyze_previously_received_image,1,10.00
+tev1:0.8b,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,go_to_detected_object,1,10.00
+tev1:0.8b,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,7,70.00
+tev1:0.8b,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_actions,1,10.00
+tev1:0.8b,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,analyze_previously_received_image,1,10.00
+tev1:0.8b,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_parameter,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,no_tool,6,60.00
+tev1:0.8b-bf16,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,4,40.00
+tev1:0.8b-bf16,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,no_tool,7,70.00
+tev1:0.8b-bf16,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,3,30.00
+tev1:0.8b-bf16,s1,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,7,70.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,no_tool,3,30.00
+tev1:0.8b-bf16,s1,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+tev1:0.8b-bf16,s1,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+tev1:0.8b-bf16,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,8,80.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,move_robot,1,10.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,no_tool,1,10.00
+tev1:0.8b-bf16,s1,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+tev1:0.8b-bf16,s1,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+tev1:0.8b-bf16,s1,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+tev1:0.8b-bf16,s1,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,7,70.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,get_actions,1,10.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,go_to_detected_object,1,10.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,get_zed_object_labels,1,10.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:0.8b-bf16,s1,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,10,100.00
+tev1:0.8b-bf16,s1,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+tev1:0.8b-bf16,s1,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+tev1:0.8b-bf16,s1,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,10,100.00
+tev1:0.8b-bf16,s1,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,9,90.00
+tev1:0.8b-bf16,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,no_tool,1,10.00
+tev1:0.8b-bf16,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,6,60.00
+tev1:0.8b-bf16,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,no_tool,3,30.00
+tev1:0.8b-bf16,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,move_robot,1,10.00
+tev1:0.8b-bf16,s1,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:0.8b-bf16,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,9,90.00
+tev1:0.8b-bf16,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,no_tool,1,10.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,no_tool,8,80.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,2,20.00
+tev1:0.8b-bf16,s1,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+tev1:0.8b-bf16,s1,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+tev1:0.8b-bf16,s1,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:0.8b-bf16,s1,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+tev1:0.8b-bf16,s1,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+tev1:0.8b-bf16,s1,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+tev1:0.8b-bf16,s1,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:0.8b-bf16,s1,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,9,90.00
+tev1:0.8b-bf16,s1,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_topics,1,10.00
+tev1:0.8b-bf16,s1,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+tev1:0.8b-bf16,s1,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+tev1:0.8b-bf16,s1,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,10,100.00
+tev1:0.8b-bf16,s1,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,5,50.00
+tev1:0.8b-bf16,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,5,50.00
+tev1:0.8b-bf16,s1,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,7,70.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,no_tool,3,30.00
+tev1:0.8b-bf16,s1,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+tev1:0.8b-bf16,s1,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+tev1:0.8b-bf16,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,8,80.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,no_tool,2,20.00
+tev1:0.8b-bf16,s1,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+tev1:0.8b-bf16,s1,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+tev1:0.8b-bf16,s1,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+tev1:0.8b-bf16,s1,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+tev1:0.8b-bf16,s1,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:0.8b-bf16,s1,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,10,100.00
+tev1:0.8b-bf16,s1,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+tev1:0.8b-bf16,s1,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,9,90.00
+tev1:0.8b-bf16,s1,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,move_robot,1,10.00
+tev1:0.8b-bf16,s1,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,10,100.00
+tev1:0.8b-bf16,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,8,80.00
+tev1:0.8b-bf16,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_parameter_details,1,10.00
+tev1:0.8b-bf16,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_verified_robots_list,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,3,30.00
+tev1:0.8b-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_service_details,2,20.00
+tev1:0.8b-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_action_details,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_topics,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_parameter_details,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,analyze_previously_received_image,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,go_to_detected_object,1,10.00
+tev1:0.8b-bf16,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,7,70.00
+tev1:0.8b-bf16,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_actions,1,10.00
+tev1:0.8b-bf16,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,analyze_previously_received_image,1,10.00
+tev1:0.8b-bf16,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_parameter,1,10.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,4,40.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_topic_details,2,20.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_topics,1,10.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,delete_parameter,1,10.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_node_details,1,10.00
+tev1:0.8b-bf16,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_services,1,10.00
+tev1:0.8b-bf16,s1,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,9,90.00
+tev1:0.8b-bf16,s1,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,detect_ros_version,1,10.00
+tev1:0.8b-bf16,s1,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,8,80.00
+tev1:0.8b-bf16,s1,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,publish_once,1,10.00
+tev1:0.8b-bf16,s1,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_parameter_details,1,10.00
+tev1:0.8b-bf16,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,7,70.00
+tev1:0.8b-bf16,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,publish_for_durations,1,10.00
+tev1:0.8b-bf16,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_action_details,1,10.00
+tev1:0.8b-bf16,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,get_actions,1,10.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,9,90.00
+tev1:0.8b-bf16,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,detect_ros_version,1,10.00
+tev1:0.8b-bf16,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,7,70.00
+tev1:0.8b-bf16,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,get_battery_state,1,10.00
+tev1:0.8b-bf16,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,publish_for_durations,1,10.00
+tev1:0.8b-bf16,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,go_to_detected_object,1,10.00
+tev1:0.8b-bf16,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,7,70.00
+tev1:0.8b-bf16,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,delete_parameter,1,10.00
+tev1:0.8b-bf16,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,get_topic_type,1,10.00
+tev1:0.8b-bf16,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,detect_ros_version,1,10.00
+tev1:0.8b-bf16,s1,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,8,80.00
+tev1:0.8b-bf16,s1,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_battery_state,1,10.00
+tev1:0.8b-bf16,s1,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_parameter,1,10.00
+tev1:0.8b-bf16,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,7,70.00
+tev1:0.8b-bf16,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_services,1,10.00
+tev1:0.8b-bf16,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_action_details,1,10.00
+tev1:0.8b-bf16,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,subscribe_for_duration,1,10.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,get_service_details,3,30.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,get_topics,2,20.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,detect_ros_version,1,10.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,get_actions,1,10.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,stop_robot,1,10.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,get_parameter_details,1,10.00
+tev1:0.8b-bf16,s1,none_geo,shuffle,042895ddb003721a,all,36,,get_nodes,1,10.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,go_to_detected_object,2,20.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,get_parameters,2,20.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,detect_ros_version,1,10.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,has_parameter,1,10.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,get_service_details,1,10.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,get_message_details,1,10.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,get_verified_robots_list,1,10.00
+tev1:0.8b-bf16,s1,none_hello,shuffle,042895ddb003721a,all,36,,set_parameter,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,delete_parameter,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,get_actions,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,stop_robot,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,call_service,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,cancel_action_goal,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,get_topics,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,get_verified_robots_list,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,get_topic_details,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,detect_ros_version,1,10.00
+tev1:0.8b-bf16,s1,none_joke,shuffle,042895ddb003721a,all,36,,get_message_details,1,10.00
+tev1:0.8b-bf16,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,8,80.00
+tev1:0.8b-bf16,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_parameters,1,10.00
+tev1:0.8b-bf16,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,publish_for_durations,1,10.00
+tev1:0.8b-bf16,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,8,80.00
+tev1:0.8b-bf16,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,get_topic_type,1,10.00
+tev1:0.8b-bf16,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,get_parameter,1,10.00
+tev1:0.8b-bf16,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,7,70.00
+tev1:0.8b-bf16,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,get_message_details,1,10.00
+tev1:0.8b-bf16,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,get_service_details,1,10.00
+tev1:0.8b-bf16,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,publish_for_durations,1,10.00
+tev1:0.8b-bf16,s1,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,9,90.00
+tev1:0.8b-bf16,s1,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,subscribe_for_duration,1,10.00
+tev1:0.8b-bf16,s1,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+tev1:0.8b-bf16,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,9,90.00
+tev1:0.8b-bf16,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,get_parameter_details,1,10.00
+tev1:4b-q4_K_M,s1,medium,shuffle,6da89f6c81d35a11,L1,5,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:4b-q4_K_M,s1,hard,shuffle,6da89f6c81d35a11,L1,5,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,simple,shuffle,c29848f65647112b,L1,6,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,no_tool,6,60.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,da7c06223a61094e,L1,10,get_actions,get_actions,4,40.00
+tev1:4b-q4_K_M,s1,battery_en1,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,battery_en2,shuffle,da7c06223a61094e,L1,10,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,goto_backpack_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,goto_person_en,shuffle,da7c06223a61094e,L1,10,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,move_forward_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,move_left_en,shuffle,da7c06223a61094e,L1,10,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en1,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en2,shuffle,da7c06223a61094e,L1,10,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,none_geo,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_hello,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_joke,shuffle,da7c06223a61094e,L1,10,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,da7c06223a61094e,L1,10,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:4b-q4_K_M,s1,services_en,shuffle,da7c06223a61094e,L1,10,get_services,get_services,10,100.00
+tev1:4b-q4_K_M,s1,stop_en1,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,stop_en2,shuffle,da7c06223a61094e,L1,10,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,topics_en,shuffle,da7c06223a61094e,L1,10,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,version_en,shuffle,da7c06223a61094e,L1,10,detect_ros_version,detect_ros_version,10,100.00
+tev1:4b-q4_K_M,s1,simple,shuffle,da7c06223a61094e,L2,10,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,da7c06223a61094e,L2,10,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:4b-q4_K_M,s1,hard,shuffle,da7c06223a61094e,L2,10,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,simple,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,6,60.00
+tev1:4b-q4_K_M,s1,medium,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,no_tool,4,40.00
+tev1:4b-q4_K_M,s1,hard,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,get_actions,9,90.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,ee0eda7daad482ab,L3,18,get_actions,no_tool,1,10.00
+tev1:4b-q4_K_M,s1,battery_en1,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,battery_en2,shuffle,ee0eda7daad482ab,L3,18,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,goto_backpack_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,goto_person_en,shuffle,ee0eda7daad482ab,L3,18,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,move_forward_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,move_left_en,shuffle,ee0eda7daad482ab,L3,18,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en1,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en2,shuffle,ee0eda7daad482ab,L3,18,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,none_geo,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_hello,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_joke,shuffle,ee0eda7daad482ab,L3,18,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,ee0eda7daad482ab,L3,18,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:4b-q4_K_M,s1,services_en,shuffle,ee0eda7daad482ab,L3,18,get_services,get_services,10,100.00
+tev1:4b-q4_K_M,s1,stop_en1,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,stop_en2,shuffle,ee0eda7daad482ab,L3,18,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,topics_en,shuffle,ee0eda7daad482ab,L3,18,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,version_en,shuffle,ee0eda7daad482ab,L3,18,detect_ros_version,detect_ros_version,10,100.00
+tev1:4b-q4_K_M,s1,simple,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,no_tool,7,70.00
+tev1:4b-q4_K_M,s1,medium,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,3,30.00
+tev1:4b-q4_K_M,s1,hard,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,no_tool,6,60.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,bac3b110972c2f7d,L4,25,get_actions,get_actions,4,40.00
+tev1:4b-q4_K_M,s1,battery_en1,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,battery_en2,shuffle,bac3b110972c2f7d,L4,25,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,goto_backpack_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,goto_person_en,shuffle,bac3b110972c2f7d,L4,25,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,move_forward_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,move_left_en,shuffle,bac3b110972c2f7d,L4,25,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en1,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en2,shuffle,bac3b110972c2f7d,L4,25,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,none_geo,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_hello,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_joke,shuffle,bac3b110972c2f7d,L4,25,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,bac3b110972c2f7d,L4,25,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:4b-q4_K_M,s1,services_en,shuffle,bac3b110972c2f7d,L4,25,get_services,get_services,10,100.00
+tev1:4b-q4_K_M,s1,stop_en1,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,stop_en2,shuffle,bac3b110972c2f7d,L4,25,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,topics_en,shuffle,bac3b110972c2f7d,L4,25,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,version_en,shuffle,bac3b110972c2f7d,L4,25,detect_ros_version,detect_ros_version,10,100.00
+tev1:4b-q4_K_M,s1,simple,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,no_tool,8,80.00
+tev1:4b-q4_K_M,s1,medium,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,2,20.00
+tev1:4b-q4_K_M,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,9,90.00
+tev1:4b-q4_K_M,s1,hard,shuffle,042895ddb003721a,all,36,go_to_detected_object,move_robot,1,10.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,get_actions,6,60.00
+tev1:4b-q4_K_M,s1,actions_en,shuffle,042895ddb003721a,all,36,get_actions,no_tool,4,40.00
+tev1:4b-q4_K_M,s1,battery_en1,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,battery_en2,shuffle,042895ddb003721a,all,36,get_battery_state,get_battery_state,10,100.00
+tev1:4b-q4_K_M,s1,goto_backpack_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,goto_person_en,shuffle,042895ddb003721a,all,36,go_to_detected_object,go_to_detected_object,10,100.00
+tev1:4b-q4_K_M,s1,move_forward_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,move_left_en,shuffle,042895ddb003721a,all,36,move_robot,move_robot,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en1,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,nodes_en2,shuffle,042895ddb003721a,all,36,get_nodes,get_nodes,10,100.00
+tev1:4b-q4_K_M,s1,none_geo,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_hello,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,none_joke,shuffle,042895ddb003721a,all,36,,no_tool,10,100.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,042895ddb003721a,all,36,get_zed_object_labels,get_zed_object_labels,10,100.00
+tev1:4b-q4_K_M,s1,services_en,shuffle,042895ddb003721a,all,36,get_services,get_services,10,100.00
+tev1:4b-q4_K_M,s1,stop_en1,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,stop_en2,shuffle,042895ddb003721a,all,36,stop_robot,stop_robot,10,100.00
+tev1:4b-q4_K_M,s1,topics_en,shuffle,042895ddb003721a,all,36,get_topics,get_topics,10,100.00
+tev1:4b-q4_K_M,s1,version_en,shuffle,042895ddb003721a,all,36,detect_ros_version,detect_ros_version,10,100.00

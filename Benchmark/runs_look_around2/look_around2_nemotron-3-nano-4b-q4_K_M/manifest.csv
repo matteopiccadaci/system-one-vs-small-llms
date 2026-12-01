@@ -1,0 +1,4 @@
+label,status,exit_code,started_at,ended_at,run_folder
+medium__sweep,done,0,2026-11-23T13:02:18,2026-11-23T13:21:34,/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/medium__sweep/20261123-130222_llm_nemotron-3-nano-4b-q4_K_M
+medium__sweep,skipped,0,2026-11-24T11:46:40,2026-11-24T11:46:40,/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/medium__sweep/20261123-130222_llm_nemotron-3-nano-4b-q4_K_M
+id-see_en__sweep,resumed,0,2026-11-24T11:46:40,2026-11-24T11:59:05,/home/husarion/benchmarks_look_around2/look_around2_nemotron-3-nano-4b-q4_K_M/id-see_en__sweep/20261123-132207_llm_nemotron-3-nano-4b-q4_K_M

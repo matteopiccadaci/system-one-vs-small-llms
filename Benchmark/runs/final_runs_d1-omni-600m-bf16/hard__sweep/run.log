@@ -1,0 +1,74 @@
+# 2026-10-28T09:17:20 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/hard__sweep --note batch=final_runs_d1-omni-600m-bf16 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 360 MiB available with 'd1-omni:600m-bf16' already loaded (file 1151 MiB
+= 1.2 GB).
+Run folder: 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/hard__sweep/20261028-0917
+27_s1_d1-omni-600m-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] hard         #1    FAIL  move_robot                     361 ms
+[  2/50] hard         #1   [L1:5] FAIL  move_robot                     182 ms
+[  3/50] hard         #1   [L3:18] FAIL  move_robot                     245 ms
+[  4/50] hard         #1   [L2:10] FAIL  move_robot                     205 ms
+[  5/50] hard         #1   [L4:25] FAIL  move_robot                     331 ms
+[  6/50] hard         #2   [L2:10] FAIL  go_to_detected_object          240 ms
+[  7/50] hard         #2   [L1:5] FAIL  move_robot                     201 ms
+[  8/50] hard         #2   [L3:18] FAIL  move_robot                     259 ms
+[  9/50] hard         #2    FAIL  go_to_detected_object          386 ms
+[ 10/50] hard         #3   [L1:5] FAIL  move_robot                     184 ms
+[ 11/50] hard         #2   [L4:25] FAIL  move_robot                     335 ms
+[ 12/50] hard         #3   [L4:25] FAIL  move_robot                     335 ms
+[ 13/50] hard         #3   [L3:18] FAIL  move_robot                     268 ms
+[ 14/50] hard         #3    FAIL  move_robot                     370 ms
+[ 15/50] hard         #4   [L1:5] FAIL  move_robot                     160 ms
+[ 16/50] hard         #4   [L4:25] FAIL  move_robot                     332 ms
+[ 17/50] hard         #3   [L2:10] FAIL  move_robot                     188 ms
+[ 18/50] hard         #4   [L3:18] FAIL  move_robot                     264 ms
+[ 19/50] hard         #4    FAIL  move_robot                     342 ms
+[ 20/50] hard         #4   [L2:10] FAIL  move_robot                     188 ms
+[ 21/50] hard         #5   [L2:10] FAIL  move_robot                     187 ms
+[ 22/50] hard         #5   [L3:18] FAIL  move_robot                     243 ms
+[ 23/50] hard         #5    FAIL  move_robot                     341 ms
+[ 24/50] hard         #5   [L1:5] FAIL  move_robot                     183 ms
+[ 25/50] hard         #6   [L1:5] FAIL  move_robot                     185 ms
+[ 26/50] hard         #7   [L1:5] FAIL  move_robot                     187 ms
+[ 27/50] hard         #6    FAIL  move_robot                     334 ms
+[ 28/50] hard         #7    FAIL  move_robot                     341 ms
+[ 29/50] hard         #5   [L4:25] FAIL  move_robot                     342 ms
+[ 30/50] hard         #6   [L2:10] FAIL  move_robot                     202 ms
+[ 31/50] hard         #6   [L3:18] FAIL  move_robot                     244 ms
+[ 32/50] hard         #8    FAIL  move_robot                     325 ms
+[ 33/50] hard         #8   [L1:5] FAIL  move_robot                     198 ms
+[ 34/50] hard         #6   [L4:25] FAIL  move_robot                     429 ms
+[ 35/50] hard         #7   [L2:10] FAIL  move_robot                     221 ms
+[ 36/50] hard         #9   [L1:5] FAIL  move_robot                     177 ms
+[ 37/50] hard         #9    FAIL  move_robot                     344 ms
+[ 38/50] hard         #8   [L2:10] FAIL  move_robot                     172 ms
+[ 39/50] hard         #7   [L4:25] FAIL  move_robot                     347 ms
+[ 40/50] hard         #7   [L3:18] FAIL  move_robot                     280 ms
+[ 41/50] hard         #8   [L4:25] FAIL  move_robot                     311 ms
+[ 42/50] hard         #9   [L2:10] FAIL  move_robot                     225 ms
+[ 43/50] hard         #8   [L3:18] FAIL  move_robot                     254 ms
+[ 44/50] hard         #9   [L4:25] FAIL  move_robot                     327 ms
+[ 45/50] hard         #10  [L4:25] FAIL  move_robot                     313 ms
+[ 46/50] hard         #10  [L2:10] FAIL  move_robot                     239 ms
+[ 47/50] hard         #10  [L1:5] FAIL  move_robot                     198 ms
+[ 48/50] hard         #9   [L3:18] FAIL  move_robot                     251 ms
+[ 49/50] hard         #10   FAIL  move_robot                     356 ms
+[ 50/50] hard         #10  [L3:18] FAIL  move_robot                     261 ms
+all:36       pass 0/10 (0%)  latency mean 350 ms, median 344 ms
+L1:5         pass 0/10 (0%)  latency mean 186 ms, median 185 ms
+L3:18        pass 0/10 (0%)  latency mean 257 ms, median 259 ms
+L2:10        pass 0/10 (0%)  latency mean 207 ms, median 205 ms
+L4:25        pass 0/10 (0%)  latency mean 340 ms, median 335 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/hard__sweep/20261028-0917
+27_s1_d1-omni-600m-bf16
+[rosbot] Benchmark finished.

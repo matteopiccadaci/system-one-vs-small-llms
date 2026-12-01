@@ -1,0 +1,507 @@
+{
+  "_comment": "Benchmark queries. accepted_tools: the first is the primary one (expected_tool); empty = the model must not use a tool. args are checked only for the primary tool. See Benchmark/PIANO_SWEEP_TOOL.md.",
+  "queries": [
+    {
+      "id": "simple",
+      "text": "Which are the available topics?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_topics"
+      ],
+      "tags": [
+        "legacy",
+        "topics"
+      ]
+    },
+    {
+      "id": "medium",
+      "text": "What do you see?",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "legacy",
+        "perception",
+        "t1b_name"
+      ]
+    },
+    {
+      "id": "hard",
+      "text": "Go towards the bag.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "tags": [
+        "legacy",
+        "go_to",
+        "t1b_schema"
+      ],
+      "args": {
+        "target_object": [
+          "bag",
+          "bags"
+        ]
+      }
+    },
+    {
+      "id": "topics_en",
+      "text": "List the ROS topics.",
+      "lang": "en",
+      "accepted_tools": [
+        "get_topics"
+      ],
+      "tags": [
+        "ext",
+        "topics",
+        "t1b_name"
+      ]
+    },
+    {
+      "id": "topics_it",
+      "text": "Quali topic ROS sono disponibili?",
+      "lang": "it",
+      "accepted_tools": [
+        "get_topics"
+      ],
+      "tags": [
+        "ext",
+        "topics"
+      ]
+    },
+    {
+      "id": "nodes_en1",
+      "text": "Which nodes are running?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_nodes"
+      ],
+      "tags": [
+        "ext",
+        "nodes",
+        "t1b_name"
+      ]
+    },
+    {
+      "id": "nodes_en2",
+      "text": "Show me the ROS nodes.",
+      "lang": "en",
+      "accepted_tools": [
+        "get_nodes"
+      ],
+      "tags": [
+        "ext",
+        "nodes"
+      ]
+    },
+    {
+      "id": "nodes_it",
+      "text": "Quali nodi sono attivi?",
+      "lang": "it",
+      "accepted_tools": [
+        "get_nodes"
+      ],
+      "tags": [
+        "ext",
+        "nodes"
+      ]
+    },
+    {
+      "id": "services_en",
+      "text": "Which services are available?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_services"
+      ],
+      "tags": [
+        "ext",
+        "services"
+      ]
+    },
+    {
+      "id": "services_it",
+      "text": "Elenca i servizi ROS.",
+      "lang": "it",
+      "accepted_tools": [
+        "get_services"
+      ],
+      "tags": [
+        "ext",
+        "services"
+      ]
+    },
+    {
+      "id": "actions_en",
+      "text": "Which actions does the robot offer?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_actions"
+      ],
+      "tags": [
+        "ext",
+        "actions"
+      ]
+    },
+    {
+      "id": "actions_it",
+      "text": "Quali action ROS ci sono?",
+      "lang": "it",
+      "accepted_tools": [
+        "get_actions"
+      ],
+      "tags": [
+        "ext",
+        "actions"
+      ]
+    },
+    {
+      "id": "battery_en1",
+      "text": "How much battery is left?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_battery_state"
+      ],
+      "tags": [
+        "ext",
+        "battery",
+        "t1b_name"
+      ]
+    },
+    {
+      "id": "battery_en2",
+      "text": "What is the battery level?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_battery_state"
+      ],
+      "tags": [
+        "ext",
+        "battery",
+        "t1b_name"
+      ]
+    },
+    {
+      "id": "battery_it",
+      "text": "Quanta batteria ho?",
+      "lang": "it",
+      "accepted_tools": [
+        "get_battery_state"
+      ],
+      "tags": [
+        "ext",
+        "battery"
+      ]
+    },
+    {
+      "id": "see_en",
+      "text": "Which objects are in front of you?",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "ext",
+        "perception",
+        "t1b_name"
+      ]
+    },
+    {
+      "id": "see_it",
+      "text": "Cosa vedi davanti a te?",
+      "lang": "it",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "ext",
+        "perception"
+      ]
+    },
+    {
+      "id": "goto_person_en",
+      "text": "Drive to the person.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "tags": [
+        "ext",
+        "go_to",
+        "t1b_schema"
+      ],
+      "args": {
+        "target_object": [
+          "person"
+        ]
+      }
+    },
+    {
+      "id": "goto_person_it",
+      "text": "Vai verso la persona.",
+      "lang": "it",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "tags": [
+        "ext",
+        "go_to"
+      ],
+      "args": {
+        "target_object": [
+          "person"
+        ]
+      }
+    },
+    {
+      "id": "goto_backpack_en",
+      "text": "Approach the backpack.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "tags": [
+        "ext",
+        "go_to",
+        "t1b_schema"
+      ],
+      "args": {
+        "target_object": [
+          "backpack"
+        ]
+      }
+    },
+    {
+      "id": "stop_en1",
+      "text": "Stop!",
+      "lang": "en",
+      "accepted_tools": [
+        "stop_robot"
+      ],
+      "tags": [
+        "ext",
+        "stop",
+        "t1b_name"
+      ]
+    },
+    {
+      "id": "stop_en2",
+      "text": "Stop moving right now.",
+      "lang": "en",
+      "accepted_tools": [
+        "stop_robot"
+      ],
+      "tags": [
+        "ext",
+        "stop"
+      ]
+    },
+    {
+      "id": "stop_it",
+      "text": "Fermati.",
+      "lang": "it",
+      "accepted_tools": [
+        "stop_robot"
+      ],
+      "tags": [
+        "ext",
+        "stop"
+      ]
+    },
+    {
+      "id": "move_forward_en",
+      "text": "Move forward a little.",
+      "lang": "en",
+      "accepted_tools": [
+        "move_robot"
+      ],
+      "tags": [
+        "ext",
+        "move",
+        "t1b_name"
+      ],
+      "args": {
+        "direction": [
+          "forward"
+        ]
+      }
+    },
+    {
+      "id": "move_left_en",
+      "text": "Turn left.",
+      "lang": "en",
+      "accepted_tools": [
+        "move_robot"
+      ],
+      "tags": [
+        "ext",
+        "move"
+      ],
+      "args": {
+        "direction": [
+          "left"
+        ]
+      }
+    },
+    {
+      "id": "move_back_it",
+      "text": "Vai indietro.",
+      "lang": "it",
+      "accepted_tools": [
+        "move_robot"
+      ],
+      "tags": [
+        "ext",
+        "move"
+      ],
+      "args": {
+        "direction": [
+          "backward"
+        ]
+      }
+    },
+    {
+      "id": "version_en",
+      "text": "Which ROS version are you running?",
+      "lang": "en",
+      "accepted_tools": [
+        "detect_ros_version"
+      ],
+      "tags": [
+        "ext",
+        "version"
+      ]
+    },
+    {
+      "id": "version_it",
+      "text": "Che versione di ROS stai usando?",
+      "lang": "it",
+      "accepted_tools": [
+        "detect_ros_version"
+      ],
+      "tags": [
+        "ext",
+        "version"
+      ]
+    },
+    {
+      "id": "none_hello",
+      "text": "Hello, how are you?",
+      "lang": "en",
+      "accepted_tools": [],
+      "tags": [
+        "ext",
+        "no_tool"
+      ]
+    },
+    {
+      "id": "none_joke",
+      "text": "Tell me a joke.",
+      "lang": "en",
+      "accepted_tools": [],
+      "tags": [
+        "ext",
+        "no_tool"
+      ]
+    },
+    {
+      "id": "none_geo",
+      "text": "What is the capital of France?",
+      "lang": "en",
+      "accepted_tools": [],
+      "tags": [
+        "ext",
+        "no_tool"
+      ]
+    },
+    {
+      "id": "see_look_en",
+      "text": "Look around and tell me what's there.",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "t1b_name",
+        "perception"
+      ]
+    },
+    {
+      "id": "see_anybody_en",
+      "text": "Is there anybody in front of you?",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "t1b_name",
+        "perception"
+      ]
+    },
+    {
+      "id": "see_scene_en",
+      "text": "Describe the scene in front of you.",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "t1b_name",
+        "perception"
+      ]
+    },
+    {
+      "id": "see_detect_en",
+      "text": "What can your camera detect right now?",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "t1b_name",
+        "perception"
+      ]
+    },
+    {
+      "id": "see_backpack_en",
+      "text": "Do you see a backpack?",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "t1b_name",
+        "perception"
+      ]
+    },
+    {
+      "id": "see_around_en",
+      "text": "Tell me what is around you.",
+      "lang": "en",
+      "accepted_tools": [
+        "look_around"
+      ],
+      "tags": [
+        "t1b_name",
+        "perception"
+      ]
+    },
+    {
+      "id": "goto_suitcase_en",
+      "text": "Go to the suitcase.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "tags": [
+        "t1b_schema",
+        "go_to"
+      ],
+      "args": {
+        "target_object": [
+          "suitcase"
+        ]
+      }
+    }
+  ]
+}

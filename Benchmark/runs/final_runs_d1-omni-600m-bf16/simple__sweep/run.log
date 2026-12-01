@@ -1,0 +1,129 @@
+# 2026-10-28T09:06:10 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/simple__sweep --note batch=final_runs_d1-omni-600m-bf16 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 50
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4468 MiB available; 'd1-omni:600m-bf16' needs about 1666 MiB (file 1151 
+MiB = 1.2 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/simple__sweep/20261028-09
+0613_s1_d1-omni-600m-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (50 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/50    0.3 s  about 0.2 min in all
+    2/50    0.2 s
+    3/50    0.2 s
+    4/50    0.1 s
+    5/50    0.2 s
+    6/50    0.1 s
+    7/50    0.1 s
+    8/50    0.1 s
+    9/50    0.1 s
+   10/50    0.1 s
+   11/50    0.1 s
+   12/50    0.1 s
+   13/50    0.1 s
+   14/50    0.1 s
+   15/50    0.1 s
+   16/50    0.2 s
+   17/50    0.1 s
+   18/50    0.1 s
+   19/50    0.1 s
+   20/50    0.1 s
+   21/50    0.1 s
+   22/50    0.1 s
+   23/50    0.1 s
+   24/50    0.1 s
+   25/50    0.1 s
+   26/50    0.1 s
+   27/50    0.1 s
+   28/50    0.1 s
+   29/50    0.1 s
+   30/50    0.1 s
+   31/50    0.1 s
+   32/50    0.1 s
+   33/50    0.1 s
+   34/50    0.1 s
+   35/50    0.1 s
+   36/50    0.1 s
+   37/50    0.1 s
+   38/50    0.1 s
+   39/50    0.1 s
+   40/50    0.1 s
+   41/50    0.1 s
+   42/50    0.1 s
+   43/50    0.1 s
+   44/50    0.1 s
+   45/50    0.1 s
+   46/50    0.1 s
+   47/50    0.1 s
+   48/50    0.1 s
+   49/50    0.1 s
+   50/50    0.1 s
+determinism: {'requests': 50, 'text': 'Which are the available topics?', 
+'choices': {'get_topics': 50}, 'identical_choice': True, 'max_probability_diff':
+0.0, 'tool_set': 'L1'}
+[  1/50] simple       #1    PASS  get_topics                     259 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                     197 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                     252 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                     210 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                     305 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                     229 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                     210 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                     263 ms
+[  9/50] simple       #2    PASS  get_topics                     359 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                     221 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                     352 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                     339 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                     231 ms
+[ 14/50] simple       #3    PASS  get_topics                     469 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                     210 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                     305 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                     218 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                     262 ms
+[ 19/50] simple       #4    PASS  get_topics                     360 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                     242 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                     220 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                     256 ms
+[ 23/50] simple       #5    PASS  get_topics                     328 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                     195 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                     196 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                     189 ms
+[ 27/50] simple       #6    PASS  get_topics                     355 ms
+[ 28/50] simple       #7    PASS  get_topics                     374 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                     339 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                     215 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                     254 ms
+[ 32/50] simple       #8    PASS  get_topics                     378 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                     202 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                     304 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                     308 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                     184 ms
+[ 37/50] simple       #9    PASS  get_topics                     336 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                     240 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                     325 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                     257 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                     335 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                     211 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                     288 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                     335 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                     345 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                     247 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                     200 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                     259 ms
+[ 49/50] simple       #10   PASS  get_topics                     371 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                     247 ms
+all:36       pass 10/10 (100%)  latency mean 359 ms, median 360 ms
+L1:6         pass 10/10 (100%)  latency mean 200 ms, median 200 ms
+L3:18        pass 10/10 (100%)  latency mean 257 ms, median 257 ms
+L2:10        pass 10/10 (100%)  latency mean 234 ms, median 229 ms
+L4:25        pass 10/10 (100%)  latency mean 328 ms, median 335 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/simple__sweep/20261028-09
+0613_s1_d1-omni-600m-bf16
+[rosbot] Benchmark finished.

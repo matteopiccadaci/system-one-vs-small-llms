@@ -1,0 +1,115 @@
+{
+  "_comment": "Tool sets for the benchmark sweep. 'tiers' are cumulative levels (a level = the tools required by the queries + every tier up to it); '*' adds every remaining tool. 'families' group tools that are easily confused: they classify a wrong choice as 'sibling'. See Benchmark/PIANO_SWEEP_TOOL.md.",
+  "families": {
+    "ros_topics": [
+      "get_topics",
+      "get_topic_type",
+      "get_topic_details",
+      "get_message_details",
+      "subscribe_once",
+      "subscribe_for_duration",
+      "publish_once",
+      "publish_for_durations"
+    ],
+    "ros_nodes": [
+      "get_nodes",
+      "get_node_details"
+    ],
+    "ros_services": [
+      "get_services",
+      "get_service_type",
+      "get_service_details",
+      "call_service"
+    ],
+    "ros_actions": [
+      "get_actions",
+      "get_action_details",
+      "get_action_status",
+      "send_action_goal",
+      "cancel_action_goal"
+    ],
+    "ros_params": [
+      "get_parameter",
+      "set_parameter",
+      "has_parameter",
+      "delete_parameter",
+      "get_parameters",
+      "get_parameter_details"
+    ],
+    "ros_meta": [
+      "detect_ros_version",
+      "get_verified_robot_spec",
+      "get_verified_robots_list",
+      "connect_to_robot",
+      "ping_robot"
+    ],
+    "zed_perception": [
+      "look_around",
+      "analyze_previously_received_image",
+      "subscribe_once"
+    ],
+    "robot_motion": [
+      "go_to_detected_object",
+      "move_robot",
+      "stop_robot",
+      "publish_once",
+      "publish_for_durations"
+    ],
+    "robot_state": [
+      "get_battery_state"
+    ]
+  },
+  "tiers": [
+    {
+      "name": "L1",
+      "add": [
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "name": "L2",
+      "add": [
+        "get_topics",
+        "get_nodes",
+        "get_services",
+        "get_actions",
+        "detect_ros_version"
+      ]
+    },
+    {
+      "name": "L3",
+      "add": [
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "get_node_details",
+        "get_service_type",
+        "get_service_details",
+        "get_action_details",
+        "get_action_status"
+      ]
+    },
+    {
+      "name": "L4",
+      "add": [
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_once",
+        "publish_for_durations",
+        "call_service",
+        "send_action_goal",
+        "cancel_action_goal"
+      ]
+    },
+    {
+      "name": "L5",
+      "add": [
+        "*"
+      ]
+    }
+  ]
+}

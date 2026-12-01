@@ -1,0 +1,75 @@
+# 2026-11-23T12:37:26 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_lfm2-5-thinking-1-2b-bf16/id-see_en__sweep --note batch=look_around2_lfm2-5-thinking-1-2b-bf16 run=id-see_en__sweep rename look_around --queries see_en --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1753 MiB available with 'lfm2.5-thinking:1.2b-bf16' already loaded (file
+2235 MiB = 2.3 GB).
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_lfm2-5-thinking-1-2b-bf16/id
+-see_en__sweep/20261123-123736_llm_lfm2.5-thinking-1.2b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] see_en       #1    PASS  look_around                  13734 ms
+[  2/50] see_en       #1   [L1:5] PASS  look_around                  16863 ms
+[  3/50] see_en       #1   [L3:18] FAIL  no_tool                      15128 ms
+[  4/50] see_en       #1   [L2:10] FAIL  no_tool                      30705 ms
+[  5/50] see_en       #1   [L4:25] PASS  look_around                  14287 ms
+[  6/50] see_en       #2   [L2:10] PASS  look_around                  15471 ms
+[  7/50] see_en       #2   [L1:5] PASS  look_around                  15299 ms
+[  8/50] see_en       #2   [L3:18] FAIL  no_tool                      20225 ms
+[  9/50] see_en       #2    PASS  look_around                  15775 ms
+[ 10/50] see_en       #3   [L1:5] PASS  look_around                   9370 ms
+[ 11/50] see_en       #2   [L4:25] PASS  look_around                  28978 ms
+[ 12/50] see_en       #3   [L4:25] PASS  look_around                  14215 ms
+[ 13/50] see_en       #3   [L3:18] PASS  look_around                  21501 ms
+[ 14/50] see_en       #3    FAIL  no_tool                      19731 ms
+[ 15/50] see_en       #4   [L1:5] PASS  look_around                   7812 ms
+[ 16/50] see_en       #4   [L4:25] PASS  look_around                  31680 ms
+[ 17/50] see_en       #3   [L2:10] FAIL  no_tool                      17622 ms
+[ 18/50] see_en       #4   [L3:18] PASS  look_around                  13703 ms
+[ 19/50] see_en       #4    PASS  look_around                  14062 ms
+[ 20/50] see_en       #4   [L2:10] PASS  look_around                  11658 ms
+[ 21/50] see_en       #5   [L2:10] FAIL  no_tool                      10955 ms
+[ 22/50] see_en       #5   [L3:18] PASS  look_around                  14407 ms
+[ 23/50] see_en       #5    PASS  look_around                  18178 ms
+[ 24/50] see_en       #5   [L1:5] PASS  look_around                   7753 ms
+[ 25/50] see_en       #6   [L1:5] PASS  look_around                   8944 ms
+[ 26/50] see_en       #7   [L1:5] PASS  look_around                   9632 ms
+[ 27/50] see_en       #6    PASS  look_around                  15349 ms
+[ 28/50] see_en       #7    PASS  look_around                  12250 ms
+[ 29/50] see_en       #5   [L4:25] PASS  look_around                  36663 ms
+[ 30/50] see_en       #6   [L2:10] PASS  look_around                  46769 ms
+[ 31/50] see_en       #6   [L3:18] PASS  look_around                  11857 ms
+[ 32/50] see_en       #8    PASS  look_around                  34265 ms
+[ 33/50] see_en       #8   [L1:5] PASS  look_around                  14195 ms
+[ 34/50] see_en       #6   [L4:25] PASS  look_around                  16102 ms
+[ 35/50] see_en       #7   [L2:10] FAIL  no_tool                      12613 ms
+[ 36/50] see_en       #9   [L1:5] PASS  look_around                   7726 ms
+[ 37/50] see_en       #9    PASS  look_around                   9766 ms
+[ 38/50] see_en       #8   [L2:10] FAIL  no_tool                      21303 ms
+[ 39/50] see_en       #7   [L4:25] FAIL  no_tool                      14061 ms
+[ 40/50] see_en       #7   [L3:18] PASS  look_around                  21013 ms
+[ 41/50] see_en       #8   [L4:25] PASS  look_around                  12290 ms
+[ 42/50] see_en       #9   [L2:10] PASS  look_around                  14198 ms
+[ 43/50] see_en       #8   [L3:18] PASS  look_around                  13302 ms
+[ 44/50] see_en       #9   [L4:25] PASS  look_around                  11124 ms
+[ 45/50] see_en       #10  [L4:25] PASS  look_around                  10214 ms
+[ 46/50] see_en       #10  [L2:10] PASS  look_around                  15270 ms
+[ 47/50] see_en       #10  [L1:5] PASS  look_around                  14620 ms
+[ 48/50] see_en       #9   [L3:18] FAIL  no_tool                      20367 ms
+[ 49/50] see_en       #10   FAIL  -                              570 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 50/50] see_en       #10  [L3:18] FAIL  no_tool                      62239 ms
+all:36       pass 8/10 (80%)  latency mean 15368 ms, median 15349 ms
+L1:5         pass 10/10 (100%)  latency mean 11222 ms, median 9632 ms
+L3:18        pass 6/10 (60%)  latency mean 21374 ms, median 20225 ms
+L2:10        pass 5/10 (50%)  latency mean 19656 ms, median 15471 ms
+L4:25        pass 9/10 (90%)  latency mean 18961 ms, median 14287 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_lfm2-5-thinking-1-2b-bf16/id
+-see_en__sweep/20261123-123736_llm_lfm2.5-thinking-1.2b-bf16
+[rosbot] Benchmark finished.

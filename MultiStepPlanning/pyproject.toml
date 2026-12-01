@@ -1,0 +1,60 @@
+[project]
+name = "multistep-planning"
+version = "0.1.0"
+description = "Can System One models and LLMs plan a request that needs several tools in a row? (built on ollama-mcp-client)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.13.0",
+    "httpx>=0.27",
+    "rich>=13.9.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.5", "pytest-asyncio>=0.25.3", "ruff>=0.11.2"]
+
+[project.scripts]
+rosbot-chat-s1 = "main:main_s1"
+rosbot-chat-llm = "main:main_llm"
+rosbot-bench-s1 = "bench:main_s1"
+rosbot-bench-llm = "bench:main_llm"
+rosbot-plan = "bench_plan:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = [
+    "agent",
+    "bench",
+    "bench_plan",
+    "common",
+    "helpers",
+    "llm",
+    "llm_agent",
+    "main",
+    "mcpclient",
+    "memory",
+    "mock_tools",
+    "ollama_api",
+    "plan_agents",
+    "plan_prompts",
+    "plan_queries",
+    "planner",
+    "prompts",
+    "queries",
+    "systemone",
+    "tegrastats",
+    "tool_snapshot",
+    "toolsets",
+    "tools",
+    "zed_labels",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests", "analysis/tests"]
+
+[tool.ruff]
+line-length = 110

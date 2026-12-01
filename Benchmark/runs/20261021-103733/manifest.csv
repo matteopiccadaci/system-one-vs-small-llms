@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+simple__sweep,done,0,2026-10-21T10:37:55,2026-10-21T10:49:41,/home/husarion/benchmarks/20261021-103733/simple__sweep/20261021-103759_s1_d1-latest

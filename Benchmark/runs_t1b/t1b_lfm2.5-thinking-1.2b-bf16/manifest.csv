@@ -1,0 +1,3 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_name__sweep__names,done,0,2026-11-27T05:59:21,2026-11-27T07:45:16,/home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_name__sweep__names/20261127-055925_llm_lfm2.5-thinking-1.2b-bf16
+tag-t1b_schema__sweep__schemas,done,0,2026-11-27T07:45:32,2026-11-27T09:07:31,/home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_schema__sweep__schemas/20261127-074535_llm_lfm2.5-thinking-1.2b-bf16

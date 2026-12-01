@@ -1,0 +1,448 @@
+# 2026-11-27T05:59:21 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 300 --name-variant look_around=get_zed_object_labels --selection-only --require-tegrastats --out /home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_name__sweep__names --note batch=t1b_lfm2.5-thinking-1.2b-bf16 run=tag-t1b_name__sweep__names --query-tags t1b_name --tool-set L1 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4256 MiB available; 'lfm2.5-thinking:1.2b-bf16' needs about 2859 MiB 
+(file 2235 MiB = 2.3 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_name__sweep__nam
+es/20261127-055925_llm_lfm2.5-thinking-1.2b-bf16
+tegrastats: recording
+280 request(s): 4 tool set(s) x 14 query(ies) x 5; at least 23 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/280] topics_en    #1    PASS  get_topics                    6808 ms
+[  2/280] see_backpack_en #1    PASS  look_around                  12100 ms
+[  3/280] battery_en1  #1   [L1~get_zed_object_labels:7] PASS  get_battery_state
+6547 ms
+[  4/280] see_en       #1    PASS  look_around                  14075 ms
+[  5/280] stop_en1     #1   [L1~get_zed_object_labels:7] PASS  stop_robot       
+5413 ms
+[  6/280] see_en       #2    PASS  look_around                  65888 ms
+[  7/280] battery_en2  #1    PASS  get_battery_state            19140 ms
+[  8/280] see_scene_en #1   [L1~look_around:7] FAIL  no_tool                    
+20056 ms
+[  9/280] see_detect_en #1   [L1~get_zed_object_labels:7] PASS  look_around     
+6267 ms
+[ 10/280] see_look_en  #1   [L1~look_around:7] PASS  look_around                
+7155 ms
+[ 11/280] battery_en2  #1   [L1~get_zed_object_labels:7] PASS  get_battery_state
+9536 ms
+[ 12/280] see_scene_en #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+17208 ms
+[ 13/280] see_backpack_en #2    PASS  look_around                  14167 ms
+[ 14/280] stop_en1     #1    PASS  stop_robot                    5643 ms
+[ 15/280] battery_en1  #1    PASS  get_battery_state             8592 ms
+[ 16/280] see_backpack_en #3    PASS  look_around                  16373 ms
+[ 17/280] medium       #1    FAIL  no_tool                      22136 ms
+[ 18/280] see_look_en  #2   [L1~look_around:7] PASS  look_around                
+18996 ms
+[ 19/280] battery_en1  #2   [L1~get_zed_object_labels:7] PASS  get_battery_state
+8414 ms
+[ 20/280] see_scene_en #1    FAIL  no_tool                      18488 ms
+[ 21/280] medium       #2    FAIL  no_tool                      16670 ms
+[ 22/280] see_detect_en #1    PASS  look_around                  13325 ms
+[ 23/280] nodes_en1    #1   [L1~look_around:7] PASS  get_nodes                  
+5066 ms
+[ 24/280] stop_en1     #2    PASS  stop_robot                    6045 ms
+[ 25/280] see_look_en  #1   [L1~get_zed_object_labels:7] PASS  look_around      
+6285 ms
+[ 26/280] see_backpack_en #1    FAIL  go_to_detected_object        11819 ms
+[ 27/280] see_around_en #1   [L1~get_zed_object_labels:7] FAIL  -               
+10626 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 28/280] move_forward_en #1    PASS  move_robot                   51701 ms
+[ 29/280] topics_en    #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+38900 ms
+[ 30/280] see_around_en #1   [L1~look_around:7] PASS  look_around               
+11187 ms
+[ 31/280] see_look_en  #1    PASS  look_around                  10339 ms
+[ 32/280] nodes_en1    #2   [L1~look_around:7] PASS  get_nodes                  
+7470 ms
+[ 33/280] see_anybody_en #1    PASS  look_around                  18478 ms
+[ 34/280] battery_en1  #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+6551 ms
+[ 35/280] see_backpack_en #2    FAIL  no_tool                      35980 ms
+[ 36/280] see_detect_en #1   [L1~look_around:7] PASS  look_around               
+7561 ms
+[ 37/280] see_backpack_en #3    PASS  look_around                  15201 ms
+[ 38/280] see_anybody_en #1   [L1~get_zed_object_labels:7] FAIL  no_tool        
+11176 ms
+[ 39/280] see_backpack_en #1   [L1~look_around:7] PASS  look_around             
+9215 ms
+[ 40/280] see_anybody_en #1    FAIL  no_tool                      14423 ms
+[ 41/280] see_anybody_en #1   [L1~look_around:7] FAIL  no_tool                  
+43958 ms
+[ 42/280] see_look_en  #3   [L1~look_around:7] PASS  look_around                
+6823 ms
+[ 43/280] see_look_en  #2    FAIL  no_tool                      20138 ms
+[ 44/280] see_en       #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+13354 ms
+[ 45/280] see_scene_en #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+13437 ms
+[ 46/280] see_backpack_en #1   [L1~get_zed_object_labels:7] PASS  look_around   
+11633 ms
+[ 47/280] battery_en2  #2   [L1~get_zed_object_labels:7] PASS  get_battery_state
+11564 ms
+[ 48/280] see_around_en #1    FAIL  no_tool                      48335 ms
+[ 49/280] see_detect_en #2   [L1~get_zed_object_labels:7] PASS  look_around     
+5770 ms
+[ 50/280] see_scene_en #1    FAIL  no_tool                      13917 ms
+[ 51/280] see_around_en #2    PASS  look_around                  15168 ms
+[ 52/280] see_look_en  #3    FAIL  get_nodes                    18880 ms
+[ 53/280] battery_en1  #1    PASS  get_battery_state            24425 ms
+[ 54/280] stop_en1     #1   [L1~look_around:7] PASS  stop_robot                 
+4699 ms
+[ 55/280] move_forward_en #1   [L1~get_zed_object_labels:7] PASS  move_robot    
+12469 ms
+[ 56/280] see_detect_en #2   [L1~look_around:7] FAIL  -                         
+760 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 57/280] see_en       #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+44999 ms
+[ 58/280] see_anybody_en #2   [L1~get_zed_object_labels:7] FAIL  no_tool        
+26266 ms
+[ 59/280] move_forward_en #1    PASS  move_robot                   11387 ms
+[ 60/280] medium       #1    FAIL  no_tool                      15338 ms
+[ 61/280] battery_en1  #2    PASS  get_battery_state             6630 ms
+[ 62/280] see_en       #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+29673 ms
+[ 63/280] move_forward_en #1   [L1~look_around:7] PASS  move_robot              
+10849 ms
+[ 64/280] battery_en1  #1   [L1~look_around:7] PASS  get_battery_state          
+6115 ms
+[ 65/280] see_scene_en #2    FAIL  no_tool                       9225 ms
+[ 66/280] see_anybody_en #2   [L1~look_around:7] FAIL  no_tool                  
+11236 ms
+[ 67/280] see_en       #1    PASS  look_around                  13366 ms
+[ 68/280] move_forward_en #2   [L1~look_around:7] PASS  move_robot              
+9715 ms
+[ 69/280] see_around_en #2   [L1~look_around:7] PASS  look_around               
+15928 ms
+[ 70/280] see_scene_en #2    FAIL  no_tool                       8826 ms
+[ 71/280] nodes_en1    #1   [L1~get_zed_object_labels:7] PASS  get_nodes        
+4973 ms
+[ 72/280] medium       #1   [L1~look_around:7] FAIL  no_tool                    
+18031 ms
+[ 73/280] stop_en1     #3    PASS  stop_robot                    4946 ms
+[ 74/280] battery_en2  #2    PASS  get_battery_state             8925 ms
+[ 75/280] see_scene_en #3    FAIL  no_tool                       8638 ms
+[ 76/280] stop_en1     #2   [L1~look_around:7] FAIL  no_tool                    
+6007 ms
+[ 77/280] see_around_en #3   [L1~look_around:7] PASS  look_around               
+37732 ms
+[ 78/280] see_around_en #1    PASS  look_around                  15462 ms
+[ 79/280] move_forward_en #2   [L1~get_zed_object_labels:7] FAIL  -             
+722 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 80/280] see_en       #2    PASS  look_around                  49352 ms
+[ 81/280] battery_en2  #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+5876 ms
+[ 82/280] see_anybody_en #2    FAIL  no_tool                      14066 ms
+[ 83/280] nodes_en1    #1    PASS  get_nodes                     6928 ms
+[ 84/280] medium       #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+22166 ms
+[ 85/280] battery_en1  #3    PASS  get_battery_state             8063 ms
+[ 86/280] see_anybody_en #3   [L1~look_around:7] PASS  look_around              
+32521 ms
+[ 87/280] stop_en1     #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+20710 ms
+[ 88/280] see_around_en #2   [L1~get_zed_object_labels:7] FAIL  no_tool         
+23305 ms
+[ 89/280] nodes_en1    #2    PASS  get_nodes                     7549 ms
+[ 90/280] stop_en1     #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+9400 ms
+[ 91/280] topics_en    #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+33220 ms
+[ 92/280] topics_en    #1   [L1~look_around:7] FAIL  no_tool                    
+35041 ms
+[ 93/280] see_detect_en #3   [L1~look_around:7] PASS  look_around               
+6919 ms
+[ 94/280] see_backpack_en #2   [L1~look_around:7] FAIL  no_tool                 
+16974 ms
+[ 95/280] see_look_en  #2   [L1~get_zed_object_labels:7] PASS  look_around      
+24296 ms
+[ 96/280] see_anybody_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool        
+14418 ms
+[ 97/280] battery_en1  #2    PASS  get_battery_state             6586 ms
+[ 98/280] see_look_en  #4   [L1~look_around:7] PASS  look_around                
+6597 ms
+[ 99/280] stop_en1     #4    PASS  stop_robot                    7212 ms
+[100/280] nodes_en1    #2   [L1~get_zed_object_labels:7] PASS  get_nodes        
+7175 ms
+[101/280] see_en       #3    FAIL  no_tool                      58293 ms
+[102/280] see_en       #1   [L1~look_around:7] PASS  look_around                
+7021 ms
+[103/280] move_forward_en #2    PASS  move_robot                    9889 ms
+[104/280] see_detect_en #2    FAIL  no_tool                      21969 ms
+[105/280] nodes_en1    #3   [L1~look_around:7] FAIL  -                          
+755 ms  Ollama chat HTTP 500: an error was encountered while running
+[106/280] topics_en    #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+72104 ms
+[107/280] see_scene_en #2   [L1~look_around:7] FAIL  no_tool                    
+45535 ms
+[108/280] medium       #2    FAIL  no_tool                      11504 ms
+[109/280] see_anybody_en #4   [L1~get_zed_object_labels:7] FAIL  no_tool        
+9052 ms
+[110/280] battery_en1  #4   [L1~get_zed_object_labels:7] PASS  get_battery_state
+5172 ms
+[111/280] topics_en    #2   [L1~look_around:7] FAIL  no_tool                    
+26929 ms
+[112/280] battery_en2  #1    PASS  get_battery_state            15089 ms
+[113/280] battery_en2  #4   [L1~get_zed_object_labels:7] PASS  get_battery_state
+7517 ms
+[114/280] see_en       #2   [L1~look_around:7] PASS  look_around                
+10638 ms
+[115/280] battery_en2  #2    PASS  get_battery_state             8541 ms
+[116/280] see_around_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool         
+23106 ms
+[117/280] see_anybody_en #3    PASS  look_around                  15411 ms
+[118/280] topics_en    #2    PASS  get_topics                    5855 ms
+[119/280] battery_en2  #1   [L1~look_around:7] PASS  get_battery_state          
+7243 ms
+[120/280] medium       #2   [L1~look_around:7] FAIL  no_tool                    
+19660 ms
+[121/280] battery_en1  #4    PASS  get_battery_state             6925 ms
+[122/280] see_detect_en #3    FAIL  analyze_previously_received_image      8911 
+ms
+[123/280] nodes_en1    #4   [L1~look_around:7] PASS  get_nodes                  
+4826 ms
+[124/280] move_forward_en #3   [L1~get_zed_object_labels:7] PASS  move_robot    
+19659 ms
+[125/280] move_forward_en #3    PASS  move_robot                   14355 ms
+[126/280] see_around_en #3    FAIL  no_tool                      22696 ms
+[127/280] see_scene_en #3    FAIL  -                            10629 ms  Ollama
+chat HTTP 500: an error was encountered while running
+[128/280] stop_en1     #3   [L1~look_around:7] FAIL  no_tool                    
+41004 ms
+[129/280] topics_en    #1    PASS  get_topics                    5749 ms
+[130/280] see_detect_en #1    PASS  look_around                   6535 ms
+[131/280] topics_en    #3   [L1~look_around:7] FAIL  no_tool                    
+36186 ms
+[132/280] battery_en1  #2   [L1~look_around:7] PASS  get_battery_state          
+7155 ms
+[133/280] nodes_en1    #5   [L1~look_around:7] PASS  get_nodes                  
+4959 ms
+[134/280] see_detect_en #2    PASS  look_around                   6868 ms
+[135/280] see_anybody_en #2    FAIL  no_tool                      14866 ms
+[136/280] see_en       #3   [L1~look_around:7] PASS  look_around                
+11074 ms
+[137/280] see_anybody_en #3    FAIL  no_tool                      29916 ms
+[138/280] move_forward_en #4   [L1~get_zed_object_labels:7] FAIL  no_tool       
+15151 ms
+[139/280] see_look_en  #1    PASS  look_around                   9790 ms
+[140/280] see_look_en  #5   [L1~look_around:7] PASS  look_around                
+7958 ms
+[141/280] see_en       #4   [L1~get_zed_object_labels:7] FAIL  no_tool          
+12668 ms
+[142/280] medium       #3    FAIL  no_tool                      14031 ms
+[143/280] topics_en    #2    PASS  get_topics                    6572 ms
+[144/280] see_around_en #4   [L1~look_around:7] FAIL  -                         
+300093 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[145/280] medium       #3   [L1~look_around:7] FAIL  no_tool                    
+23330 ms
+[146/280] nodes_en1    #1    PASS  get_nodes                     6034 ms
+[147/280] move_forward_en #4    PASS  move_robot                   13137 ms
+[148/280] see_scene_en #4    FAIL  no_tool                      12135 ms
+[149/280] see_scene_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+9843 ms
+[150/280] see_en       #4   [L1~look_around:7] FAIL  -                          
+605 ms  Ollama chat HTTP 500: an error was encountered while running
+[151/280] topics_en    #3    PASS  get_topics                   40435 ms
+[152/280] battery_en2  #2   [L1~look_around:7] FAIL  -                          
+300109 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[153/280] battery_en2  #5   [L1~get_zed_object_labels:7] PASS  get_battery_state
+5444 ms
+[154/280] nodes_en1    #2    PASS  get_nodes                     7015 ms
+[155/280] see_anybody_en #5   [L1~get_zed_object_labels:7] FAIL  no_tool        
+11386 ms
+[156/280] battery_en2  #3    PASS  get_battery_state             8268 ms
+[157/280] topics_en    #3    PASS  get_topics                    7347 ms
+[158/280] move_forward_en #5   [L1~get_zed_object_labels:7] PASS  move_robot    
+6549 ms
+[159/280] see_anybody_en #4    FAIL  no_tool                      13736 ms
+[160/280] see_detect_en #4   [L1~look_around:7] PASS  look_around               
+5808 ms
+[161/280] see_backpack_en #3   [L1~look_around:7] PASS  look_around             
+20173 ms
+[162/280] stop_en1     #1    PASS  stop_robot                    7364 ms
+[163/280] medium       #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+20549 ms
+[164/280] see_backpack_en #2   [L1~get_zed_object_labels:7] FAIL  no_tool       
+28427 ms
+[165/280] stop_en1     #4   [L1~get_zed_object_labels:7] PASS  stop_robot       
+5096 ms
+[166/280] see_scene_en #5    FAIL  no_tool                      10531 ms
+[167/280] see_around_en #2    PASS  look_around                  14239 ms
+[168/280] topics_en    #4   [L1~look_around:7] FAIL  no_tool                    
+33648 ms
+[169/280] move_forward_en #3   [L1~look_around:7] PASS  move_robot              
+15963 ms
+[170/280] stop_en1     #4   [L1~look_around:7] PASS  stop_robot                 
+5026 ms
+[171/280] battery_en2  #3   [L1~look_around:7] FAIL  no_tool                    
+5306 ms
+[172/280] battery_en1  #3   [L1~look_around:7] PASS  get_battery_state          
+5185 ms
+[173/280] see_scene_en #4   [L1~get_zed_object_labels:7] FAIL  no_tool          
+15667 ms
+[174/280] stop_en1     #2    PASS  stop_robot                    6450 ms
+[175/280] see_en       #4    PASS  look_around                   9999 ms
+[176/280] battery_en1  #5    PASS  get_battery_state            10243 ms
+[177/280] topics_en    #5   [L1~look_around:7] FAIL  no_tool                    
+29541 ms
+[178/280] move_forward_en #5    PASS  move_robot                   13054 ms
+[179/280] see_look_en  #4    FAIL  -                            10448 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[180/280] see_anybody_en #4   [L1~look_around:7] FAIL  no_tool                  
+71673 ms
+[181/280] see_detect_en #3    PASS  look_around                   6571 ms
+[182/280] medium       #4    FAIL  get_nodes                    30282 ms
+[183/280] topics_en    #4    PASS  get_topics                    6347 ms
+[184/280] see_backpack_en #4    PASS  look_around                  11043 ms
+[185/280] see_en       #5   [L1~get_zed_object_labels:7] PASS  look_around      
+6426 ms
+[186/280] nodes_en1    #3    PASS  get_nodes                     9964 ms
+[187/280] stop_en1     #3    PASS  stop_robot                    6899 ms
+[188/280] move_forward_en #2    PASS  move_robot                    9958 ms
+[189/280] medium       #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+14028 ms
+[190/280] nodes_en1    #4    PASS  get_nodes                     6184 ms
+[191/280] see_detect_en #4    PASS  look_around                   6785 ms
+[192/280] nodes_en1    #5    PASS  get_nodes                     7124 ms
+[193/280] move_forward_en #3    PASS  move_robot                   16018 ms
+[194/280] see_around_en #4   [L1~get_zed_object_labels:7] FAIL  no_tool         
+20327 ms
+[195/280] see_backpack_en #4    PASS  look_around                  16839 ms
+[196/280] see_en       #3    PASS  look_around                  23327 ms
+[197/280] stop_en1     #5   [L1~look_around:7] FAIL  -                          
+10556 ms  Ollama chat HTTP 500: an error was encountered while running
+[198/280] topics_en    #4    PASS  get_topics                   38815 ms
+[199/280] medium       #4   [L1~get_zed_object_labels:7] FAIL  no_tool          
+8516 ms
+[200/280] see_backpack_en #5    FAIL  go_to_detected_object         8450 ms
+[201/280] topics_en    #4   [L1~get_zed_object_labels:7] FAIL  no_tool          
+39773 ms
+[202/280] see_en       #5   [L1~look_around:7] PASS  look_around                
+7131 ms
+[203/280] see_detect_en #3   [L1~get_zed_object_labels:7] PASS  look_around     
+8037 ms
+[204/280] see_backpack_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool       
+42750 ms
+[205/280] nodes_en1    #3   [L1~get_zed_object_labels:7] PASS  get_nodes        
+4175 ms
+[206/280] see_around_en #4    PASS  look_around                  28754 ms
+[207/280] see_en       #4    FAIL  no_tool                      18235 ms
+[208/280] see_look_en  #3   [L1~get_zed_object_labels:7] PASS  look_around      
+9714 ms
+[209/280] see_around_en #5   [L1~get_zed_object_labels:7] FAIL  no_tool         
+13020 ms
+[210/280] nodes_en1    #3    PASS  get_nodes                     9450 ms
+[211/280] move_forward_en #4   [L1~look_around:7] PASS  move_robot              
+26558 ms
+[212/280] see_around_en #3    PASS  look_around                  11314 ms
+[213/280] see_backpack_en #4   [L1~look_around:7] FAIL  no_tool                 
+11901 ms
+[214/280] see_detect_en #5   [L1~look_around:7] PASS  look_around               
+6559 ms
+[215/280] topics_en    #5    PASS  get_topics                    6226 ms
+[216/280] see_scene_en #4    FAIL  no_tool                      11082 ms
+[217/280] battery_en1  #4   [L1~look_around:7] PASS  get_battery_state          
+5143 ms
+[218/280] see_look_en  #2    PASS  look_around                   6504 ms
+[219/280] nodes_en1    #4   [L1~get_zed_object_labels:7] FAIL  -                
+10597 ms  Ollama chat HTTP 500: an error was encountered while running
+[220/280] see_anybody_en #5    FAIL  no_tool                      57507 ms
+[221/280] see_backpack_en #5   [L1~look_around:7] PASS  look_around             
+10691 ms
+[222/280] battery_en1  #5   [L1~get_zed_object_labels:7] PASS  get_battery_state
+6098 ms
+[223/280] nodes_en1    #4    PASS  get_nodes                     6409 ms
+[224/280] battery_en2  #3    PASS  get_battery_state             8093 ms
+[225/280] see_detect_en #4   [L1~get_zed_object_labels:7] PASS  look_around     
+10612 ms
+[226/280] see_look_en  #5    PASS  look_around                   6561 ms
+[227/280] medium       #4   [L1~look_around:7] FAIL  no_tool                    
+25367 ms
+[228/280] battery_en2  #4    PASS  get_battery_state             8282 ms
+[229/280] stop_en1     #5    PASS  stop_robot                    6336 ms
+[230/280] see_backpack_en #5    PASS  look_around                  14608 ms
+[231/280] medium       #5    FAIL  get_nodes                    12649 ms
+[232/280] see_anybody_en #4    FAIL  no_tool                      20974 ms
+[233/280] stop_en1     #5   [L1~get_zed_object_labels:7] FAIL  no_tool          
+16270 ms
+[234/280] see_around_en #5    FAIL  no_tool                      19219 ms
+[235/280] see_look_en  #3    PASS  look_around                   6148 ms
+[236/280] battery_en2  #4   [L1~look_around:7] FAIL  -                          
+9512 ms  Ollama chat HTTP 500: an error was encountered while running
+[237/280] medium       #5   [L1~look_around:7] FAIL  no_tool                    
+55945 ms
+[238/280] battery_en2  #4    PASS  get_battery_state             8184 ms
+[239/280] medium       #3    FAIL  no_tool                       9864 ms
+[240/280] see_en       #5    PASS  look_around                  11536 ms
+[241/280] see_around_en #4    PASS  look_around                  19310 ms
+[242/280] battery_en1  #5   [L1~look_around:7] PASS  get_battery_state          
+6244 ms
+[243/280] see_around_en #5   [L1~look_around:7] FAIL  no_tool                   
+29284 ms
+[244/280] see_backpack_en #4   [L1~get_zed_object_labels:7] FAIL  no_tool       
+65773 ms
+[245/280] nodes_en1    #5    PASS  get_nodes                     6204 ms
+[246/280] see_look_en  #4   [L1~get_zed_object_labels:7] PASS  look_around      
+16287 ms
+[247/280] see_scene_en #5   [L1~get_zed_object_labels:7] FAIL  no_tool          
+18200 ms
+[248/280] medium       #4    PASS  look_around                  11103 ms
+[249/280] move_forward_en #4    PASS  move_robot                   20654 ms
+[250/280] see_scene_en #3   [L1~look_around:7] FAIL  no_tool                    
+6752 ms
+[251/280] battery_en2  #5    PASS  get_battery_state            10896 ms
+[252/280] battery_en2  #5    PASS  get_battery_state             7919 ms
+[253/280] battery_en1  #3    PASS  get_battery_state             7845 ms
+[254/280] nodes_en1    #5   [L1~get_zed_object_labels:7] PASS  get_nodes        
+4945 ms
+[255/280] see_detect_en #4    FAIL  no_tool                      46932 ms
+[256/280] see_look_en  #4    PASS  look_around                   6023 ms
+[257/280] see_scene_en #4   [L1~look_around:7] FAIL  no_tool                    
+18608 ms
+[258/280] stop_en1     #4    PASS  stop_robot                    6389 ms
+[259/280] see_en       #5    PASS  look_around                  14239 ms
+[260/280] move_forward_en #5   [L1~look_around:7] PASS  move_robot              
+6501 ms
+[261/280] see_scene_en #5   [L1~look_around:7] FAIL  no_tool                    
+15773 ms
+[262/280] battery_en1  #4    PASS  get_battery_state            12008 ms
+[263/280] topics_en    #5   [L1~get_zed_object_labels:7] FAIL  no_tool          
+38188 ms
+[264/280] see_detect_en #5   [L1~get_zed_object_labels:7] PASS  look_around     
+6509 ms
+[265/280] see_anybody_en #5   [L1~look_around:7] FAIL  no_tool                  
+9371 ms
+[266/280] see_detect_en #5    PASS  look_around                   9523 ms
+[267/280] medium       #5    FAIL  no_tool                      15449 ms
+[268/280] medium       #5   [L1~get_zed_object_labels:7] FAIL  no_tool          
+17684 ms
+[269/280] see_anybody_en #5    FAIL  no_tool                      12148 ms
+[270/280] see_look_en  #5   [L1~get_zed_object_labels:7] PASS  look_around      
+5411 ms
+[271/280] see_look_en  #5    PASS  look_around                   5958 ms
+[272/280] stop_en1     #5    PASS  stop_robot                    5855 ms
+[273/280] battery_en1  #5    PASS  get_battery_state             8182 ms
+[274/280] see_around_en #5    PASS  look_around                  46177 ms
+[275/280] move_forward_en #5    PASS  move_robot                   43524 ms
+[276/280] see_scene_en #5    FAIL  no_tool                      12217 ms
+[277/280] see_backpack_en #5   [L1~get_zed_object_labels:7] PASS  look_around   
+9832 ms
+[278/280] battery_en2  #5   [L1~look_around:7] PASS  get_battery_state          
+5188 ms
+[279/280] topics_en    #5    PASS  get_topics                    5913 ms
+[280/280] see_detect_en #5    PASS  look_around                  11767 ms
+all~get_zed_object_labels:36 pass 42/70 (60%)  latency mean 16894 ms, median 
+12649 ms
+all~look_around:36 pass 57/70 (81%)  latency mean 12740 ms, median 9964 ms
+L1~get_zed_object_labels:7 pass 30/70 (43%)  latency mean 16042 ms, median 11564
+ms
+L1~look_around:7 pass 38/70 (54%)  latency mean 23873 ms, median 10638 ms
+Saved in 
+/home/husarion/benchmarks/t1b_lfm2.5-thinking-1.2b-bf16/tag-t1b_name__sweep__nam
+es/20261127-055925_llm_lfm2.5-thinking-1.2b-bf16
+[rosbot] Benchmark finished.

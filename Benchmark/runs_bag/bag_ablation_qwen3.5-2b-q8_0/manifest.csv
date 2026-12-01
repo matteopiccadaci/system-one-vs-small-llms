@@ -1,0 +1,4 @@
+label,status,exit_code,started_at,ended_at,run_folder
+hard__sweep__server,done,0,2026-11-04T11:37:49,2026-11-04T11:56:50,/home/husarion/benchmarks/bag_ablation_qwen3.5-2b-q8_0/hard__sweep__server/20261104-113753_llm_qwen3.5-2b-q8_0
+hard__sweep__neutral,done,0,2026-11-04T11:57:21,2026-11-04T12:16:27,/home/husarion/benchmarks/bag_ablation_qwen3.5-2b-q8_0/hard__sweep__neutral/20261104-115727_llm_qwen3.5-2b-q8_0
+hard__sweep__enum,done,0,2026-11-04T12:16:51,2026-11-04T12:37:15,/home/husarion/benchmarks/bag_ablation_qwen3.5-2b-q8_0/hard__sweep__enum/20261104-121655_llm_qwen3.5-2b-q8_0

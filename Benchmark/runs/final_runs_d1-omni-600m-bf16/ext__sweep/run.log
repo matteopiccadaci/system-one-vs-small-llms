@@ -1,0 +1,833 @@
+# 2026-10-28T09:22:30 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/ext__sweep --note batch=final_runs_d1-omni-600m-bf16 run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 353 MiB available with 'd1-omni:600m-bf16' already loaded (file 1151 MiB
+= 1.2 GB).
+Run folder: 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/ext__sweep/20261028-09223
+6_s1_d1-omni-600m-bf16
+tegrastats: recording
+720 request(s): 4 tool set(s) x 18 query(ies) x 10; at least 60 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/720] move_forward_en #1   [L3:18] PASS  move_robot                     263 
+ms
+[  2/720] move_left_en #1   [L1:10] PASS  move_robot                     224 ms
+[  3/720] see_en       #1   [L4:25] FAIL  move_robot                     340 ms
+[  4/720] see_en       #1   [L1:10] FAIL  move_robot                     228 ms
+[  5/720] move_left_en #2   [L1:10] PASS  move_robot                     217 ms
+[  6/720] version_en   #1   [L1:10] PASS  detect_ros_version             257 ms
+[  7/720] topics_en    #1   [L1:10] PASS  get_topics                     198 ms
+[  8/720] battery_en1  #1   [L3:18] PASS  get_battery_state              814 ms
+[  9/720] services_en  #1   [L4:25] PASS  get_services                   306 ms
+[ 10/720] version_en   #2   [L1:10] PASS  detect_ros_version             225 ms
+[ 11/720] services_en  #1   [L1:10] PASS  get_services                   215 ms
+[ 12/720] nodes_en2    #1   [L4:25] PASS  get_nodes                      339 ms
+[ 13/720] actions_en   #1    FAIL  no_tool                        307 ms
+[ 14/720] stop_en2     #1   [L1:10] PASS  stop_robot                     750 ms
+[ 15/720] stop_en1     #1   [L1:10] PASS  stop_robot                     697 ms
+[ 16/720] battery_en2  #1   [L4:25] PASS  get_battery_state              921 ms
+[ 17/720] services_en  #2   [L1:10] PASS  get_services                   199 ms
+[ 18/720] nodes_en1    #1    PASS  get_nodes                      335 ms
+[ 19/720] version_en   #1   [L3:18] PASS  detect_ros_version             255 ms
+[ 20/720] nodes_en1    #2    PASS  get_nodes                      349 ms
+[ 21/720] topics_en    #2   [L1:10] PASS  get_topics                     204 ms
+[ 22/720] battery_en1  #1    PASS  get_battery_state              698 ms
+[ 23/720] see_en       #2   [L4:25] FAIL  move_robot                     360 ms
+[ 24/720] battery_en2  #2   [L4:25] PASS  get_battery_state             1181 ms
+[ 25/720] none_hello   #1   [L1:10] PASS  no_tool                        178 ms
+[ 26/720] nodes_en1    #1   [L1:10] PASS  get_nodes                      236 ms
+[ 27/720] see_en       #3   [L4:25] FAIL  move_robot                     299 ms
+[ 28/720] nodes_en1    #3    PASS  get_nodes                      358 ms
+[ 29/720] move_left_en #1    PASS  move_robot                     346 ms
+[ 30/720] nodes_en2    #1    PASS  get_nodes                      349 ms
+[ 31/720] goto_backpack_en #1   [L1:10] FAIL  move_robot                     251
+ms
+[ 32/720] services_en  #1    PASS  get_services                   368 ms
+[ 33/720] move_forward_en #2   [L3:18] PASS  move_robot                     272 
+ms
+[ 34/720] nodes_en1    #4    PASS  get_nodes                      390 ms
+[ 35/720] none_geo     #1   [L4:25] PASS  no_tool                        318 ms
+[ 36/720] battery_en1  #2    PASS  get_battery_state             1641 ms
+[ 37/720] services_en  #3   [L1:10] PASS  get_services                   239 ms
+[ 38/720] actions_en   #1   [L1:10] PASS  get_actions                    263 ms
+[ 39/720] move_forward_en #1   [L1:10] PASS  move_robot                     240 
+ms
+[ 40/720] version_en   #1    FAIL  no_tool                        318 ms
+[ 41/720] none_geo     #1   [L1:10] PASS  no_tool                        192 ms
+[ 42/720] services_en  #2   [L4:25] PASS  get_services                   306 ms
+[ 43/720] move_forward_en #3   [L3:18] PASS  move_robot                     273 
+ms
+[ 44/720] version_en   #2    FAIL  no_tool                        318 ms
+[ 45/720] stop_en2     #2   [L1:10] PASS  stop_robot                     708 ms
+[ 46/720] none_hello   #2   [L1:10] PASS  no_tool                        193 ms
+[ 47/720] services_en  #3   [L4:25] PASS  get_services                   346 ms
+[ 48/720] services_en  #2    PASS  get_services                   367 ms
+[ 49/720] see_en       #4   [L4:25] FAIL  move_robot                     335 ms
+[ 50/720] goto_backpack_en #1   [L3:18] FAIL  move_robot                     248
+ms
+[ 51/720] move_left_en #1   [L3:18] PASS  move_robot                     255 ms
+[ 52/720] move_forward_en #4   [L3:18] PASS  move_robot                     275 
+ms
+[ 53/720] goto_person_en #1   [L1:10] FAIL  move_robot                     237 
+ms
+[ 54/720] stop_en1     #2   [L1:10] PASS  stop_robot                     730 ms
+[ 55/720] actions_en   #1   [L4:25] FAIL  call_service                   342 ms
+[ 56/720] battery_en2  #1   [L1:10] PASS  get_battery_state              954 ms
+[ 57/720] version_en   #3   [L1:10] FAIL  no_tool                        183 ms
+[ 58/720] goto_person_en #1   [L4:25] FAIL  move_robot                     342 
+ms
+[ 59/720] version_en   #3    FAIL  no_tool                        331 ms
+[ 60/720] nodes_en1    #1   [L3:18] PASS  get_nodes                      265 ms
+[ 61/720] move_left_en #1   [L4:25] PASS  move_robot                     361 ms
+[ 62/720] stop_en2     #1   [L4:25] PASS  stop_robot                     846 ms
+[ 63/720] topics_en    #1   [L3:18] PASS  get_topics                     266 ms
+[ 64/720] services_en  #3    PASS  get_services                   330 ms
+[ 65/720] topics_en    #2   [L3:18] PASS  get_topics                     239 ms
+[ 66/720] none_hello   #1    PASS  no_tool                        327 ms
+[ 67/720] none_hello   #1   [L3:18] PASS  no_tool                        213 ms
+[ 68/720] nodes_en1    #1   [L4:25] PASS  get_nodes                      303 ms
+[ 69/720] goto_person_en #2   [L4:25] FAIL  move_robot                     370 
+ms
+[ 70/720] move_forward_en #5   [L3:18] PASS  move_robot                     288 
+ms
+[ 71/720] actions_en   #2    PASS  get_actions                    396 ms
+[ 72/720] stop_en2     #1   [L3:18] PASS  stop_robot                     733 ms
+[ 73/720] stop_en1     #3   [L1:10] PASS  stop_robot                     716 ms
+[ 74/720] version_en   #2   [L3:18] FAIL  no_tool                        221 ms
+[ 75/720] nodes_en2    #2   [L4:25] PASS  get_nodes                      320 ms
+[ 76/720] battery_en1  #1   [L4:25] PASS  get_battery_state              822 ms
+[ 77/720] version_en   #1   [L4:25] FAIL  no_tool                        312 ms
+[ 78/720] none_hello   #2   [L3:18] PASS  no_tool                        208 ms
+[ 79/720] actions_en   #2   [L4:25] PASS  get_actions                    331 ms
+[ 80/720] see_en       #1   [L3:18] FAIL  move_robot                     243 ms
+[ 81/720] none_geo     #1   [L3:18] PASS  no_tool                        242 ms
+[ 82/720] see_en       #2   [L3:18] FAIL  move_robot                     273 ms
+[ 83/720] nodes_en1    #2   [L4:25] PASS  get_nodes                      362 ms
+[ 84/720] topics_en    #3   [L3:18] PASS  get_topics                     262 ms
+[ 85/720] goto_backpack_en #2   [L1:10] FAIL  move_robot                     218
+ms
+[ 86/720] none_geo     #2   [L4:25] PASS  no_tool                        300 ms
+[ 87/720] version_en   #2   [L4:25] FAIL  call_service                   308 ms
+[ 88/720] none_hello   #3   [L1:10] PASS  no_tool                        204 ms
+[ 89/720] goto_person_en #1   [L3:18] FAIL  move_robot                     246 
+ms
+[ 90/720] battery_en1  #1   [L1:10] PASS  get_battery_state             1549 ms
+[ 91/720] goto_person_en #2   [L3:18] FAIL  move_robot                     245 
+ms
+[ 92/720] goto_person_en #3   [L3:18] FAIL  move_robot                     279 
+ms
+[ 93/720] battery_en1  #3    PASS  get_battery_state             1372 ms
+[ 94/720] move_forward_en #1   [L4:25] PASS  move_robot                     344 
+ms
+[ 95/720] goto_backpack_en #2   [L3:18] FAIL  move_robot                     246
+ms
+[ 96/720] actions_en   #3   [L4:25] FAIL  move_robot                     297 ms
+[ 97/720] goto_person_en #2   [L1:10] FAIL  move_robot                     191 
+ms
+[ 98/720] move_forward_en #1    PASS  move_robot                     303 ms
+[ 99/720] goto_person_en #4   [L3:18] FAIL  move_robot                     252 
+ms
+[100/720] goto_backpack_en #1   [L4:25] FAIL  move_robot                     302
+ms
+[101/720] nodes_en2    #1   [L1:10] PASS  get_nodes                      193 ms
+[102/720] actions_en   #3    PASS  get_actions                    382 ms
+[103/720] version_en   #3   [L3:18] FAIL  get_nodes                      275 ms
+[104/720] see_en       #2   [L1:10] FAIL  move_robot                     233 ms
+[105/720] stop_en1     #1   [L4:25] PASS  stop_robot                     850 ms
+[106/720] none_geo     #2   [L1:10] PASS  no_tool                        185 ms
+[107/720] move_forward_en #2    PASS  move_robot                     350 ms
+[108/720] move_left_en #3   [L1:10] PASS  move_robot                     207 ms
+[109/720] nodes_en1    #5    PASS  get_nodes                      358 ms
+[110/720] nodes_en1    #2   [L3:18] PASS  get_nodes                      250 ms
+[111/720] services_en  #1   [L3:18] PASS  get_services                   264 ms
+[112/720] battery_en2  #1    PASS  get_battery_state              417 ms
+[113/720] stop_en2     #2   [L4:25] PASS  stop_robot                     796 ms
+[114/720] goto_backpack_en #3   [L3:18] FAIL  move_robot                     287
+ms
+[115/720] actions_en   #2   [L1:10] PASS  get_actions                    257 ms
+[116/720] stop_en2     #2   [L3:18] PASS  stop_robot                     762 ms
+[117/720] none_joke    #1   [L1:10] PASS  no_tool                        176 ms
+[118/720] stop_en1     #2   [L4:25] PASS  stop_robot                     820 ms
+[119/720] nodes_en2    #3   [L4:25] PASS  get_nodes                      302 ms
+[120/720] battery_en1  #2   [L1:10] PASS  get_battery_state              960 ms
+[121/720] none_joke    #1   [L4:25] PASS  no_tool                        282 ms
+[122/720] move_forward_en #2   [L1:10] PASS  move_robot                     220 
+ms
+[123/720] see_en       #3   [L3:18] FAIL  move_robot                     260 ms
+[124/720] none_joke    #1   [L3:18] PASS  no_tool                        212 ms
+[125/720] stop_en1     #4   [L1:10] PASS  stop_robot                     730 ms
+[126/720] goto_backpack_en #4   [L3:18] FAIL  move_robot                     269
+ms
+[127/720] none_geo     #2   [L3:18] PASS  no_tool                        209 ms
+[128/720] version_en   #4    PASS  detect_ros_version             350 ms
+[129/720] stop_en1     #1    PASS  stop_robot                     846 ms
+[130/720] none_geo     #3   [L4:25] PASS  no_tool                        290 ms
+[131/720] none_joke    #2   [L1:10] PASS  no_tool                        173 ms
+[132/720] move_forward_en #2   [L4:25] PASS  move_robot                     331 
+ms
+[133/720] move_left_en #2   [L3:18] PASS  move_robot                     255 ms
+[134/720] goto_person_en #3   [L1:10] FAIL  move_robot                     241 
+ms
+[135/720] move_forward_en #3    PASS  move_robot                     335 ms
+[136/720] none_hello   #3   [L3:18] PASS  no_tool                        214 ms
+[137/720] nodes_en2    #2   [L1:10] PASS  get_nodes                      207 ms
+[138/720] none_joke    #3   [L1:10] PASS  no_tool                        187 ms
+[139/720] none_hello   #4   [L1:10] FAIL  get_actions                    267 ms
+[140/720] actions_en   #3   [L1:10] PASS  get_actions                    257 ms
+[141/720] goto_person_en #4   [L1:10] FAIL  move_robot                     253 
+ms
+[142/720] goto_backpack_en #2   [L4:25] FAIL  move_robot                     337
+ms
+[143/720] nodes_en2    #3   [L1:10] PASS  get_nodes                      247 ms
+[144/720] goto_person_en #1    FAIL  move_robot                     340 ms
+[145/720] battery_en1  #2   [L3:18] PASS  get_battery_state              928 ms
+[146/720] services_en  #2   [L3:18] PASS  get_services                   261 ms
+[147/720] none_geo     #3   [L3:18] PASS  no_tool                        197 ms
+[148/720] see_en       #5   [L4:25] FAIL  move_robot                     331 ms
+[149/720] battery_en2  #1   [L3:18] PASS  get_battery_state             1403 ms
+[150/720] move_forward_en #4    PASS  move_robot                     346 ms
+[151/720] none_joke    #2   [L4:25] PASS  no_tool                        284 ms
+[152/720] services_en  #3   [L3:18] PASS  get_services                   241 ms
+[153/720] topics_en    #1    PASS  get_topics                     362 ms
+[154/720] battery_en1  #4    PASS  get_battery_state             1281 ms
+[155/720] see_en       #6   [L4:25] FAIL  move_robot                     350 ms
+[156/720] services_en  #4   [L4:25] PASS  get_services                   358 ms
+[157/720] goto_backpack_en #3   [L1:10] FAIL  move_robot                     236
+ms
+[158/720] services_en  #4   [L3:18] PASS  get_services                   279 ms
+[159/720] none_hello   #1   [L4:25] PASS  no_tool                        290 ms
+[160/720] move_forward_en #6   [L3:18] PASS  move_robot                     235 
+ms
+[161/720] move_forward_en #3   [L1:10] PASS  move_robot                     230 
+ms
+[162/720] none_joke    #2   [L3:18] PASS  no_tool                        188 ms
+[163/720] battery_en1  #3   [L3:18] PASS  get_battery_state             1012 ms
+[164/720] none_hello   #2    PASS  no_tool                        310 ms
+[165/720] services_en  #5   [L4:25] PASS  get_services                   339 ms
+[166/720] move_left_en #3   [L3:18] PASS  move_robot                     250 ms
+[167/720] battery_en2  #3   [L4:25] PASS  get_battery_state              520 ms
+[168/720] stop_en1     #2    PASS  stop_robot                     862 ms
+[169/720] battery_en2  #2   [L1:10] PASS  get_battery_state              692 ms
+[170/720] services_en  #6   [L4:25] PASS  get_services                   335 ms
+[171/720] none_joke    #3   [L4:25] PASS  no_tool                        294 ms
+[172/720] actions_en   #1   [L3:18] PASS  get_actions                    288 ms
+[173/720] nodes_en1    #2   [L1:10] PASS  get_nodes                      227 ms
+[174/720] see_en       #4   [L3:18] FAIL  move_robot                     279 ms
+[175/720] stop_en2     #3   [L3:18] PASS  stop_robot                     770 ms
+[176/720] stop_en1     #5   [L1:10] PASS  stop_robot                     717 ms
+[177/720] none_geo     #4   [L3:18] PASS  no_tool                        238 ms
+[178/720] battery_en2  #3   [L1:10] PASS  get_battery_state             1554 ms
+[179/720] services_en  #4    PASS  get_services                   337 ms
+[180/720] battery_en1  #4   [L3:18] PASS  get_battery_state             1206 ms
+[181/720] stop_en2     #4   [L3:18] PASS  stop_robot                     761 ms
+[182/720] see_en       #5   [L3:18] FAIL  move_robot                     238 ms
+[183/720] move_forward_en #5    PASS  move_robot                     362 ms
+[184/720] goto_backpack_en #1    FAIL  move_robot                     349 ms
+[185/720] goto_backpack_en #5   [L3:18] FAIL  move_robot                     255
+ms
+[186/720] none_joke    #4   [L4:25] PASS  no_tool                        255 ms
+[187/720] stop_en1     #3   [L4:25] PASS  stop_robot                     819 ms
+[188/720] none_hello   #3    PASS  no_tool                        316 ms
+[189/720] topics_en    #3   [L1:10] PASS  get_topics                     204 ms
+[190/720] battery_en1  #5    PASS  get_battery_state              704 ms
+[191/720] topics_en    #2    PASS  get_topics                     376 ms
+[192/720] none_hello   #5   [L1:10] PASS  no_tool                        188 ms
+[193/720] goto_backpack_en #4   [L1:10] FAIL  move_robot                     251
+ms
+[194/720] move_forward_en #4   [L1:10] PASS  move_robot                     228 
+ms
+[195/720] goto_backpack_en #2    FAIL  no_tool                        296 ms
+[196/720] goto_person_en #5   [L3:18] FAIL  move_robot                     245 
+ms
+[197/720] move_left_en #4   [L1:10] PASS  move_robot                     218 ms
+[198/720] goto_backpack_en #6   [L3:18] FAIL  move_robot                     242
+ms
+[199/720] battery_en1  #3   [L1:10] PASS  get_battery_state              371 ms
+[200/720] goto_backpack_en #7   [L3:18] FAIL  move_robot                     252
+ms
+[201/720] see_en       #7   [L4:25] FAIL  move_robot                     318 ms
+[202/720] goto_backpack_en #3    FAIL  move_robot                     341 ms
+[203/720] goto_backpack_en #3   [L4:25] FAIL  move_robot                     359
+ms
+[204/720] none_hello   #4    PASS  no_tool                        317 ms
+[205/720] move_left_en #2    PASS  move_robot                     360 ms
+[206/720] battery_en1  #5   [L3:18] PASS  get_battery_state              632 ms
+[207/720] see_en       #1    FAIL  move_robot                     339 ms
+[208/720] stop_en1     #1   [L3:18] PASS  stop_robot                     753 ms
+[209/720] none_hello   #5    PASS  no_tool                        320 ms
+[210/720] topics_en    #3    PASS  get_topics                     336 ms
+[211/720] version_en   #4   [L1:10] PASS  detect_ros_version             224 ms
+[212/720] topics_en    #4   [L1:10] PASS  get_topics                     231 ms
+[213/720] move_forward_en #5   [L1:10] PASS  move_robot                     257 
+ms
+[214/720] none_hello   #2   [L4:25] PASS  no_tool                        296 ms
+[215/720] battery_en1  #2   [L4:25] PASS  get_battery_state             1201 ms
+[216/720] move_forward_en #6   [L1:10] PASS  move_robot                     209 
+ms
+[217/720] move_left_en #3    PASS  move_robot                     352 ms
+[218/720] stop_en2     #3   [L1:10] PASS  stop_robot                     735 ms
+[219/720] none_joke    #4   [L1:10] PASS  no_tool                        187 ms
+[220/720] services_en  #4   [L1:10] PASS  get_services                   210 ms
+[221/720] battery_en1  #6   [L3:18] PASS  get_battery_state              509 ms
+[222/720] battery_en1  #3   [L4:25] PASS  get_battery_state             1835 ms
+[223/720] none_joke    #1    PASS  no_tool                        324 ms
+[224/720] move_forward_en #3   [L4:25] PASS  move_robot                     343 
+ms
+[225/720] version_en   #3   [L4:25] FAIL  no_tool                        301 ms
+[226/720] none_geo     #1    FAIL  get_parameter                  342 ms
+[227/720] battery_en2  #2    PASS  get_battery_state             1197 ms
+[228/720] topics_en    #5   [L1:10] PASS  get_topics                     222 ms
+[229/720] battery_en2  #3    PASS  get_battery_state             1312 ms
+[230/720] battery_en1  #7   [L3:18] PASS  get_battery_state              312 ms
+[231/720] move_left_en #4   [L3:18] PASS  move_robot                     260 ms
+[232/720] battery_en1  #4   [L1:10] PASS  get_battery_state              535 ms
+[233/720] goto_backpack_en #4   [L4:25] FAIL  move_robot                     317
+ms
+[234/720] nodes_en1    #3   [L1:10] PASS  get_nodes                      209 ms
+[235/720] nodes_en1    #3   [L4:25] PASS  get_nodes                      314 ms
+[236/720] services_en  #5    PASS  get_services                   359 ms
+[237/720] goto_backpack_en #4    FAIL  move_robot                     345 ms
+[238/720] battery_en2  #4   [L4:25] PASS  get_battery_state              694 ms
+[239/720] topics_en    #4    PASS  get_topics                     340 ms
+[240/720] services_en  #6    PASS  get_services                   465 ms
+[241/720] none_geo     #4   [L4:25] PASS  no_tool                        303 ms
+[242/720] battery_en1  #6    PASS  get_battery_state             1840 ms
+[243/720] topics_en    #4   [L3:18] PASS  get_topics                     278 ms
+[244/720] stop_en2     #5   [L3:18] PASS  stop_robot                     756 ms
+[245/720] none_joke    #2    PASS  no_tool                        326 ms
+[246/720] nodes_en1    #4   [L4:25] PASS  get_nodes                      317 ms
+[247/720] see_en       #2    FAIL  move_robot                     345 ms
+[248/720] nodes_en2    #2    PASS  get_nodes                      349 ms
+[249/720] goto_person_en #2    FAIL  move_robot                     369 ms
+[250/720] nodes_en2    #1   [L3:18] PASS  get_nodes                      258 ms
+[251/720] version_en   #5    PASS  detect_ros_version             346 ms
+[252/720] battery_en2  #4   [L1:10] PASS  get_battery_state              462 ms
+[253/720] none_joke    #3    PASS  no_tool                        294 ms
+[254/720] services_en  #7    FAIL  call_service                   396 ms
+[255/720] move_left_en #5   [L1:10] PASS  move_robot                     206 ms
+[256/720] topics_en    #1   [L4:25] PASS  get_topics                     345 ms
+[257/720] none_joke    #5   [L1:10] PASS  no_tool                        180 ms
+[258/720] topics_en    #5    PASS  get_topics                     354 ms
+[259/720] see_en       #3    FAIL  move_robot                     358 ms
+[260/720] none_geo     #2    PASS  no_tool                        312 ms
+[261/720] goto_backpack_en #5    FAIL  no_tool                        311 ms
+[262/720] stop_en1     #2   [L3:18] PASS  stop_robot                     744 ms
+[263/720] goto_person_en #6   [L3:18] FAIL  move_robot                     265 
+ms
+[264/720] see_en       #6   [L3:18] FAIL  move_robot                     274 ms
+[265/720] topics_en    #6    PASS  get_topics                     320 ms
+[266/720] nodes_en2    #4   [L4:25] PASS  get_nodes                      329 ms
+[267/720] actions_en   #4   [L4:25] PASS  get_actions                    355 ms
+[268/720] nodes_en1    #5   [L4:25] PASS  get_nodes                      312 ms
+[269/720] nodes_en2    #2   [L3:18] PASS  get_nodes                      238 ms
+[270/720] actions_en   #4    PASS  get_actions                    373 ms
+[271/720] stop_en2     #3   [L4:25] PASS  stop_robot                     835 ms
+[272/720] none_joke    #4    PASS  no_tool                        308 ms
+[273/720] topics_en    #2   [L4:25] PASS  get_topics                     346 ms
+[274/720] topics_en    #5   [L3:18] PASS  get_topics                     250 ms
+[275/720] none_geo     #3    FAIL  call_service                   339 ms
+[276/720] nodes_en2    #5   [L4:25] PASS  get_nodes                      326 ms
+[277/720] move_left_en #5   [L3:18] PASS  move_robot                     286 ms
+[278/720] battery_en1  #5   [L1:10] PASS  get_battery_state             1708 ms
+[279/720] see_en       #3   [L1:10] FAIL  move_robot                     247 ms
+[280/720] stop_en2     #4   [L1:10] PASS  stop_robot                     716 ms
+[281/720] none_hello   #3   [L4:25] PASS  no_tool                        300 ms
+[282/720] nodes_en1    #6   [L4:25] PASS  get_nodes                      316 ms
+[283/720] battery_en1  #4   [L4:25] PASS  get_battery_state             1062 ms
+[284/720] battery_en1  #5   [L4:25] PASS  get_battery_state             2002 ms
+[285/720] move_left_en #2   [L4:25] PASS  move_robot                     343 ms
+[286/720] stop_en1     #3    PASS  stop_robot                     870 ms
+[287/720] nodes_en1    #6    PASS  get_nodes                      370 ms
+[288/720] battery_en1  #6   [L4:25] PASS  get_battery_state             1360 ms
+[289/720] goto_person_en #7   [L3:18] FAIL  move_robot                     242 
+ms
+[290/720] move_left_en #4    PASS  move_robot                     334 ms
+[291/720] goto_person_en #3    FAIL  move_robot                     348 ms
+[292/720] none_joke    #3   [L3:18] PASS  no_tool                        246 ms
+[293/720] topics_en    #6   [L3:18] PASS  get_topics                     255 ms
+[294/720] move_left_en #5    PASS  move_robot                     325 ms
+[295/720] see_en       #4    FAIL  move_robot                     316 ms
+[296/720] version_en   #4   [L3:18] FAIL  no_tool                        219 ms
+[297/720] goto_person_en #4    FAIL  no_tool                        331 ms
+[298/720] stop_en2     #5   [L1:10] PASS  stop_robot                     713 ms
+[299/720] none_geo     #5   [L4:25] PASS  no_tool                        273 ms
+[300/720] goto_person_en #3   [L4:25] FAIL  move_robot                     359 
+ms
+[301/720] services_en  #5   [L3:18] PASS  get_services                   255 ms
+[302/720] stop_en2     #1    PASS  stop_robot                     843 ms
+[303/720] stop_en2     #6   [L3:18] PASS  stop_robot                     766 ms
+[304/720] see_en       #7   [L3:18] FAIL  move_robot                     245 ms
+[305/720] see_en       #5    FAIL  move_robot                     365 ms
+[306/720] none_geo     #5   [L3:18] PASS  no_tool                        220 ms
+[307/720] none_geo     #4    PASS  no_tool                        326 ms
+[308/720] stop_en1     #3   [L3:18] PASS  stop_robot                     777 ms
+[309/720] nodes_en2    #3   [L3:18] PASS  get_nodes                      270 ms
+[310/720] nodes_en2    #6   [L4:25] PASS  get_nodes                      304 ms
+[311/720] move_left_en #3   [L4:25] PASS  move_robot                     323 ms
+[312/720] nodes_en1    #3   [L3:18] PASS  get_nodes                      255 ms
+[313/720] services_en  #5   [L1:10] PASS  get_services                   221 ms
+[314/720] stop_en2     #6   [L1:10] PASS  stop_robot                     751 ms
+[315/720] battery_en2  #5   [L4:25] PASS  get_battery_state              856 ms
+[316/720] actions_en   #4   [L1:10] PASS  get_actions                    257 ms
+[317/720] goto_backpack_en #6    FAIL  move_robot                     362 ms
+[318/720] actions_en   #5   [L1:10] PASS  get_actions                    255 ms
+[319/720] nodes_en1    #7   [L4:25] PASS  get_nodes                      344 ms
+[320/720] stop_en1     #4   [L3:18] FAIL  no_tool                        198 ms
+[321/720] goto_person_en #5   [L1:10] FAIL  move_robot                     263 
+ms
+[322/720] actions_en   #5   [L4:25] PASS  get_actions                    336 ms
+[323/720] version_en   #4   [L4:25] PASS  detect_ros_version             337 ms
+[324/720] move_left_en #6    PASS  move_robot                     349 ms
+[325/720] stop_en2     #4   [L4:25] PASS  stop_robot                     841 ms
+[326/720] services_en  #6   [L3:18] PASS  get_services                   276 ms
+[327/720] see_en       #8   [L3:18] FAIL  move_robot                     258 ms
+[328/720] battery_en1  #7   [L4:25] PASS  get_battery_state              842 ms
+[329/720] none_hello   #4   [L4:25] PASS  no_tool                        279 ms
+[330/720] battery_en1  #7    PASS  get_battery_state             1256 ms
+[331/720] none_geo     #3   [L1:10] PASS  no_tool                        192 ms
+[332/720] none_geo     #5    PASS  no_tool                        325 ms
+[333/720] battery_en2  #2   [L3:18] PASS  get_battery_state              589 ms
+[334/720] battery_en2  #3   [L3:18] PASS  get_battery_state              304 ms
+[335/720] stop_en1     #4   [L4:25] PASS  stop_robot                     846 ms
+[336/720] none_geo     #6    PASS  no_tool                        318 ms
+[337/720] battery_en1  #6   [L1:10] PASS  get_battery_state             1486 ms
+[338/720] stop_en2     #5   [L4:25] PASS  stop_robot                     844 ms
+[339/720] goto_person_en #5    FAIL  move_robot                     353 ms
+[340/720] none_joke    #6   [L1:10] PASS  no_tool                        169 ms
+[341/720] nodes_en2    #4   [L3:18] PASS  get_nodes                      254 ms
+[342/720] none_hello   #5   [L4:25] PASS  no_tool                        264 ms
+[343/720] services_en  #6   [L1:10] PASS  get_services                   235 ms
+[344/720] goto_person_en #8   [L3:18] FAIL  move_robot                     270 
+ms
+[345/720] nodes_en1    #8   [L4:25] PASS  get_nodes                      326 ms
+[346/720] none_joke    #5   [L4:25] PASS  no_tool                        287 ms
+[347/720] nodes_en2    #4   [L1:10] PASS  get_nodes                      195 ms
+[348/720] version_en   #6    FAIL  no_tool                        315 ms
+[349/720] move_forward_en #6    PASS  move_robot                     340 ms
+[350/720] actions_en   #6   [L4:25] FAIL  call_service                   307 ms
+[351/720] none_hello   #6    PASS  no_tool                        304 ms
+[352/720] version_en   #7    FAIL  get_parameter                  283 ms
+[353/720] goto_backpack_en #5   [L4:25] FAIL  move_robot                     344
+ms
+[354/720] nodes_en2    #5   [L3:18] PASS  get_nodes                      249 ms
+[355/720] move_forward_en #7    PASS  move_robot                     378 ms
+[356/720] version_en   #5   [L1:10] PASS  detect_ros_version             228 ms
+[357/720] stop_en2     #2    PASS  stop_robot                     827 ms
+[358/720] see_en       #4   [L1:10] FAIL  move_robot                     225 ms
+[359/720] goto_person_en #6   [L1:10] FAIL  move_robot                     225 
+ms
+[360/720] topics_en    #3   [L4:25] PASS  get_topics                     342 ms
+[361/720] nodes_en2    #7   [L4:25] PASS  get_nodes                      299 ms
+[362/720] nodes_en1    #4   [L1:10] PASS  get_nodes                      231 ms
+[363/720] none_hello   #6   [L4:25] PASS  no_tool                        272 ms
+[364/720] none_joke    #5    PASS  no_tool                        319 ms
+[365/720] actions_en   #6   [L1:10] PASS  get_actions                    254 ms
+[366/720] none_joke    #6    PASS  no_tool                        329 ms
+[367/720] none_geo     #4   [L1:10] PASS  no_tool                        203 ms
+[368/720] none_geo     #5   [L1:10] PASS  no_tool                        195 ms
+[369/720] none_geo     #6   [L4:25] PASS  no_tool                        281 ms
+[370/720] see_en       #5   [L1:10] FAIL  move_robot                     219 ms
+[371/720] move_left_en #7    PASS  move_robot                     342 ms
+[372/720] topics_en    #6   [L1:10] PASS  get_topics                     215 ms
+[373/720] actions_en   #5    PASS  get_actions                    385 ms
+[374/720] move_forward_en #7   [L3:18] PASS  move_robot                     267 
+ms
+[375/720] nodes_en1    #4   [L3:18] PASS  get_nodes                      249 ms
+[376/720] stop_en1     #6   [L1:10] PASS  stop_robot                     742 ms
+[377/720] version_en   #8    FAIL  no_tool                        324 ms
+[378/720] goto_backpack_en #8   [L3:18] FAIL  move_robot                     278
+ms
+[379/720] nodes_en1    #5   [L3:18] PASS  get_nodes                      271 ms
+[380/720] actions_en   #2   [L3:18] PASS  get_actions                    297 ms
+[381/720] stop_en2     #3    PASS  stop_robot                     820 ms
+[382/720] battery_en1  #8   [L3:18] PASS  get_battery_state              918 ms
+[383/720] version_en   #5   [L3:18] FAIL  no_tool                        221 ms
+[384/720] topics_en    #4   [L4:25] PASS  get_topics                     319 ms
+[385/720] stop_en1     #5   [L4:25] PASS  stop_robot                     806 ms
+[386/720] none_hello   #4   [L3:18] PASS  no_tool                        250 ms
+[387/720] battery_en2  #6   [L4:25] PASS  get_battery_state             1071 ms
+[388/720] stop_en2     #6   [L4:25] PASS  stop_robot                     845 ms
+[389/720] nodes_en2    #8   [L4:25] PASS  get_nodes                      312 ms
+[390/720] services_en  #7   [L4:25] PASS  get_services                   353 ms
+[391/720] move_forward_en #4   [L4:25] PASS  move_robot                     354 
+ms
+[392/720] topics_en    #7   [L3:18] PASS  get_topics                     244 ms
+[393/720] goto_person_en #4   [L4:25] FAIL  move_robot                     321 
+ms
+[394/720] stop_en1     #5   [L3:18] PASS  stop_robot                     761 ms
+[395/720] stop_en2     #7   [L4:25] PASS  stop_robot                     816 ms
+[396/720] none_joke    #4   [L3:18] PASS  no_tool                        217 ms
+[397/720] stop_en1     #7   [L1:10] PASS  stop_robot                     748 ms
+[398/720] nodes_en2    #5   [L1:10] PASS  get_nodes                      238 ms
+[399/720] nodes_en2    #6   [L1:10] PASS  get_nodes                      232 ms
+[400/720] topics_en    #7   [L1:10] PASS  get_topics                     246 ms
+[401/720] none_joke    #7    PASS  no_tool                        323 ms
+[402/720] see_en       #6   [L1:10] FAIL  move_robot                     223 ms
+[403/720] battery_en1  #7   [L1:10] PASS  get_battery_state              400 ms
+[404/720] none_geo     #6   [L1:10] PASS  no_tool                        169 ms
+[405/720] none_hello   #5   [L3:18] PASS  no_tool                        202 ms
+[406/720] version_en   #5   [L4:25] FAIL  no_tool                        304 ms
+[407/720] topics_en    #7    PASS  get_topics                     364 ms
+[408/720] none_hello   #6   [L3:18] PASS  no_tool                        205 ms
+[409/720] battery_en2  #5   [L1:10] PASS  get_battery_state             1008 ms
+[410/720] move_left_en #6   [L1:10] PASS  move_robot                     227 ms
+[411/720] topics_en    #8    PASS  get_topics                     336 ms
+[412/720] actions_en   #7   [L4:25] FAIL  call_service                   335 ms
+[413/720] actions_en   #8   [L4:25] PASS  get_actions                    383 ms
+[414/720] battery_en1  #9   [L3:18] PASS  get_battery_state             1376 ms
+[415/720] version_en   #6   [L1:10] PASS  detect_ros_version             205 ms
+[416/720] nodes_en1    #5   [L1:10] PASS  get_nodes                      199 ms
+[417/720] version_en   #6   [L4:25] FAIL  no_tool                        274 ms
+[418/720] version_en   #6   [L3:18] FAIL  no_tool                        202 ms
+[419/720] nodes_en2    #6   [L3:18] PASS  get_nodes                      247 ms
+[420/720] battery_en2  #4   [L3:18] PASS  get_battery_state             1070 ms
+[421/720] battery_en1  #8   [L1:10] PASS  get_battery_state              468 ms
+[422/720] services_en  #8    PASS  get_services                   357 ms
+[423/720] none_geo     #6   [L3:18] PASS  no_tool                        204 ms
+[424/720] none_joke    #8    PASS  no_tool                        311 ms
+[425/720] none_hello   #6   [L1:10] PASS  no_tool                        196 ms
+[426/720] none_hello   #7    PASS  no_tool                        308 ms
+[427/720] battery_en2  #4    PASS  get_battery_state              831 ms
+[428/720] move_left_en #6   [L3:18] PASS  move_robot                     245 ms
+[429/720] battery_en2  #6   [L1:10] PASS  get_battery_state             2086 ms
+[430/720] none_joke    #9    PASS  no_tool                        316 ms
+[431/720] battery_en1  #9   [L1:10] PASS  get_battery_state              312 ms
+[432/720] move_left_en #7   [L3:18] PASS  move_robot                     265 ms
+[433/720] stop_en2     #8   [L4:25] PASS  stop_robot                     855 ms
+[434/720] none_joke    #5   [L3:18] PASS  no_tool                        236 ms
+[435/720] goto_backpack_en #6   [L4:25] FAIL  move_robot                     316
+ms
+[436/720] goto_person_en #5   [L4:25] FAIL  move_robot                     347 
+ms
+[437/720] stop_en1     #6   [L4:25] PASS  stop_robot                     823 ms
+[438/720] nodes_en1    #7    PASS  get_nodes                      323 ms
+[439/720] goto_person_en #6   [L4:25] FAIL  move_robot                     350 
+ms
+[440/720] stop_en1     #8   [L1:10] PASS  stop_robot                     721 ms
+[441/720] move_left_en #8    PASS  move_robot                     358 ms
+[442/720] none_joke    #7   [L1:10] PASS  no_tool                        188 ms
+[443/720] services_en  #7   [L3:18] PASS  get_services                   285 ms
+[444/720] none_joke    #6   [L3:18] PASS  no_tool                        249 ms
+[445/720] move_forward_en #5   [L4:25] PASS  move_robot                     316 
+ms
+[446/720] topics_en    #8   [L1:10] PASS  get_topics                     225 ms
+[447/720] battery_en2  #7   [L1:10] PASS  get_battery_state             1633 ms
+[448/720] nodes_en1    #9   [L4:25] PASS  get_nodes                      344 ms
+[449/720] stop_en1     #7   [L4:25] PASS  stop_robot                     835 ms
+[450/720] actions_en   #7   [L1:10] PASS  get_actions                    264 ms
+[451/720] goto_backpack_en #7    FAIL  move_robot                     380 ms
+[452/720] stop_en1     #6   [L3:18] PASS  stop_robot                     785 ms
+[453/720] goto_backpack_en #5   [L1:10] FAIL  move_robot                     241
+ms
+[454/720] move_left_en #4   [L4:25] PASS  move_robot                     342 ms
+[455/720] battery_en1  #8   [L4:25] PASS  get_battery_state              583 ms
+[456/720] move_left_en #5   [L4:25] PASS  move_robot                     349 ms
+[457/720] battery_en2  #7   [L4:25] PASS  get_battery_state              420 ms
+[458/720] none_geo     #7    PASS  no_tool                        304 ms
+[459/720] nodes_en2    #7   [L1:10] PASS  get_nodes                      222 ms
+[460/720] battery_en1  #10  [L3:18] PASS  get_battery_state             1339 ms
+[461/720] battery_en2  #8   [L4:25] PASS  get_battery_state             1833 ms
+[462/720] none_hello   #7   [L1:10] FAIL  get_actions                    239 ms
+[463/720] none_joke    #8   [L1:10] PASS  no_tool                        185 ms
+[464/720] see_en       #9   [L3:18] FAIL  move_robot                     256 ms
+[465/720] nodes_en1    #6   [L1:10] PASS  get_nodes                      218 ms
+[466/720] see_en       #6    FAIL  move_robot                     365 ms
+[467/720] version_en   #7   [L4:25] FAIL  no_tool                        296 ms
+[468/720] nodes_en2    #9   [L4:25] PASS  get_nodes                      326 ms
+[469/720] move_forward_en #8   [L3:18] PASS  move_robot                     281 
+ms
+[470/720] none_joke    #6   [L4:25] PASS  no_tool                        300 ms
+[471/720] stop_en1     #8   [L4:25] PASS  stop_robot                     834 ms
+[472/720] move_forward_en #8    PASS  move_robot                     346 ms
+[473/720] version_en   #9    FAIL  no_tool                        322 ms
+[474/720] goto_backpack_en #9   [L3:18] FAIL  move_robot                     259
+ms
+[475/720] stop_en2     #9   [L4:25] PASS  stop_robot                     826 ms
+[476/720] none_joke    #7   [L4:25] PASS  no_tool                        299 ms
+[477/720] goto_person_en #6    FAIL  move_robot                     358 ms
+[478/720] move_left_en #7   [L1:10] PASS  move_robot                     193 ms
+[479/720] services_en  #7   [L1:10] PASS  get_services                   222 ms
+[480/720] actions_en   #3   [L3:18] PASS  get_actions                    273 ms
+[481/720] battery_en2  #5    PASS  get_battery_state             3477 ms
+[482/720] nodes_en2    #3    PASS  get_nodes                      352 ms
+[483/720] move_left_en #6   [L4:25] PASS  move_robot                     351 ms
+[484/720] none_hello   #7   [L3:18] PASS  no_tool                        225 ms
+[485/720] services_en  #8   [L4:25] PASS  get_services                   314 ms
+[486/720] services_en  #8   [L3:18] PASS  get_services                   256 ms
+[487/720] none_hello   #7   [L4:25] PASS  no_tool                        306 ms
+[488/720] none_geo     #7   [L3:18] PASS  no_tool                        224 ms
+[489/720] nodes_en2    #4    PASS  get_nodes                      361 ms
+[490/720] nodes_en2    #7   [L3:18] PASS  get_nodes                      244 ms
+[491/720] battery_en1  #8    PASS  get_battery_state             1057 ms
+[492/720] services_en  #9   [L3:18] PASS  get_services                   235 ms
+[493/720] goto_person_en #7   [L4:25] FAIL  move_robot                     282 
+ms
+[494/720] stop_en2     #7   [L3:18] PASS  stop_robot                     743 ms
+[495/720] none_joke    #7   [L3:18] PASS  no_tool                        218 ms
+[496/720] goto_person_en #8   [L4:25] FAIL  move_robot                     308 
+ms
+[497/720] topics_en    #5   [L4:25] PASS  get_topics                     318 ms
+[498/720] move_forward_en #9    PASS  move_robot                     350 ms
+[499/720] actions_en   #4   [L3:18] PASS  get_actions                    307 ms
+[500/720] version_en   #7   [L3:18] PASS  detect_ros_version             262 ms
+[501/720] stop_en2     #7   [L1:10] PASS  stop_robot                     709 ms
+[502/720] actions_en   #6    FAIL  no_tool                        315 ms
+[503/720] goto_person_en #7   [L1:10] FAIL  move_robot                     233 
+ms
+[504/720] none_geo     #7   [L1:10] PASS  no_tool                        185 ms
+[505/720] none_geo     #8   [L3:18] PASS  no_tool                        219 ms
+[506/720] goto_backpack_en #6   [L1:10] FAIL  move_robot                     234
+ms
+[507/720] move_forward_en #9   [L3:18] PASS  move_robot                     244 
+ms
+[508/720] topics_en    #9   [L1:10] PASS  get_topics                     219 ms
+[509/720] none_geo     #8    PASS  no_tool                        319 ms
+[510/720] move_forward_en #10   PASS  move_robot                     346 ms
+[511/720] none_hello   #8   [L4:25] PASS  no_tool                        297 ms
+[512/720] battery_en2  #9   [L4:25] PASS  get_battery_state             1456 ms
+[513/720] none_joke    #8   [L4:25] PASS  no_tool                        304 ms
+[514/720] none_hello   #8    PASS  no_tool                        315 ms
+[515/720] move_left_en #8   [L1:10] PASS  move_robot                     241 ms
+[516/720] actions_en   #7    PASS  get_actions                    413 ms
+[517/720] stop_en1     #4    PASS  stop_robot                     865 ms
+[518/720] topics_en    #6   [L4:25] PASS  get_topics                     325 ms
+[519/720] move_left_en #7   [L4:25] PASS  move_robot                     326 ms
+[520/720] battery_en2  #5   [L3:18] PASS  get_battery_state              983 ms
+[521/720] move_left_en #9   [L1:10] PASS  move_robot                     233 ms
+[522/720] stop_en1     #7   [L3:18] PASS  stop_robot                     766 ms
+[523/720] actions_en   #8    PASS  get_actions                    381 ms
+[524/720] battery_en2  #6    PASS  get_battery_state             1587 ms
+[525/720] goto_person_en #8   [L1:10] FAIL  move_robot                     239 
+ms
+[526/720] stop_en1     #9   [L4:25] PASS  stop_robot                     842 ms
+[527/720] nodes_en1    #7   [L1:10] PASS  get_nodes                      191 ms
+[528/720] none_hello   #8   [L1:10] FAIL  get_actions                    219 ms
+[529/720] none_geo     #7   [L4:25] PASS  no_tool                        284 ms
+[530/720] services_en  #9   [L4:25] PASS  get_services                   339 ms
+[531/720] battery_en2  #7    PASS  get_battery_state              587 ms
+[532/720] move_left_en #8   [L3:18] PASS  move_robot                     242 ms
+[533/720] stop_en2     #4    PASS  stop_robot                     846 ms
+[534/720] battery_en1  #9   [L4:25] PASS  get_battery_state              807 ms
+[535/720] move_forward_en #6   [L4:25] PASS  move_robot                     329 
+ms
+[536/720] nodes_en1    #8   [L1:10] PASS  get_nodes                      214 ms
+[537/720] none_geo     #8   [L1:10] PASS  no_tool                        197 ms
+[538/720] goto_backpack_en #7   [L4:25] FAIL  no_tool                        298
+ms
+[539/720] move_forward_en #7   [L1:10] PASS  move_robot                     226 
+ms
+[540/720] none_joke    #10   PASS  no_tool                        331 ms
+[541/720] none_geo     #9   [L3:18] PASS  no_tool                        216 ms
+[542/720] none_joke    #9   [L1:10] PASS  no_tool                        177 ms
+[543/720] none_joke    #10  [L1:10] PASS  no_tool                        186 ms
+[544/720] battery_en1  #10  [L1:10] PASS  get_battery_state              704 ms
+[545/720] stop_en1     #5    PASS  stop_robot                     851 ms
+[546/720] none_geo     #9   [L1:10] PASS  no_tool                        200 ms
+[547/720] move_forward_en #7   [L4:25] PASS  move_robot                     346 
+ms
+[548/720] topics_en    #7   [L4:25] PASS  get_topics                     365 ms
+[549/720] nodes_en2    #5    PASS  get_nodes                      358 ms
+[550/720] nodes_en2    #8   [L3:18] PASS  get_nodes                      279 ms
+[551/720] services_en  #9    PASS  get_services                   375 ms
+[552/720] stop_en2     #5    PASS  stop_robot                     856 ms
+[553/720] actions_en   #8   [L1:10] PASS  get_actions                    250 ms
+[554/720] stop_en2     #10  [L4:25] PASS  stop_robot                     843 ms
+[555/720] none_hello   #9   [L4:25] PASS  no_tool                        275 ms
+[556/720] nodes_en2    #6    PASS  get_nodes                      359 ms
+[557/720] topics_en    #8   [L3:18] PASS  get_topics                     244 ms
+[558/720] goto_person_en #9   [L4:25] FAIL  move_robot                     300 
+ms
+[559/720] none_geo     #10  [L3:18] PASS  no_tool                        216 ms
+[560/720] stop_en2     #6    PASS  stop_robot                     833 ms
+[561/720] see_en       #7   [L1:10] FAIL  move_robot                     198 ms
+[562/720] actions_en   #5   [L3:18] PASS  get_actions                    275 ms
+[563/720] see_en       #8   [L1:10] FAIL  move_robot                     242 ms
+[564/720] goto_person_en #7    FAIL  no_tool                        315 ms
+[565/720] goto_backpack_en #8    FAIL  no_tool                        305 ms
+[566/720] see_en       #8   [L4:25] FAIL  move_robot                     292 ms
+[567/720] nodes_en1    #8    PASS  get_nodes                      355 ms
+[568/720] nodes_en2    #8   [L1:10] PASS  get_nodes                      193 ms
+[569/720] battery_en2  #8   [L1:10] PASS  get_battery_state              984 ms
+[570/720] services_en  #10  [L3:18] PASS  get_services                   253 ms
+[571/720] move_left_en #8   [L4:25] PASS  move_robot                     325 ms
+[572/720] move_forward_en #8   [L1:10] PASS  move_robot                     202 
+ms
+[573/720] topics_en    #9   [L3:18] PASS  get_topics                     228 ms
+[574/720] nodes_en1    #6   [L3:18] PASS  get_nodes                      250 ms
+[575/720] nodes_en2    #9   [L1:10] PASS  get_nodes                      192 ms
+[576/720] services_en  #8   [L1:10] PASS  get_services                   212 ms
+[577/720] battery_en2  #8    PASS  get_battery_state              430 ms
+[578/720] nodes_en1    #10  [L4:25] PASS  get_nodes                      327 ms
+[579/720] move_left_en #9    PASS  move_robot                     347 ms
+[580/720] see_en       #7    FAIL  move_robot                     328 ms
+[581/720] move_forward_en #9   [L1:10] PASS  move_robot                     201 
+ms
+[582/720] goto_backpack_en #9    FAIL  move_robot                     344 ms
+[583/720] stop_en2     #7    PASS  stop_robot                     872 ms
+[584/720] nodes_en2    #10  [L1:10] PASS  get_nodes                      219 ms
+[585/720] none_hello   #9    PASS  no_tool                        313 ms
+[586/720] topics_en    #9    PASS  get_topics                     369 ms
+[587/720] actions_en   #9   [L1:10] PASS  get_actions                    234 ms
+[588/720] actions_en   #6   [L3:18] PASS  get_actions                    273 ms
+[589/720] version_en   #7   [L1:10] PASS  detect_ros_version             214 ms
+[590/720] none_hello   #10   PASS  no_tool                        314 ms
+[591/720] move_left_en #10   PASS  move_robot                     350 ms
+[592/720] see_en       #9   [L4:25] FAIL  move_robot                     356 ms
+[593/720] stop_en1     #6    PASS  stop_robot                     856 ms
+[594/720] none_geo     #10  [L1:10] PASS  no_tool                        193 ms
+[595/720] nodes_en2    #10  [L4:25] PASS  get_nodes                      295 ms
+[596/720] actions_en   #7   [L3:18] PASS  get_actions                    285 ms
+[597/720] stop_en2     #8   [L1:10] PASS  stop_robot                     718 ms
+[598/720] goto_backpack_en #10  [L3:18] FAIL  move_robot                     252
+ms
+[599/720] nodes_en1    #9   [L1:10] PASS  get_nodes                      216 ms
+[600/720] battery_en2  #6   [L3:18] PASS  get_battery_state             1428 ms
+[601/720] nodes_en1    #7   [L3:18] PASS  get_nodes                      277 ms
+[602/720] none_joke    #8   [L3:18] PASS  no_tool                        236 ms
+[603/720] stop_en1     #7    PASS  stop_robot                     869 ms
+[604/720] move_left_en #9   [L4:25] PASS  move_robot                     340 ms
+[605/720] stop_en2     #9   [L1:10] PASS  stop_robot                     731 ms
+[606/720] none_hello   #8   [L3:18] PASS  no_tool                        219 ms
+[607/720] goto_person_en #9   [L1:10] FAIL  move_robot                     216 
+ms
+[608/720] topics_en    #8   [L4:25] PASS  get_topics                     309 ms
+[609/720] version_en   #8   [L4:25] FAIL  get_nodes                      312 ms
+[610/720] stop_en1     #10  [L4:25] PASS  stop_robot                     806 ms
+[611/720] stop_en1     #8   [L3:18] PASS  stop_robot                     743 ms
+[612/720] battery_en1  #9    PASS  get_battery_state             1693 ms
+[613/720] battery_en2  #10  [L4:25] PASS  get_battery_state              467 ms
+[614/720] battery_en2  #9    PASS  get_battery_state             1078 ms
+[615/720] actions_en   #8   [L3:18] PASS  get_actions                    268 ms
+[616/720] battery_en2  #7   [L3:18] PASS  get_battery_state             1288 ms
+[617/720] none_geo     #8   [L4:25] PASS  no_tool                        274 ms
+[618/720] stop_en1     #9   [L3:18] PASS  stop_robot                     725 ms
+[619/720] none_geo     #9   [L4:25] PASS  no_tool                        266 ms
+[620/720] actions_en   #9   [L4:25] PASS  get_actions                    379 ms
+[621/720] stop_en1     #8    PASS  stop_robot                     851 ms
+[622/720] stop_en2     #8    PASS  stop_robot                     839 ms
+[623/720] services_en  #9   [L1:10] PASS  get_services                   226 ms
+[624/720] none_hello   #9   [L1:10] FAIL  get_actions                    257 ms
+[625/720] move_left_en #10  [L1:10] PASS  move_robot                     237 ms
+[626/720] goto_backpack_en #7   [L1:10] PASS  go_to_detected_object          250
+ms
+[627/720] see_en       #9   [L1:10] FAIL  move_robot                     219 ms
+[628/720] move_forward_en #8   [L4:25] PASS  move_robot                     325 
+ms
+[629/720] version_en   #10   FAIL  no_tool                        308 ms
+[630/720] goto_person_en #8    FAIL  no_tool                        334 ms
+[631/720] services_en  #10  [L1:10] PASS  get_services                   235 ms
+[632/720] nodes_en1    #8   [L3:18] PASS  get_nodes                      254 ms
+[633/720] nodes_en1    #9   [L3:18] PASS  get_nodes                      265 ms
+[634/720] topics_en    #10  [L3:18] PASS  get_topics                     260 ms
+[635/720] stop_en2     #8   [L3:18] PASS  stop_robot                     757 ms
+[636/720] battery_en2  #8   [L3:18] PASS  get_battery_state              933 ms
+[637/720] actions_en   #9    PASS  get_actions                    347 ms
+[638/720] version_en   #8   [L3:18] FAIL  get_nodes                      261 ms
+[639/720] none_geo     #9    PASS  no_tool                        315 ms
+[640/720] see_en       #8    FAIL  move_robot                     379 ms
+[641/720] stop_en2     #9    PASS  stop_robot                     861 ms
+[642/720] goto_backpack_en #8   [L4:25] FAIL  move_robot                     304
+ms
+[643/720] stop_en2     #9   [L3:18] PASS  stop_robot                     775 ms
+[644/720] battery_en2  #10   PASS  get_battery_state              503 ms
+[645/720] stop_en1     #9    PASS  stop_robot                     839 ms
+[646/720] see_en       #9    FAIL  move_robot                     347 ms
+[647/720] nodes_en2    #9   [L3:18] PASS  get_nodes                      245 ms
+[648/720] nodes_en1    #9    PASS  get_nodes                      334 ms
+[649/720] none_joke    #9   [L3:18] PASS  no_tool                        209 ms
+[650/720] nodes_en2    #7    PASS  get_nodes                      340 ms
+[651/720] move_forward_en #10  [L1:10] PASS  move_robot                     210 
+ms
+[652/720] stop_en2     #10  [L3:18] PASS  stop_robot                     742 ms
+[653/720] nodes_en2    #8    PASS  get_nodes                      335 ms
+[654/720] move_forward_en #10  [L3:18] PASS  move_robot                     277 
+ms
+[655/720] stop_en2     #10  [L1:10] PASS  stop_robot                     739 ms
+[656/720] version_en   #9   [L4:25] FAIL  call_service                   308 ms
+[657/720] none_joke    #9   [L4:25] PASS  no_tool                        282 ms
+[658/720] version_en   #9   [L3:18] FAIL  no_tool                        210 ms
+[659/720] goto_person_en #10  [L1:10] FAIL  move_robot                     227 
+ms
+[660/720] goto_backpack_en #8   [L1:10] FAIL  move_robot                     168
+ms
+[661/720] goto_backpack_en #9   [L4:25] FAIL  move_robot                     319
+ms
+[662/720] nodes_en1    #10   PASS  get_nodes                      357 ms
+[663/720] version_en   #8   [L1:10] PASS  detect_ros_version             209 ms
+[664/720] battery_en2  #9   [L3:18] PASS  get_battery_state             2304 ms
+[665/720] actions_en   #9   [L3:18] PASS  get_actions                    284 ms
+[666/720] actions_en   #10   PASS  get_actions                    361 ms
+[667/720] nodes_en1    #10  [L3:18] PASS  get_nodes                      241 ms
+[668/720] battery_en2  #9   [L1:10] PASS  get_battery_state             1356 ms
+[669/720] none_hello   #9   [L3:18] PASS  no_tool                        211 ms
+[670/720] battery_en2  #10  [L3:18] PASS  get_battery_state             1168 ms
+[671/720] none_joke    #10  [L3:18] PASS  no_tool                        233 ms
+[672/720] version_en   #10  [L4:25] FAIL  no_tool                        279 ms
+[673/720] goto_person_en #9    FAIL  move_robot                     369 ms
+[674/720] topics_en    #10  [L1:10] PASS  get_topics                     234 ms
+[675/720] stop_en1     #10   PASS  stop_robot                     855 ms
+[676/720] actions_en   #10  [L4:25] PASS  get_actions                    341 ms
+[677/720] goto_backpack_en #9   [L1:10] FAIL  move_robot                     232
+ms
+[678/720] nodes_en1    #10  [L1:10] PASS  get_nodes                      198 ms
+[679/720] nodes_en2    #9    PASS  get_nodes                      357 ms
+[680/720] battery_en2  #10  [L1:10] PASS  get_battery_state              721 ms
+[681/720] goto_person_en #9   [L3:18] FAIL  no_tool                        232 
+ms
+[682/720] none_geo     #10  [L4:25] PASS  no_tool                        302 ms
+[683/720] goto_backpack_en #10  [L4:25] FAIL  no_tool                        304
+ms
+[684/720] none_geo     #10   PASS  no_tool                        300 ms
+[685/720] nodes_en2    #10   PASS  get_nodes                      340 ms
+[686/720] nodes_en2    #10  [L3:18] PASS  get_nodes                      253 ms
+[687/720] stop_en2     #10   PASS  stop_robot                     870 ms
+[688/720] goto_person_en #10   FAIL  move_robot                     351 ms
+[689/720] version_en   #10  [L3:18] PASS  detect_ros_version             231 ms
+[690/720] goto_person_en #10  [L4:25] FAIL  move_robot                     306 
+ms
+[691/720] topics_en    #9   [L4:25] PASS  get_topics                     301 ms
+[692/720] stop_en1     #9   [L1:10] PASS  stop_robot                     712 ms
+[693/720] services_en  #10   PASS  get_services                   335 ms
+[694/720] move_forward_en #9   [L4:25] PASS  move_robot                     322 
+ms
+[695/720] none_hello   #10  [L3:18] PASS  no_tool                        182 ms
+[696/720] see_en       #10  [L1:10] FAIL  move_robot                     176 ms
+[697/720] stop_en1     #10  [L1:10] PASS  stop_robot                     723 ms
+[698/720] move_left_en #9   [L3:18] PASS  move_robot                     268 ms
+[699/720] none_hello   #10  [L1:10] PASS  no_tool                        170 ms
+[700/720] see_en       #10   FAIL  move_robot                     338 ms
+[701/720] topics_en    #10   PASS  get_topics                     370 ms
+[702/720] see_en       #10  [L3:18] FAIL  move_robot                     262 ms
+[703/720] goto_backpack_en #10   FAIL  no_tool                        302 ms
+[704/720] goto_backpack_en #10  [L1:10] FAIL  move_robot                     217
+ms
+[705/720] version_en   #9   [L1:10] FAIL  no_tool                        161 ms
+[706/720] stop_en1     #10  [L3:18] PASS  stop_robot                     747 ms
+[707/720] version_en   #10  [L1:10] PASS  detect_ros_version             225 ms
+[708/720] none_hello   #10  [L4:25] PASS  no_tool                        303 ms
+[709/720] actions_en   #10  [L3:18] PASS  get_actions                    311 ms
+[710/720] battery_en1  #10   PASS  get_battery_state             1049 ms
+[711/720] topics_en    #10  [L4:25] PASS  get_topics                     323 ms
+[712/720] move_forward_en #10  [L4:25] PASS  move_robot                     348 
+ms
+[713/720] move_left_en #10  [L3:18] PASS  move_robot                     269 ms
+[714/720] battery_en1  #10  [L4:25] PASS  get_battery_state             1396 ms
+[715/720] move_left_en #10  [L4:25] PASS  move_robot                     355 ms
+[716/720] none_joke    #10  [L4:25] PASS  no_tool                        302 ms
+[717/720] goto_person_en #10  [L3:18] FAIL  move_robot                     245 
+ms
+[718/720] actions_en   #10  [L1:10] PASS  get_actions                    271 ms
+[719/720] see_en       #10  [L4:25] FAIL  move_robot                     325 ms
+[720/720] services_en  #10  [L4:25] PASS  get_services                   314 ms
+L3:18        pass 142/180 (79%)  latency mean 389 ms, median 260 ms
+L1:10        pass 145/180 (81%)  latency mean 361 ms, median 228 ms
+L4:25        pass 137/180 (76%)  latency mean 459 ms, median 331 ms
+all:36       pass 137/180 (76%)  latency mean 494 ms, median 350 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/ext__sweep/20261028-09223
+6_s1_d1-omni-600m-bf16
+[rosbot] Benchmark finished.

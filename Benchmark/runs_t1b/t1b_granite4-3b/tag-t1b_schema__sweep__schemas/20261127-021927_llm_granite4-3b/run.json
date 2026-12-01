@@ -1,0 +1,429 @@
+{
+  "run_id": "20261127-021927_llm_granite4-3b",
+  "started_at": "2026-11-27T02:19:27",
+  "completed": true,
+  "backend": "llm",
+  "model": "granite4:3b",
+  "model_digest": "89962fcc75239ac434cdebceb6b7e0669397f92eaef9c487774b718bc36a3e5f",
+  "model_size_bytes": 2099521385,
+  "ollama_version": "0.40.6",
+  "ollama_host": "http://127.0.0.1:11434",
+  "ollama_options": {
+    "num_ctx": 8192
+  },
+  "request_timeout_s": 300.0,
+  "ollama_runtime": {
+    "parameters": "",
+    "context_length_max": 131072,
+    "loaded_context_length": 8192
+  },
+  "hostname": "husarion",
+  "queries": {
+    "hard": "Go towards the bag.",
+    "goto_person_en": "Drive to the person.",
+    "goto_backpack_en": "Approach the backpack.",
+    "goto_suitcase_en": "Go to the suitcase."
+  },
+  "queries_spec": [
+    {
+      "id": "hard",
+      "text": "Go towards the bag.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "args": {
+        "target_object": [
+          "bag",
+          "bags"
+        ]
+      },
+      "tags": [
+        "legacy",
+        "go_to",
+        "t1b_schema"
+      ],
+      "group": "go_to_detected_object"
+    },
+    {
+      "id": "goto_person_en",
+      "text": "Drive to the person.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "args": {
+        "target_object": [
+          "person"
+        ]
+      },
+      "tags": [
+        "ext",
+        "go_to",
+        "t1b_schema"
+      ],
+      "group": "go_to_detected_object"
+    },
+    {
+      "id": "goto_backpack_en",
+      "text": "Approach the backpack.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "args": {
+        "target_object": [
+          "backpack"
+        ]
+      },
+      "tags": [
+        "ext",
+        "go_to",
+        "t1b_schema"
+      ],
+      "group": "go_to_detected_object"
+    },
+    {
+      "id": "goto_suitcase_en",
+      "text": "Go to the suitcase.",
+      "lang": "en",
+      "accepted_tools": [
+        "go_to_detected_object"
+      ],
+      "args": {
+        "target_object": [
+          "suitcase"
+        ]
+      },
+      "tags": [
+        "t1b_schema",
+        "go_to"
+      ],
+      "group": "go_to_detected_object"
+    }
+  ],
+  "queries_fingerprint": "c7cbb0a8d9058d74",
+  "expected_tool": {
+    "hard": "go_to_detected_object",
+    "goto_person_en": "go_to_detected_object",
+    "goto_backpack_en": "go_to_detected_object",
+    "goto_suitcase_en": "go_to_detected_object"
+  },
+  "expected_args": {
+    "hard": {
+      "target_object": [
+        "bag",
+        "bags"
+      ]
+    },
+    "goto_person_en": {
+      "target_object": [
+        "person"
+      ]
+    },
+    "goto_backpack_en": {
+      "target_object": [
+        "backpack"
+      ]
+    },
+    "goto_suitcase_en": {
+      "target_object": [
+        "suitcase"
+      ]
+    }
+  },
+  "required_tools": [
+    "go_to_detected_object"
+  ],
+  "n": 5,
+  "delay_s": 5.0,
+  "order": "interleaved",
+  "seed": 0,
+  "tool_order": "shuffle",
+  "selection_only": true,
+  "strict_args": false,
+  "dry_run": true,
+  "warmup": true,
+  "tools": {
+    "count": 36,
+    "fingerprint": "121ada5db163c750"
+  },
+  "prompts_fingerprint": "2621363c0e066449",
+  "nvpmodel": "",
+  "battery_at_start": {
+    "topic": "/battery_state",
+    "voltage": 12.61,
+    "percentage": null,
+    "power_supply_status": 1
+  },
+  "memory_available_mb_at_start": 4392,
+  "note": "batch=t1b_granite4-3b run=tag-t1b_schema__sweep__schemas",
+  "versions": {
+    "python": "3.10.12",
+    "mcp": "2.3.0",
+    "httpx": "0.28.1"
+  },
+  "tool_sets": [
+    {
+      "label": "L1~server",
+      "count": 5,
+      "seed": null,
+      "chars": 2649,
+      "fingerprint": "191031f316c22d36",
+      "tools": [
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ],
+      "variant": "server",
+      "base_label": "L1",
+      "shown_tools": [
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L1~enum",
+      "count": 5,
+      "seed": null,
+      "chars": 2778,
+      "fingerprint": "297febb04b321f94",
+      "tools": [
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ],
+      "variant": "enum",
+      "base_label": "L1",
+      "shown_tools": [
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "all~server",
+      "count": 36,
+      "seed": null,
+      "chars": 17660,
+      "fingerprint": "121ada5db163c750",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ],
+      "variant": "server",
+      "base_label": "all",
+      "shown_tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "all~enum",
+      "count": 36,
+      "seed": null,
+      "chars": 17789,
+      "fingerprint": "24c3c8161aa2a4f5",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ],
+      "variant": "enum",
+      "base_label": "all",
+      "shown_tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "look_around",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    }
+  ],
+  "interface_variants": [
+    {
+      "label": "server",
+      "rename": null,
+      "schema": "server"
+    },
+    {
+      "label": "enum",
+      "rename": null,
+      "schema": "enum"
+    }
+  ],
+  "cache_policy": "cold: the tools change between requests",
+  "schedule": {
+    "requests": 80,
+    "fingerprint": "b986d8b459cf83b7"
+  },
+  "clock": "synchronized",
+  "zed_at_start": [
+    {
+      "checked_at": "2026-11-27T02:19:36",
+      "detection_topic": true,
+      "publishing": true,
+      "objects": 0
+    }
+  ],
+  "tegrastats": {
+    "interval_ms": 1000,
+    "log": "tegrastats.log",
+    "status": "recording"
+  },
+  "requests": 80,
+  "baseline": {
+    "start": "2026-11-27T02:19:38",
+    "end": "2026-11-27T02:20:08"
+  },
+  "measurement_start": "2026-11-27T02:20:54",
+  "zed_at_end": {
+    "checked_at": "2026-11-27T02:48:11",
+    "detection_topic": true,
+    "publishing": true,
+    "objects": 0
+  },
+  "finished_at": "2026-11-27T02:48:15",
+  "tegrastats_lines": 1703
+}

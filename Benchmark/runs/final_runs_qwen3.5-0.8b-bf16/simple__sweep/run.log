@@ -1,0 +1,92 @@
+# 2026-10-29T14:10:18 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_qwen3.5-0.8b-bf16/simple__sweep --note batch=final_runs_qwen3.5-0.8b-bf16 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4677 MiB available; 'qwen3.5:0.8b-bf16' needs about 2253 MiB (file 1684 
+MiB = 1.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_qwen3.5-0.8b-bf16/simple__sweep/20261029-14
+1022_llm_qwen3.5-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10    8.7 s  about 1.3 min in all
+    2/10    3.6 s
+    3/10    6.2 s
+    4/10    3.3 s
+    5/10    3.6 s
+    6/10    3.8 s
+    7/10    5.1 s
+    8/10    9.4 s
+    9/10    3.9 s
+   10/10    3.9 s
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {'get_topics': 10}, 'identical_choice': True, 'max_probability_diff':
+None, 'tool_set': 'L1'}
+[  1/50] simple       #1    PASS  get_topics                    5651 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                    3195 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                    4451 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                    3334 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    4747 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                    5805 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                    3443 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                    4445 ms
+[  9/50] simple       #2    PASS  get_topics                    5283 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                    4108 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    5337 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    7659 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    4478 ms
+[ 14/50] simple       #3    PASS  get_topics                    6089 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                    5208 ms
+[ 16/50] simple       #4   [L4:25] FAIL  -                            10524 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                   36718 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                    4670 ms
+[ 19/50] simple       #4    PASS  get_topics                    5239 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                    3398 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                    2949 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                    4736 ms
+[ 23/50] simple       #5    PASS  get_topics                    7920 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                    5573 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                    4005 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                    3385 ms
+[ 27/50] simple       #6    PASS  get_topics                    6183 ms
+[ 28/50] simple       #7    PASS  get_topics                    4953 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    5326 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                    5305 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                    5587 ms
+[ 32/50] simple       #8    PASS  get_topics                    6829 ms
+[ 33/50] simple       #8   [L1:6] FAIL  -                            11295 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                   33964 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                    4364 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                    4618 ms
+[ 37/50] simple       #9    PASS  get_topics                    5934 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                    3356 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                    5099 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                    5381 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    6099 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                    6139 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                    4443 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    6547 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    5058 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                    4022 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                    3634 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                    5012 ms
+[ 49/50] simple       #10   PASS  get_topics                    6394 ms
+[ 50/50] simple       #10  [L3:18] FAIL  -                            10483 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+all:36       pass 10/10 (100%)  latency mean 6048 ms, median 6089 ms
+L1:6         pass 9/10 (90%)  latency mean 4846 ms, median 4108 ms
+L3:18        pass 9/10 (90%)  latency mean 5369 ms, median 4736 ms
+L2:10        pass 10/10 (100%)  latency mean 7539 ms, median 4364 ms
+L4:25        pass 9/10 (90%)  latency mean 9036 ms, median 6099 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_qwen3.5-0.8b-bf16/simple__sweep/20261029-14
+1022_llm_qwen3.5-0.8b-bf16
+[rosbot] Benchmark finished.

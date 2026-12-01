@@ -1,0 +1,7 @@
+model,status,exit_code,batch,started_at,ended_at,detail
+granite4:3b,done,0,bag_ablation_granite4-3b,2026-11-04T10:39:44,2026-11-04T10:56:15,1 attempt(s)
+granite4:3b#2,done,0,bag_ablation_granite4-3b,2026-11-04T10:56:15,2026-11-04T11:13:47,1 attempt(s)
+granite4:3b#3,done,0,bag_ablation_granite4-3b,2026-11-04T11:13:47,2026-11-04T11:32:33,1 attempt(s)
+qwen3.5:2b-q8_0,done,0,bag_ablation_qwen3.5-2b-q8_0,2026-11-04T11:32:33,2026-11-04T11:56:53,1 attempt(s)
+qwen3.5:2b-q8_0#2,done,0,bag_ablation_qwen3.5-2b-q8_0,2026-11-04T11:56:53,2026-11-04T12:16:42,1 attempt(s)
+qwen3.5:2b-q8_0#3,done,0,bag_ablation_qwen3.5-2b-q8_0,2026-11-04T12:16:42,2026-11-04T12:37:18,1 attempt(s)

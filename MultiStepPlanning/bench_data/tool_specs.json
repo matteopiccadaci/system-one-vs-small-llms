@@ -1,0 +1,819 @@
+{
+  "_comment": "Tools of the ROS MCP server, in its order. Made by tool_snapshot.py; do not edit by hand.",
+  "source": "ros-mcp-server at ros-mcp-server",
+  "made_at": "2026-10-29T11:26:54",
+  "tools": [
+    {
+      "name": "get_actions",
+      "description": "Get list of all available ROS actions. Works only with ROS 2.\nExample:\nget_actions()",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_action_details",
+      "description": "Get complete action details including type, goal, result, and feedback structures. Works only with ROS 2.\nExample:\nget_action_details('/turtle1/rotate_absolute')",
+      "input_schema": {
+        "properties": {
+          "action": {
+            "type": "string",
+            "description": "The action name (e.g., '/turtle1/rotate_absolute')"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_action_status",
+      "description": "Get action status for a specific action name. Works only with ROS 2.\nExample:\nget_action_status('/fibonacci')",
+      "input_schema": {
+        "properties": {
+          "action_name": {
+            "type": "string",
+            "description": "The action name (e.g., '/fibonacci')"
+          }
+        },
+        "required": [
+          "action_name"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "send_action_goal",
+      "description": "Send a goal to a ROS action server. Works only with ROS 2.\nExample:\nsend_action_goal('/turtle1/rotate_absolute', 'turtlesim/action/RotateAbsolute', {'theta': 1.57})",
+      "input_schema": {
+        "properties": {
+          "action_name": {
+            "type": "string",
+            "description": "The name of the action to call (e.g., '/turtle1/rotate_absolute')"
+          },
+          "action_type": {
+            "type": "string",
+            "description": "The type of the action (e.g., 'turtlesim/action/RotateAbsolute')"
+          },
+          "goal": {
+            "additionalProperties": true,
+            "type": "object",
+            "description": "The goal message to send"
+          },
+          "timeout": {
+            "default": null,
+            "type": "number",
+            "description": "Timeout for action completion in seconds. If None, uses ws_manager.default_timeout."
+          }
+        },
+        "required": [
+          "action_name",
+          "action_type",
+          "goal"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "cancel_action_goal",
+      "description": "Cancel a specific action goal. Works only with ROS 2.\nExample:\ncancel_action_goal('/turtle1/rotate_absolute', 'goal_1758653551839_21acd486')",
+      "input_schema": {
+        "properties": {
+          "action_name": {
+            "type": "string",
+            "description": "The name of the action (e.g., '/turtle1/rotate_absolute')"
+          },
+          "goal_id": {
+            "type": "string",
+            "description": "The goal ID to cancel"
+          }
+        },
+        "required": [
+          "action_name",
+          "goal_id"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "connect_to_robot",
+      "description": "Connect to the robot by setting the IP/port. This tool also tests connectivity to confirm that the robot is reachable and the port is open.",
+      "input_schema": {
+        "properties": {
+          "ip": {
+            "default": "127.0.0.1",
+            "type": "string",
+            "description": "The IP address of the rosbridge server."
+          },
+          "port": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "default": 9090,
+            "description": "The port number of the rosbridge server."
+          },
+          "ping_timeout": {
+            "default": 2.0,
+            "type": "number",
+            "description": "Timeout for ping in seconds. Default = 2.0."
+          },
+          "port_timeout": {
+            "default": 2.0,
+            "type": "number",
+            "description": "Timeout for port check in seconds. Default = 2.0."
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": false
+    },
+    {
+      "name": "ping_robot",
+      "description": "Ping a robot's IP address and check if a specific port is open.\nA successful ping to the IP but not the port can indicate that ROSbridge is not running.\nExample:\nping_robot(ip='192.168.1.100', port=9090)",
+      "input_schema": {
+        "properties": {
+          "ip": {
+            "type": "string",
+            "description": "The IP address to ping (e.g., '192.168.1.100')"
+          },
+          "port": {
+            "type": "integer",
+            "description": "The port number to check (e.g., 9090)"
+          },
+          "ping_timeout": {
+            "default": 2.0,
+            "type": "number",
+            "description": "Timeout for ping in seconds. Default = 2.0."
+          },
+          "port_timeout": {
+            "default": 2.0,
+            "type": "number",
+            "description": "Timeout for port check in seconds. Default = 2.0."
+          }
+        },
+        "required": [
+          "ip",
+          "port"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_verified_robot_spec",
+      "description": "Load specifications and usage context for a verified robot model. ONLY use if the robot model is in the verified list (use get_verified_robots_list first to check). Most robots won't have a spec - that's OK, connect directly using connect_to_robot instead.",
+      "input_schema": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The exact robot model name from the verified list."
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_verified_robots_list",
+      "description": "List pre-verified robot models that have specification files with usage guidance available. Use this to check if a robot model has additional context available before calling get_verified_robot_spec. If your robot is not in this list, you can still connect to it directly using connect_to_robot.",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "detect_ros_version",
+      "description": "Detect the ROS version and distribution via rosbridge.",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "analyze_previously_received_image",
+      "description": "Analyze a previously received image that was saved by any ROS operation.\nImages can be received from:\n- Any topic containing image data (not just topics with 'Image' in the name)\n- Service responses containing image data\n- subscribe_once() or subscribe_for_duration() operations\nUse this tool to analyze the saved image after receiving it from any source.",
+      "input_schema": {
+        "properties": {
+          "image_path": {
+            "default": "./camera/received_image.jpeg",
+            "type": "string",
+            "description": "Path to the saved image file (default: \"./camera/received_image.jpeg\")"
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_nodes",
+      "description": "Get list of all currently running ROS nodes.\nExample:\nget_nodes()",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_node_details",
+      "description": "Get detailed information about a specific node including its publishers, subscribers, and services.\nExample:\nget_node_details('/turtlesim')",
+      "input_schema": {
+        "properties": {
+          "node": {
+            "type": "string",
+            "description": "The node name (e.g., '/turtlesim')"
+          }
+        },
+        "required": [
+          "node"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_parameter",
+      "description": "Get a single ROS parameter value by name. Works only with ROS 2.\nExample:\nget_parameter('/turtlesim:background_b')",
+      "input_schema": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The parameter name (e.g., '/turtlesim:background_b')"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "set_parameter",
+      "description": "Set a single ROS parameter value. Works only with ROS 2.\nExample:\nset_parameter('/turtlesim:background_b', '255')",
+      "input_schema": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The parameter name (e.g., '/turtlesim:background_b')"
+          },
+          "value": {
+            "type": "string",
+            "description": "The parameter value to set"
+          }
+        },
+        "required": [
+          "name",
+          "value"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "has_parameter",
+      "description": "Check if a ROS parameter exists. Works only with ROS 2.\nExample:\nhas_parameter('/turtlesim:background_b')",
+      "input_schema": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The parameter name (e.g., '/turtlesim:background_b')"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "delete_parameter",
+      "description": "Delete a ROS parameter. Works only with ROS 2.\nExample:\ndelete_parameter('/turtlesim:background_b')",
+      "input_schema": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The parameter name (e.g., '/turtlesim:background_b')"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "get_parameters",
+      "description": "Get list of all ROS parameter names for a specific node. Works only with ROS 2.\nExample:\nget_parameters('cam2image')\nget_parameters('/cam2image')",
+      "input_schema": {
+        "properties": {
+          "node_name": {
+            "type": "string",
+            "description": "The node name (e.g., '/turtlesim')"
+          }
+        },
+        "required": [
+          "node_name"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_parameter_details",
+      "description": "Get comprehensive details about a specific ROS parameter including value, type, and metadata. Works only with ROS 2.\nExample:\nget_parameter_details('/turtlesim:background_r')",
+      "input_schema": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The parameter name (e.g., '/turtlesim:background_r')"
+          }
+        },
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_services",
+      "description": "Get list of all available ROS services.\nExample:\nget_services()",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_service_type",
+      "description": "Get the service type for a specific service.\nExample:\nget_service_type('/rosapi/topics')",
+      "input_schema": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "description": "The service name (e.g., '/rosapi/topics')"
+          }
+        },
+        "required": [
+          "service"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_service_details",
+      "description": "Get complete service details including request/response structures and provider nodes.\nExample:\nget_service_details('/rosapi/topics')",
+      "input_schema": {
+        "properties": {
+          "service": {
+            "type": "string",
+            "description": "The service name (e.g., '/rosapi/topics')"
+          }
+        },
+        "required": [
+          "service"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "call_service",
+      "description": "Call a ROS service with specified request data.\nExample:\ncall_service('/rosapi/topics', 'rosapi/Topics', {})\ncall_service('/slow_service', 'my_package/SlowService', {}, timeout=10.0)  # Specify timeout only for slow services\n\nIMPORTANT: Field names in the request dict should match the field names shown by get_service_details(), which are already formatted for rosbridge (without leading underscores). For example, use {'topic': '/image'} not {'_topic': '/image'}.",
+      "input_schema": {
+        "properties": {
+          "service_name": {
+            "type": "string",
+            "description": "The service name (e.g., '/rosapi/topics')"
+          },
+          "service_type": {
+            "type": "string",
+            "description": "The service type (e.g., 'rosapi/Topics')"
+          },
+          "request": {
+            "additionalProperties": true,
+            "type": "object",
+            "description": "Service request data as a dictionary"
+          },
+          "timeout": {
+            "default": null,
+            "type": "number",
+            "description": "Timeout in seconds. If None, uses ws_manager.default_timeout."
+          }
+        },
+        "required": [
+          "service_name",
+          "service_type",
+          "request"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "get_topics",
+      "description": "Get list of all available ROS topics.\nExample:\nget_topics()",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_topic_type",
+      "description": "Get the message type for a specific topic.\nExample:\nget_topic_type('/cmd_vel')",
+      "input_schema": {
+        "properties": {
+          "topic": {
+            "type": "string",
+            "description": "The topic name (e.g., '/cmd_vel')"
+          }
+        },
+        "required": [
+          "topic"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_topic_details",
+      "description": "Get detailed information about a specific topic including its type, publishers, and subscribers.\nExample:\nget_topic_details('/cmd_vel')",
+      "input_schema": {
+        "properties": {
+          "topic": {
+            "type": "string",
+            "description": "The topic name (e.g., '/cmd_vel')"
+          }
+        },
+        "required": [
+          "topic"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "get_message_details",
+      "description": "Get the complete structure/definition of a message type.\nExample:\nget_message_details('geometry_msgs/Twist')",
+      "input_schema": {
+        "properties": {
+          "message_type": {
+            "type": "string",
+            "description": "The message type (e.g., 'geometry_msgs/Twist')"
+          }
+        },
+        "required": [
+          "message_type"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "subscribe_once",
+      "description": "Subscribe to a ROS topic and return the first message received.\nExample:\nsubscribe_once(topic='/cmd_vel', msg_type='geometry_msgs/msg/TwistStamped')\nsubscribe_once(topic='/slow_topic', msg_type='my_package/SlowMsg', timeout=10.0)  # Use longer timeout for slow topics\nsubscribe_once(topic='/high_rate_topic', msg_type='sensor_msgs/Image', timeout=5.0, queue_length=5, throttle_rate_ms=100)  # Control message buffering and rate\nsubscribe_once(topic='/camera/image_raw', msg_type='sensor_msgs/Image', expects_image='true')  # Hint that this is an image for faster processing\nsubscribe_once(topic='/point_cloud', msg_type='sensor_msgs/PointCloud2', expects_image='false')  # Skip image detection for non-image data",
+      "input_schema": {
+        "properties": {
+          "topic": {
+            "default": "",
+            "type": "string",
+            "description": "The ROS topic name (e.g., \"/cmd_vel\", \"/joint_states\")."
+          },
+          "msg_type": {
+            "default": "",
+            "type": "string",
+            "description": "The ROS message type (e.g., \"geometry_msgs/Twist\")."
+          },
+          "expects_image": {
+            "default": "auto",
+            "type": "string",
+            "description": "Hint about whether to expect image data.\n- \"true\": prioritize image parsing (use for sensor_msgs/Image topics)\n- \"false\": skip image detection for faster processing (use for non-image topics)\n- \"auto\": auto-detect based on message fields (default)"
+          },
+          "timeout": {
+            "default": null,
+            "type": "number",
+            "description": "Timeout in seconds. If None, uses ws_manager.default_timeout."
+          },
+          "queue_length": {
+            "default": null,
+            "type": "integer",
+            "description": "How many messages to buffer before dropping old ones. Must be ≥ 1. Default is 1."
+          },
+          "throttle_rate_ms": {
+            "default": null,
+            "type": "integer",
+            "description": "Minimum interval between messages in milliseconds. Must be ≥ 0. Default is 0 (no throttling)."
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "subscribe_for_duration",
+      "description": "Subscribe to a topic for a duration and collect messages.\nExample:\nsubscribe_for_duration(topic='/cmd_vel', msg_type='geometry_msgs/msg/TwistStamped', duration=5, max_messages=10)\nsubscribe_for_duration(topic='/high_rate_topic', msg_type='sensor_msgs/Image', duration=10, queue_length=5, throttle_rate_ms=100)  # Control message buffering and rate\nsubscribe_for_duration(topic='/camera/image_raw', msg_type='sensor_msgs/Image', duration=5, expects_image='true')  # Hint that this is an image for faster processing\nsubscribe_for_duration(topic='/point_cloud', msg_type='sensor_msgs/PointCloud2', duration=5, expects_image='false')  # Skip image detection for non-image data",
+      "input_schema": {
+        "properties": {
+          "topic": {
+            "default": "",
+            "type": "string",
+            "description": "ROS topic name (e.g. \"/cmd_vel\", \"/joint_states\")"
+          },
+          "msg_type": {
+            "default": "",
+            "type": "string",
+            "description": "ROS message type (e.g. \"geometry_msgs/Twist\")"
+          },
+          "duration": {
+            "default": 5.0,
+            "type": "number",
+            "description": "How long (seconds) to listen for messages"
+          },
+          "max_messages": {
+            "default": 100,
+            "type": "integer",
+            "description": "Maximum number of messages to collect before stopping"
+          },
+          "queue_length": {
+            "default": null,
+            "type": "integer",
+            "description": "How many messages to buffer before dropping old ones. Must be ≥ 1. Default is 1."
+          },
+          "throttle_rate_ms": {
+            "default": null,
+            "type": "integer",
+            "description": "Minimum interval between messages in milliseconds. Must be ≥ 0. Default is 0 (no throttling)."
+          },
+          "expects_image": {
+            "default": "auto",
+            "type": "string",
+            "description": "Hint about whether to expect image data.\n- \"true\": prioritize image parsing (use for sensor_msgs/Image topics)\n- \"false\": skip image detection for faster processing (use for non-image topics)\n- \"auto\": auto-detect based on message fields (default)"
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "publish_for_durations",
+      "description": "Publish a sequence of messages with delays.\nExample:\npublish_for_durations(topic='/cmd_vel', msg_type='geometry_msgs/msg/TwistStamped', messages=[{'linear': {'x': 1.0}}, {'linear': {'x': 0.0}}], durations=[1, 2])",
+      "input_schema": {
+        "properties": {
+          "topic": {
+            "default": "",
+            "type": "string",
+            "description": "ROS topic name (e.g., \"/cmd_vel\")"
+          },
+          "msg_type": {
+            "default": "",
+            "type": "string",
+            "description": "ROS message type (e.g., \"geometry_msgs/Twist\")"
+          },
+          "messages": {
+            "default": [],
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "description": "A list of message dictionaries (ROS-compatible payloads)"
+          },
+          "durations": {
+            "default": [],
+            "items": {
+              "type": "number"
+            },
+            "type": "array",
+            "description": "A list of durations (seconds) to wait between messages"
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "publish_once",
+      "description": "Publish a single message to a ROS topic.\nExample:\npublish_once(topic='/cmd_vel', msg_type='geometry_msgs/msg/TwistStamped', msg={'linear': {'x': 1.0}})",
+      "input_schema": {
+        "properties": {
+          "topic": {
+            "default": "",
+            "type": "string",
+            "description": "ROS topic name (e.g., \"/cmd_vel\")"
+          },
+          "msg_type": {
+            "default": "",
+            "type": "string",
+            "description": "ROS message type (e.g., \"geometry_msgs/msg/Twist\")"
+          },
+          "msg": {
+            "additionalProperties": true,
+            "default": {},
+            "type": "object",
+            "description": "Message payload as a dictionary"
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "look_around",
+      "description": "List the objects currently detected by the ZED camera (label, sublabel, confidence and distance in meters).\nExample:\nlook_around()",
+      "input_schema": {
+        "properties": {
+          "timeout": {
+            "default": 5.0,
+            "type": "number",
+            "description": "Seconds to wait for the first message. Default = 5.0."
+          },
+          "observe": {
+            "default": 2.0,
+            "type": "number",
+            "description": "Seconds to keep listening when the first messages have no objects,\nbecause the ZED sometimes publishes empty lists between detections. Default = 2.0."
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    },
+    {
+      "name": "go_to_detected_object",
+      "description": "Drive the robot towards an object detected by the ZED camera (e.g. a person, a backpack, a suitcase). The goal is sent to the /go_to_detected_object action and the tool returns right after dispatch.\nExample:\ngo_to_detected_object(target_object='person')",
+      "input_schema": {
+        "properties": {
+          "target_object": {
+            "default": "",
+            "type": "string",
+            "description": "Object name ('person', 'backpack', ...) or a ZED label.\nEmpty string means \"any detected object\"."
+          },
+          "stop_distance": {
+            "default": 0.6,
+            "type": "number",
+            "description": "Distance in meters at which the robot stops. Default = 0.6."
+          },
+          "timeout_sec": {
+            "default": 60.0,
+            "type": "number",
+            "description": "Timeout for acquisition + motion on the action server. Default = 60."
+          },
+          "pick_nearest": {
+            "default": true,
+            "type": "boolean",
+            "description": "Select the nearest matching object. Default = True."
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "stop_robot",
+      "description": "Stop the robot immediately: cancel any running go_to_detected_object goal and publish a zero velocity command.\nExample:\nstop_robot()",
+      "input_schema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": false
+    },
+    {
+      "name": "move_robot",
+      "description": "Move the robot for a short time in one direction: 'forward', 'backward', 'left' (rotate counter-clockwise) or 'right' (rotate clockwise). The robot stops at the end.\nExample:\nmove_robot(direction='forward', duration=1.0)",
+      "input_schema": {
+        "properties": {
+          "direction": {
+            "type": "string",
+            "description": "'forward', 'backward', 'left' or 'right'."
+          },
+          "duration": {
+            "default": 1.0,
+            "type": "number",
+            "description": "Seconds of motion, capped at 5 s. Default = 1.0."
+          },
+          "linear_speed": {
+            "default": 0.15,
+            "type": "number",
+            "description": "m/s for forward/backward, capped at 0.3. Default = 0.15."
+          },
+          "angular_speed": {
+            "default": 0.5,
+            "type": "number",
+            "description": "rad/s for left/right, capped at 1.0. Default = 0.5."
+          }
+        },
+        "required": [
+          "direction"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": true,
+      "read_only": false
+    },
+    {
+      "name": "get_battery_state",
+      "description": "Read the robot battery state (voltage and charge percentage).\nExample:\nget_battery_state()",
+      "input_schema": {
+        "properties": {
+          "timeout": {
+            "default": 5.0,
+            "type": "number",
+            "description": "Seconds to wait for a message. Default = 5.0."
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "destructive": false,
+      "read_only": true
+    }
+  ]
+}

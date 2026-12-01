@@ -1,0 +1,133 @@
+# 2026-11-16T10:33:51 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_tev1-4b-q4_K_M/medium__sweep --note batch=look_around2_tev1-4b-q4_K_M run=medium__sweep rename look_around --queries medium --tool-set L1 L2 L3 L4 all --check-determinism 50
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4345 MiB available; 'tev1:4b-q4_K_M' needs about 3320 MiB (file 2655 MiB
+= 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_tev1-4b-q4_K_M/medium__sweep
+/20261116-103354_s1_tev1-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: llama-server process has terminated: 
+signal: terminated
+Checking determinism (50 identical requests, L1: 5 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+A request of the determinism check failed, so the check stops here (OllamaError:
+System One HTTP 500: llama-server process has terminated: signal: terminated). 
+The run goes on.
+determinism: {'requests': 50, 'text': 'What do you see?', 'choices': {}, 
+'identical_choice': None, 'max_probability_diff': None, 'answered': 0, 'error': 
+'OllamaError: System One HTTP 500: llama-server process has terminated: signal: 
+terminated', 'tool_set': 'L1'}
+[  1/50] medium       #1    PASS  look_around                  57223 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[  2/50] medium       #1   [L1:5] PASS  look_around                   6036 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[  3/50] medium       #1   [L3:18] PASS  look_around                   7015 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[  4/50] medium       #1   [L2:10] PASS  look_around                   6323 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[  5/50] medium       #1   [L4:25] PASS  look_around                   8530 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[  6/50] medium       #2   [L2:10] PASS  look_around                   6318 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[  7/50] medium       #2   [L1:5] PASS  look_around                   6020 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[  8/50] medium       #2   [L3:18] PASS  look_around                   7031 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[  9/50] medium       #2    PASS  look_around                   9867 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 10/50] medium       #3   [L1:5] PASS  look_around                   6040 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 11/50] medium       #2   [L4:25] FAIL  no_tool                       3536 ms
+[ 12/50] medium       #3   [L4:25] PASS  look_around                   8648 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 13/50] medium       #3   [L3:18] PASS  look_around                   7109 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 14/50] medium       #3    PASS  look_around                  10028 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 15/50] medium       #4   [L1:5] PASS  look_around                   6059 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 16/50] medium       #4   [L4:25] PASS  look_around                   8705 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 17/50] medium       #3   [L2:10] PASS  look_around                   6402 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 18/50] medium       #4   [L3:18] PASS  look_around                   7120 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 19/50] medium       #4    PASS  look_around                  10027 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 20/50] medium       #4   [L2:10] PASS  look_around                   6355 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 21/50] medium       #5   [L2:10] PASS  look_around                   6366 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 22/50] medium       #5   [L3:18] PASS  look_around                   7102 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 23/50] medium       #5    FAIL  no_tool                       4916 ms
+[ 24/50] medium       #5   [L1:5] PASS  look_around                   6068 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 25/50] medium       #6   [L1:5] PASS  look_around                   6072 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 26/50] medium       #7   [L1:5] PASS  look_around                   6043 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 27/50] medium       #6    PASS  look_around                   9994 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 28/50] medium       #7    PASS  look_around                  10033 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 29/50] medium       #5   [L4:25] PASS  look_around                   8672 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 30/50] medium       #6   [L2:10] PASS  look_around                   6402 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 31/50] medium       #6   [L3:18] PASS  look_around                   7138 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 32/50] medium       #8    PASS  look_around                  10055 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 33/50] medium       #8   [L1:5] PASS  look_around                   6058 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 34/50] medium       #6   [L4:25] PASS  look_around                   8671 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 35/50] medium       #7   [L2:10] PASS  look_around                   6402 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 36/50] medium       #9   [L1:5] PASS  look_around                   6094 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 37/50] medium       #9    PASS  look_around                  10042 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 38/50] medium       #8   [L2:10] PASS  look_around                   6368 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 39/50] medium       #7   [L4:25] PASS  look_around                   8737 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 40/50] medium       #7   [L3:18] PASS  look_around                   7127 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 41/50] medium       #8   [L4:25] PASS  look_around                   8684 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 42/50] medium       #9   [L2:10] PASS  look_around                   6403 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 43/50] medium       #8   [L3:18] PASS  look_around                   7106 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 44/50] medium       #9   [L4:25] PASS  look_around                   8814 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 45/50] medium       #10  [L4:25] PASS  look_around                   8668 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 46/50] medium       #10  [L2:10] PASS  look_around                   6388 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 47/50] medium       #10  [L1:5] PASS  look_around                   6104 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 48/50] medium       #9   [L3:18] PASS  look_around                   7141 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+[ 49/50] medium       #10   PASS  look_around                  10046 ms  No 
+message received on /zed/zed_node/obj_det/objects within 
+[ 50/50] medium       #10  [L3:18] PASS  look_around                   7131 ms  
+No message received on /zed/zed_node/obj_det/objects within 
+all:36       pass 9/10 (90%)  latency mean 14223 ms, median 10033 ms
+L1:5         pass 10/10 (100%)  latency mean 6059 ms, median 6059 ms
+L3:18        pass 10/10 (100%)  latency mean 7102 ms, median 7120 ms
+L2:10        pass 10/10 (100%)  latency mean 6373 ms, median 6388 ms
+L4:25        pass 9/10 (90%)  latency mean 8166 ms, median 8672 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_tev1-4b-q4_K_M/medium__sweep
+/20261116-103354_s1_tev1-4b-q4_K_M
+[rosbot] Benchmark finished.

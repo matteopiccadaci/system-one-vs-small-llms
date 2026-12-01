@@ -1,0 +1,89 @@
+# 2026-11-23T12:11:04 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_lfm2-5-thinking-1-2b-bf16/medium__sweep --note batch=look_around2_lfm2-5-thinking-1-2b-bf16 run=medium__sweep rename look_around --queries medium --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4453 MiB available; 'lfm2.5-thinking:1.2b-bf16' needs about 2859 MiB 
+(file 2235 MiB = 2.3 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_lfm2-5-thinking-1-2b-bf16/me
+dium__sweep/20261123-121109_llm_lfm2.5-thinking-1.2b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 5 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10   26.9 s  about 4.0 min in all
+    2/10   20.1 s
+    3/10   24.8 s
+    4/10   39.2 s
+    5/10   21.6 s
+    6/10   18.5 s
+    7/10   21.9 s
+    8/10   36.7 s
+    9/10   39.8 s
+   10/10   24.1 s
+determinism: {'requests': 10, 'text': 'What do you see?', 'choices': {'no_tool':
+10}, 'identical_choice': True, 'max_probability_diff': None, 'tool_set': 'L1'}
+[  1/50] medium       #1    FAIL  no_tool                      18324 ms
+[  2/50] medium       #1   [L1:5] FAIL  no_tool                      41430 ms
+[  3/50] medium       #1   [L3:18] FAIL  no_tool                      14173 ms
+[  4/50] medium       #1   [L2:10] FAIL  no_tool                      12616 ms
+[  5/50] medium       #1   [L4:25] FAIL  no_tool                      13385 ms
+[  6/50] medium       #2   [L2:10] FAIL  no_tool                      14720 ms
+[  7/50] medium       #2   [L1:5] FAIL  no_tool                      23382 ms
+[  8/50] medium       #2   [L3:18] FAIL  no_tool                       9667 ms
+[  9/50] medium       #2    FAIL  no_tool                      19716 ms
+[ 10/50] medium       #3   [L1:5] FAIL  no_tool                      36573 ms
+[ 11/50] medium       #2   [L4:25] PASS  look_around                  20991 ms
+[ 12/50] medium       #3   [L4:25] PASS  look_around                  17600 ms
+[ 13/50] medium       #3   [L3:18] FAIL  no_tool                      12453 ms
+[ 14/50] medium       #3    FAIL  no_tool                      15089 ms
+[ 15/50] medium       #4   [L1:5] FAIL  no_tool                      20298 ms
+[ 16/50] medium       #4   [L4:25] FAIL  no_tool                      15186 ms
+[ 17/50] medium       #3   [L2:10] FAIL  no_tool                      13579 ms
+[ 18/50] medium       #4   [L3:18] FAIL  no_tool                      17801 ms
+[ 19/50] medium       #4    PASS  look_around                  13107 ms
+[ 20/50] medium       #4   [L2:10] FAIL  no_tool                      13120 ms
+[ 21/50] medium       #5   [L2:10] FAIL  no_tool                      14740 ms
+[ 22/50] medium       #5   [L3:18] FAIL  no_tool                       9701 ms
+[ 23/50] medium       #5    FAIL  no_tool                      17590 ms
+[ 24/50] medium       #5   [L1:5] FAIL  no_tool                      40706 ms
+[ 25/50] medium       #6   [L1:5] FAIL  no_tool                      30895 ms
+[ 26/50] medium       #7   [L1:5] FAIL  no_tool                      22383 ms
+[ 27/50] medium       #6    FAIL  no_tool                      22798 ms
+[ 28/50] medium       #7    PASS  look_around                  22488 ms
+[ 29/50] medium       #5   [L4:25] FAIL  no_tool                      20080 ms
+[ 30/50] medium       #6   [L2:10] FAIL  no_tool                      12765 ms
+[ 31/50] medium       #6   [L3:18] FAIL  no_tool                      24157 ms
+[ 32/50] medium       #8    PASS  look_around                  14183 ms
+[ 33/50] medium       #8   [L1:5] FAIL  no_tool                      36008 ms
+[ 34/50] medium       #6   [L4:25] PASS  look_around                   9254 ms
+[ 35/50] medium       #7   [L2:10] FAIL  get_topics                   11206 ms
+[ 36/50] medium       #9   [L1:5] FAIL  no_tool                      19143 ms
+[ 37/50] medium       #9    PASS  look_around                  14224 ms
+[ 38/50] medium       #8   [L2:10] FAIL  no_tool                      17260 ms
+[ 39/50] medium       #7   [L4:25] FAIL  get_nodes                    16341 ms
+[ 40/50] medium       #7   [L3:18] FAIL  no_tool                      12726 ms
+[ 41/50] medium       #8   [L4:25] PASS  look_around                   8763 ms
+[ 42/50] medium       #9   [L2:10] FAIL  no_tool                      15581 ms
+[ 43/50] medium       #8   [L3:18] FAIL  no_tool                      12008 ms
+[ 44/50] medium       #9   [L4:25] FAIL  no_tool                      17373 ms
+[ 45/50] medium       #10  [L4:25] FAIL  get_nodes                    14009 ms
+[ 46/50] medium       #10  [L2:10] FAIL  no_tool                      19901 ms
+[ 47/50] medium       #10  [L1:5] FAIL  no_tool                      34718 ms
+[ 48/50] medium       #9   [L3:18] FAIL  -                              582 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 49/50] medium       #10   FAIL  no_tool                      54885 ms
+[ 50/50] medium       #10  [L3:18] FAIL  no_tool                      27719 ms
+all:36       pass 4/10 (40%)  latency mean 21241 ms, median 18324 ms
+L1:5         pass 0/10 (0%)  latency mean 30554 ms, median 34718 ms
+L3:18        pass 0/10 (0%)  latency mean 14099 ms, median 12726 ms
+L2:10        pass 0/10 (0%)  latency mean 14549 ms, median 14720 ms
+L4:25        pass 4/10 (40%)  latency mean 15298 ms, median 16341 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_lfm2-5-thinking-1-2b-bf16/me
+dium__sweep/20261123-121109_llm_lfm2.5-thinking-1.2b-bf16
+[rosbot] Benchmark finished.

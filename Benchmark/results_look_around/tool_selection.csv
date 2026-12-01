@@ -1,0 +1,170 @@
+model,backend,query,tool_order,tools_fingerprint,tool_set,tools_count,expected_tool,selected_tool,count,percentage
+granite4:350m,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,look_around,5,50.00
+granite4:350m,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,get_battery_state,3,30.00
+granite4:350m,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,no_tool,2,20.00
+granite4:350m,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,10,100.00
+granite4:350m,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,get_nodes,6,60.00
+granite4:350m,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,get_services,3,30.00
+granite4:350m,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,no_tool,1,10.00
+granite4:350m,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,9,90.00
+granite4:350m,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,get_nodes,1,10.00
+granite4:350m,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,get_node_details,4,40.00
+granite4:350m,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,get_message_details,3,30.00
+granite4:350m,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,look_around,2,20.00
+granite4:350m,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,get_action_status,1,10.00
+granite4:350m,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,10,100.00
+granite4:350m,llm,medium,shuffle,409054569af9afab,L4,25,look_around,get_node_details,6,60.00
+granite4:350m,llm,medium,shuffle,409054569af9afab,L4,25,look_around,no_tool,2,20.00
+granite4:350m,llm,medium,shuffle,409054569af9afab,L4,25,look_around,get_message_details,1,10.00
+granite4:350m,llm,medium,shuffle,409054569af9afab,L4,25,look_around,get_services,1,10.00
+granite4:350m,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,10,100.00
+granite4:350m,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_node_details,3,30.00
+granite4:350m,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_message_details,2,20.00
+granite4:350m,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_parameter,1,10.00
+granite4:350m,llm,medium,shuffle,121ada5db163c750,all,36,look_around,no_tool,1,10.00
+granite4:350m,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_parameter_details,1,10.00
+granite4:350m,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_parameters,1,10.00
+granite4:350m,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_services,1,10.00
+granite4:350m,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,10,100.00
+granite4:3b,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,look_around,9,90.00
+granite4:3b,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,(request failed),1,10.00
+granite4:3b,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,7,70.00
+granite4:3b,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,(request failed),3,30.00
+granite4:3b,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,9,90.00
+granite4:3b,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,(request failed),1,10.00
+granite4:3b,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,9,90.00
+granite4:3b,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,(request failed),1,10.00
+granite4:3b,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,look_around,8,80.00
+granite4:3b,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,(request failed),2,20.00
+granite4:3b,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,9,90.00
+granite4:3b,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,(request failed),1,10.00
+granite4:3b,llm,medium,shuffle,409054569af9afab,L4,25,look_around,look_around,9,90.00
+granite4:3b,llm,medium,shuffle,409054569af9afab,L4,25,look_around,(request failed),1,10.00
+granite4:3b,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,8,80.00
+granite4:3b,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,(request failed),2,20.00
+granite4:3b,llm,medium,shuffle,121ada5db163c750,all,36,look_around,look_around,7,70.00
+granite4:3b,llm,medium,shuffle,121ada5db163c750,all,36,look_around,no_tool,3,30.00
+granite4:3b,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,10,100.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,no_tool,10,100.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,10,100.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,no_tool,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,get_topics,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,no_tool,5,50.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,5,50.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,no_tool,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,(request failed),1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,6,60.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,no_tool,4,40.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,409054569af9afab,L4,25,look_around,no_tool,4,40.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,409054569af9afab,L4,25,look_around,look_around,4,40.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,409054569af9afab,L4,25,look_around,get_nodes,2,20.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,9,90.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,no_tool,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,121ada5db163c750,all,36,look_around,no_tool,6,60.00
+lfm2.5-thinking:1.2b-bf16,llm,medium,shuffle,121ada5db163c750,all,36,look_around,look_around,4,40.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,8,80.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,no_tool,1,10.00
+lfm2.5-thinking:1.2b-bf16,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,(request failed),1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,look_around,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,no_tool,1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,(request failed),1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,(request failed),2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,10,100.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,7,70.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,(request failed),3,30.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,look_around,9,90.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,(request failed),1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,(request failed),2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,409054569af9afab,L4,25,look_around,look_around,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,409054569af9afab,L4,25,look_around,(request failed),2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,9,90.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,(request failed),1,10.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,121ada5db163c750,all,36,look_around,look_around,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,medium,shuffle,121ada5db163c750,all,36,look_around,(request failed),2,20.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,8,80.00
+nemotron-3-nano:4b-q4_K_M,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,(request failed),2,20.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,look_around,10,100.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,10,100.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,8,80.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,(request failed),2,20.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,10,100.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,look_around,9,90.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,no_tool,1,10.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,10,100.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,409054569af9afab,L4,25,look_around,look_around,7,70.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,409054569af9afab,L4,25,look_around,no_tool,2,20.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,409054569af9afab,L4,25,look_around,get_topics,1,10.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,7,70.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,(request failed),3,30.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,121ada5db163c750,all,36,look_around,look_around,6,60.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_verified_robots_list,1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,121ada5db163c750,all,36,look_around,(request failed),1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_nodes,1,10.00
+qwen3.5:0.8b-bf16,llm,medium,shuffle,121ada5db163c750,all,36,look_around,no_tool,1,10.00
+qwen3.5:0.8b-bf16,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,10,100.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,look_around,9,90.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,191031f316c22d36,L1,5,look_around,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,9,90.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,4,40.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,(request failed),3,30.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,no_tool,2,20.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,get_services,1,10.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,9,90.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,29a5199383a4150f,L3,18,look_around,look_around,10,100.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,6,60.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,(request failed),4,40.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,409054569af9afab,L4,25,look_around,look_around,7,70.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,409054569af9afab,L4,25,look_around,(request failed),3,30.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,9,90.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,121ada5db163c750,all,36,look_around,look_around,8,80.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,121ada5db163c750,all,36,look_around,get_topics,1,10.00
+qwen3.5:2b-q8_0,llm,medium,shuffle,121ada5db163c750,all,36,look_around,(request failed),1,10.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,8,80.00
+qwen3.5:2b-q8_0,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,(request failed),2,20.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,(request failed),9,90.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,1,10.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,(request failed),7,70.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,3,30.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,(request failed),7,70.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,3,30.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,(request failed),6,60.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,4,40.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,(request failed),8,80.00
+qwen3.5:4b-q4_K_M,llm,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,2,20.00
+tev1:0.8b-bf16,s1,medium,shuffle,191031f316c22d36,L1,5,look_around,look_around,7,70.00
+tev1:0.8b-bf16,s1,medium,shuffle,191031f316c22d36,L1,5,look_around,no_tool,3,30.00
+tev1:0.8b-bf16,s1,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,10,100.00
+tev1:0.8b-bf16,s1,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,10,100.00
+tev1:0.8b-bf16,s1,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,10,100.00
+tev1:0.8b-bf16,s1,medium,shuffle,29a5199383a4150f,L3,18,look_around,look_around,10,100.00
+tev1:0.8b-bf16,s1,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,10,100.00
+tev1:0.8b-bf16,s1,medium,shuffle,409054569af9afab,L4,25,look_around,look_around,8,80.00
+tev1:0.8b-bf16,s1,medium,shuffle,409054569af9afab,L4,25,look_around,no_tool,2,20.00
+tev1:0.8b-bf16,s1,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,10,100.00
+tev1:0.8b-bf16,s1,medium,shuffle,121ada5db163c750,all,36,look_around,look_around,4,40.00
+tev1:0.8b-bf16,s1,medium,shuffle,121ada5db163c750,all,36,look_around,get_action_details,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,121ada5db163c750,all,36,look_around,subscribe_once,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,121ada5db163c750,all,36,look_around,get_parameter_details,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,121ada5db163c750,all,36,look_around,get_service_details,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,121ada5db163c750,all,36,look_around,analyze_previously_received_image,1,10.00
+tev1:0.8b-bf16,s1,medium,shuffle,121ada5db163c750,all,36,look_around,go_to_detected_object,1,10.00
+tev1:0.8b-bf16,s1,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,8,80.00
+tev1:0.8b-bf16,s1,see_en,shuffle,121ada5db163c750,all,36,look_around,get_action_status,1,10.00
+tev1:0.8b-bf16,s1,see_en,shuffle,121ada5db163c750,all,36,look_around,publish_for_durations,1,10.00
+tev1:4b-q4_K_M,s1,medium,shuffle,191031f316c22d36,L1,5,look_around,look_around,10,100.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,191031f316c22d36,L1,5,look_around,look_around,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,10,100.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,3cd4102d05ff38a2,L2,10,look_around,look_around,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,29a5199383a4150f,L3,18,look_around,look_around,10,100.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,29a5199383a4150f,L3,18,look_around,look_around,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,409054569af9afab,L4,25,look_around,look_around,9,90.00
+tev1:4b-q4_K_M,s1,medium,shuffle,409054569af9afab,L4,25,look_around,no_tool,1,10.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,409054569af9afab,L4,25,look_around,look_around,10,100.00
+tev1:4b-q4_K_M,s1,medium,shuffle,121ada5db163c750,all,36,look_around,look_around,9,90.00
+tev1:4b-q4_K_M,s1,medium,shuffle,121ada5db163c750,all,36,look_around,no_tool,1,10.00
+tev1:4b-q4_K_M,s1,see_en,shuffle,121ada5db163c750,all,36,look_around,look_around,10,100.00

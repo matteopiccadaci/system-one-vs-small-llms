@@ -1,0 +1,2 @@
+model,status,exit_code,batch,started_at,ended_at,detail
+granite4:350m,done,0,final_runs_retry_granite4-350m,2026-11-03T08:31:15,2026-11-03T08:39:11,1 attempt(s)

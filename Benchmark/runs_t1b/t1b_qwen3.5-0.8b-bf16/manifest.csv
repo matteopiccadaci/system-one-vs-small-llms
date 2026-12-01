@@ -1,0 +1,3 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_name__sweep__names,done,0,2026-11-27T02:51:40,2026-11-27T04:20:27,/home/husarion/benchmarks/t1b_qwen3.5-0.8b-bf16/tag-t1b_name__sweep__names/20261127-025144_llm_qwen3.5-0.8b-bf16
+tag-t1b_schema__sweep__schemas,done,0,2026-11-27T04:20:45,2026-11-27T05:00:20,/home/husarion/benchmarks/t1b_qwen3.5-0.8b-bf16/tag-t1b_schema__sweep__schemas/20261127-042049_llm_qwen3.5-0.8b-bf16

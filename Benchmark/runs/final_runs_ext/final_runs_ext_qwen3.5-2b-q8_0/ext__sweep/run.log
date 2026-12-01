@@ -1,0 +1,205 @@
+# 2026-11-03T10:59:44 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 2 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_ext/final_runs_ext_qwen3.5-2b-q8_0/ext__sweep --note batch=final_runs_ext_qwen3.5-2b-q8_0 run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4604 MiB available; 'qwen3.5:2b-q8_0' needs about 3215 MiB (file 2559 
+MiB = 2.7 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_ext/final_runs_ext_qwen3.5-2b-q8_0/ext__swe
+ep/20261103-105948_llm_qwen3.5-2b-q8_0
+tegrastats: recording
+144 request(s): 4 tool set(s) x 18 query(ies) x 2; at least 12 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/144] battery_en1  #1   [L3:18] PASS  get_battery_state             5587 ms
+[  2/144] goto_person_en #1   [L3:18] PASS  go_to_detected_object        12347 
+ms
+[  3/144] version_en   #1   [L1:10] PASS  detect_ros_version            5084 ms
+[  4/144] none_joke    #1   [L1:10] PASS  no_tool                       5777 ms
+[  5/144] battery_en1  #2   [L3:18] PASS  get_battery_state             6313 ms
+[  6/144] move_forward_en #1   [L4:25] PASS  move_robot                   15894 
+ms
+[  7/144] move_forward_en #1    FAIL  -                            10775 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  8/144] battery_en1  #1   [L4:25] PASS  get_battery_state            49387 ms
+[  9/144] stop_en2     #1   [L3:18] PASS  stop_robot                   14937 ms
+[ 10/144] battery_en2  #1   [L3:18] PASS  get_battery_state             5793 ms
+[ 11/144] none_hello   #1   [L3:18] PASS  no_tool                       5883 ms
+[ 12/144] stop_en2     #1   [L4:25] PASS  stop_robot                    8561 ms
+[ 13/144] services_en  #1    PASS  get_services                  8300 ms
+[ 14/144] stop_en2     #1   [L1:10] FAIL  -                            11198 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 15/144] goto_person_en #1   [L4:25] PASS  go_to_detected_object        56650 
+ms
+[ 16/144] move_forward_en #2   [L4:25] PASS  move_robot                   17608 
+ms
+[ 17/144] services_en  #1   [L1:10] PASS  get_services                  5093 ms
+[ 18/144] battery_en2  #1   [L4:25] PASS  get_battery_state             7346 ms
+[ 19/144] move_left_en #1   [L1:10] PASS  move_robot                   12397 ms
+[ 20/144] nodes_en1    #1   [L1:10] FAIL  -                            62251 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 21/144] goto_backpack_en #1   [L1:10] PASS  go_to_detected_object        54061
+ms
+[ 22/144] topics_en    #1   [L4:25] PASS  get_topics                    7114 ms
+[ 23/144] goto_person_en #2   [L4:25] PASS  go_to_detected_object        12941 
+ms
+[ 24/144] stop_en2     #2   [L3:18] PASS  stop_robot                    7996 ms
+[ 25/144] stop_en2     #2   [L1:10] PASS  stop_robot                    6651 ms
+[ 26/144] nodes_en1    #1   [L4:25] FAIL  -                            11112 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 27/144] stop_en1     #1   [L1:10] FAIL  no_tool                      58974 ms
+[ 28/144] nodes_en1    #1    PASS  get_nodes                     9098 ms
+[ 29/144] see_en       #1   [L1:10] PASS  get_zed_object_labels         4732 ms
+[ 30/144] battery_en2  #2   [L3:18] PASS  get_battery_state             6169 ms
+[ 31/144] goto_backpack_en #1   [L3:18] FAIL  get_zed_object_labels        18293
+ms
+[ 32/144] goto_backpack_en #1    FAIL  -                            11064 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 33/144] nodes_en2    #1   [L4:25] PASS  get_nodes                    47686 ms
+[ 34/144] none_geo     #1    PASS  no_tool                       8019 ms
+[ 35/144] version_en   #1   [L4:25] PASS  detect_ros_version            7455 ms
+[ 36/144] goto_person_en #1   [L1:10] PASS  go_to_detected_object         9069 
+ms
+[ 37/144] none_geo     #2    FAIL  -                            11131 ms  Ollama
+chat HTTP 500: an error was encountered while running
+[ 38/144] move_forward_en #1   [L1:10] PASS  move_robot                   53572 
+ms
+[ 39/144] none_geo     #1   [L1:10] PASS  no_tool                       9176 ms
+[ 40/144] actions_en   #1   [L3:18] PASS  get_actions                   6187 ms
+[ 41/144] see_en       #1   [L3:18] PASS  get_zed_object_labels         6533 ms
+[ 42/144] battery_en2  #1    PASS  get_battery_state             8456 ms
+[ 43/144] battery_en1  #2   [L4:25] FAIL  -                            12237 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 44/144] services_en  #1   [L3:18] PASS  get_services                 48112 ms
+[ 45/144] version_en   #2   [L4:25] PASS  detect_ros_version            6562 ms
+[ 46/144] nodes_en2    #1   [L1:10] PASS  get_nodes                     4143 ms
+[ 47/144] nodes_en2    #1    PASS  get_nodes                     6924 ms
+[ 48/144] goto_person_en #2   [L1:10] PASS  go_to_detected_object         8972 
+ms
+[ 49/144] nodes_en1    #2    PASS  get_nodes                    49361 ms
+[ 50/144] battery_en1  #1    PASS  get_battery_state             7165 ms
+[ 51/144] nodes_en1    #2   [L1:10] PASS  get_nodes                     4402 ms
+[ 52/144] goto_person_en #2   [L3:18] PASS  go_to_detected_object         9682 
+ms
+[ 53/144] topics_en    #1    FAIL  -                            11022 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 54/144] nodes_en1    #2   [L4:25] PASS  get_nodes                    50072 ms
+[ 55/144] battery_en2  #2    PASS  get_battery_state             7947 ms
+[ 56/144] move_left_en #1   [L4:25] PASS  move_robot                    8875 ms
+[ 57/144] see_en       #1   [L4:25] PASS  get_zed_object_labels        12136 ms
+[ 58/144] stop_en1     #2   [L1:10] FAIL  -                            11260 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 59/144] none_joke    #1   [L4:25] PASS  no_tool                      53304 ms
+[ 60/144] goto_person_en #1    PASS  go_to_detected_object        14568 ms
+[ 61/144] none_hello   #1    PASS  no_tool                       8580 ms
+[ 62/144] nodes_en2    #2   [L1:10] PASS  get_nodes                     4744 ms
+[ 63/144] services_en  #1   [L4:25] FAIL  -                            11651 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 64/144] topics_en    #1   [L3:18] PASS  get_topics                   49069 ms
+[ 65/144] move_left_en #1    PASS  move_robot                   11786 ms
+[ 66/144] move_left_en #2    PASS  move_robot                   10611 ms
+[ 67/144] see_en       #2   [L1:10] PASS  get_zed_object_labels         7555 ms
+[ 68/144] topics_en    #2   [L3:18] FAIL  -                            11205 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 69/144] nodes_en1    #1   [L3:18] PASS  get_nodes                    48796 ms
+[ 70/144] battery_en2  #1   [L1:10] PASS  get_battery_state             4913 ms
+[ 71/144] move_left_en #1   [L3:18] PASS  move_robot                    8783 ms
+[ 72/144] version_en   #1   [L3:18] PASS  detect_ros_version            7369 ms
+[ 73/144] none_geo     #1   [L4:25] PASS  no_tool                       6554 ms
+[ 74/144] none_joke    #1    PASS  no_tool                       9069 ms
+[ 75/144] stop_en2     #2   [L4:25] PASS  stop_robot                   51200 ms
+[ 76/144] stop_en1     #1   [L3:18] PASS  stop_robot                    9216 ms
+[ 77/144] none_joke    #1   [L3:18] PASS  no_tool                       5245 ms
+[ 78/144] battery_en1  #2    PASS  get_battery_state             6829 ms
+[ 79/144] none_hello   #1   [L1:10] FAIL  -                            11140 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 80/144] version_en   #2   [L1:10] PASS  detect_ros_version           49127 ms
+[ 81/144] none_hello   #2    PASS  no_tool                       8858 ms
+[ 82/144] stop_en1     #1    PASS  stop_robot                    8661 ms
+[ 83/144] actions_en   #1   [L1:10] PASS  get_actions                   6104 ms
+[ 84/144] nodes_en2    #1   [L3:18] FAIL  -                            10604 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 85/144] none_hello   #2   [L1:10] PASS  no_tool                      47944 ms
+[ 86/144] nodes_en2    #2    PASS  get_nodes                     6759 ms
+[ 87/144] move_left_en #2   [L3:18] PASS  move_robot                   11141 ms
+[ 88/144] none_joke    #2   [L4:25] PASS  no_tool                       9209 ms
+[ 89/144] topics_en    #1   [L1:10] PASS  get_topics                    4902 ms
+[ 90/144] actions_en   #1   [L4:25] FAIL  -                            11369 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 91/144] battery_en2  #2   [L4:25] PASS  get_battery_state            53095 ms
+[ 92/144] see_en       #1    PASS  get_zed_object_labels         8567 ms
+[ 93/144] see_en       #2   [L3:18] PASS  get_zed_object_labels         6696 ms
+[ 94/144] stop_en1     #1   [L4:25] FAIL  no_tool                       9045 ms
+[ 95/144] battery_en1  #1   [L1:10] PASS  get_battery_state             4941 ms
+[ 96/144] topics_en    #2   [L1:10] FAIL  -                            11310 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 97/144] none_hello   #1   [L4:25] PASS  no_tool                      52454 ms
+[ 98/144] services_en  #2   [L1:10] PASS  get_services                  3429 ms
+[ 99/144] none_joke    #2   [L1:10] PASS  no_tool                       4478 ms
+[100/144] none_joke    #2    PASS  no_tool                       8447 ms
+[101/144] stop_en1     #2   [L3:18] PASS  stop_robot                   10638 ms
+[102/144] move_forward_en #1   [L3:18] FAIL  -                            15777 
+ms  Ollama chat HTTP 500: an error was encountered while running
+[103/144] none_geo     #1   [L3:18] PASS  no_tool                      50460 ms
+[104/144] move_left_en #2   [L1:10] PASS  move_robot                    8527 ms
+[105/144] actions_en   #2   [L4:25] PASS  get_actions                   7016 ms
+[106/144] services_en  #2   [L4:25] PASS  get_services                  6200 ms
+[107/144] nodes_en2    #2   [L3:18] PASS  get_nodes                     5611 ms
+[108/144] move_forward_en #2    FAIL  -                            21198 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[109/144] actions_en   #2   [L3:18] PASS  get_actions                  49971 ms
+[110/144] actions_en   #1    PASS  get_actions                   7260 ms
+[111/144] none_geo     #2   [L3:18] PASS  no_tool                       5165 ms
+[112/144] move_forward_en #2   [L3:18] PASS  move_robot                   15576 
+ms
+[113/144] services_en  #2   [L3:18] PASS  get_services                  6742 ms
+[114/144] see_en       #2   [L4:25] FAIL  -                            11007 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[115/144] topics_en    #2    PASS  get_topics                   49660 ms
+[116/144] actions_en   #2   [L1:10] PASS  get_actions                   5399 ms
+[117/144] stop_en1     #2   [L4:25] FAIL  no_tool                      15975 ms
+[118/144] battery_en2  #2   [L1:10] PASS  get_battery_state             4907 ms
+[119/144] nodes_en1    #2   [L3:18] PASS  get_nodes                     4933 ms
+[120/144] goto_backpack_en #2   [L1:10] FAIL  -                            11393
+ms  Ollama chat HTTP 500: an error was encountered while running
+[121/144] services_en  #2    PASS  get_services                 51406 ms
+[122/144] version_en   #1    PASS  detect_ros_version            7341 ms
+[123/144] version_en   #2    PASS  detect_ros_version            7962 ms
+[124/144] goto_backpack_en #1   [L4:25] PASS  go_to_detected_object        13870
+ms
+[125/144] none_joke    #2   [L3:18] FAIL  -                            12169 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[126/144] actions_en   #2    PASS  get_actions                  49620 ms
+[127/144] goto_backpack_en #2    PASS  go_to_detected_object        13919 ms
+[128/144] version_en   #2   [L3:18] PASS  detect_ros_version            5789 ms
+[129/144] move_forward_en #2   [L1:10] PASS  move_robot                    9010 
+ms
+[130/144] stop_en2     #1    FAIL  -                            11091 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[131/144] topics_en    #2   [L4:25] PASS  get_topics                   46124 ms
+[132/144] none_geo     #2   [L1:10] PASS  no_tool                       5212 ms
+[133/144] stop_en1     #2    FAIL  no_tool                      18088 ms
+[134/144] goto_backpack_en #2   [L3:18] FAIL  get_action_details            6627
+ms
+[135/144] goto_backpack_en #2   [L4:25] FAIL  -                            11181
+ms  Ollama chat HTTP 500: an error was encountered while running
+[136/144] see_en       #2    PASS  get_zed_object_labels        58173 ms
+[137/144] nodes_en2    #2   [L4:25] PASS  get_nodes                     6747 ms
+[138/144] none_hello   #2   [L4:25] PASS  no_tool                       6812 ms
+[139/144] goto_person_en #2    PASS  go_to_detected_object         8203 ms
+[140/144] stop_en2     #2    FAIL  -                            11207 ms  Ollama
+chat HTTP 500: an error was encountered while running
+[141/144] none_hello   #2   [L3:18] PASS  no_tool                      50925 ms
+[142/144] battery_en1  #2   [L1:10] PASS  get_battery_state             5117 ms
+[143/144] none_geo     #2   [L4:25] PASS  no_tool                       8769 ms
+[144/144] move_left_en #2   [L4:25] PASS  move_robot                    9063 ms
+L3:18        pass 30/36 (83%)  latency mean 15621 ms, median 9216 ms
+L1:10        pass 29/36 (81%)  latency mean 14916 ms, median 7555 ms
+L4:25        pass 28/36 (78%)  latency mean 20341 ms, median 11369 ms
+all:36       pass 28/36 (78%)  latency mean 15753 ms, median 9098 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_ext/final_runs_ext_qwen3.5-2b-q8_0/ext__swe
+ep/20261103-105948_llm_qwen3.5-2b-q8_0
+[rosbot] Benchmark finished.

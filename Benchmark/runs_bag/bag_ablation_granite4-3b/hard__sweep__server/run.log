@@ -1,0 +1,78 @@
+# 2026-11-04T10:43:57 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --schema-variant server --selection-only --require-tegrastats --out /home/husarion/benchmarks/bag_ablation_granite4-3b/hard__sweep__server --note batch=bag_ablation_granite4-3b run=hard__sweep__server --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5591 MiB available; 'granite4:3b' needs about 2602 MiB (file 2002 MiB = 
+2.1 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/bag_ablation_granite4-3b/hard__sweep__server/20261104-
+104400_llm_granite4-3b
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] hard         #1    FAIL  get_verified_robots_list      9000 ms
+[  2/50] hard         #1   [L1:5] FAIL  go_to_detected_object         2977 ms
+[  3/50] hard         #1   [L3:18] FAIL  go_to_detected_object         4082 ms
+[  4/50] hard         #1   [L2:10] FAIL  go_to_detected_object         3263 ms
+[  5/50] hard         #1   [L4:25] PASS  go_to_detected_object         6862 ms
+[  6/50] hard         #2   [L2:10] FAIL  go_to_detected_object         2909 ms
+[  7/50] hard         #2   [L1:5] FAIL  go_to_detected_object         2829 ms
+[  8/50] hard         #2   [L3:18] PASS  go_to_detected_object         4117 ms
+[  9/50] hard         #2    FAIL  get_topics                    8456 ms
+[ 10/50] hard         #3   [L1:5] FAIL  go_to_detected_object         2855 ms
+[ 11/50] hard         #2   [L4:25] FAIL  go_to_detected_object         6912 ms
+[ 12/50] hard         #3   [L4:25] FAIL  get_zed_object_labels         8552 ms
+[ 13/50] hard         #3   [L3:18] FAIL  -                              820 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 14/50] hard         #3    PASS  go_to_detected_object        42752 ms
+[ 15/50] hard         #4   [L1:5] FAIL  go_to_detected_object         2944 ms
+[ 16/50] hard         #4   [L4:25] PASS  go_to_detected_object         7229 ms
+[ 17/50] hard         #3   [L2:10] FAIL  go_to_detected_object         3380 ms
+[ 18/50] hard         #4   [L3:18] PASS  go_to_detected_object         4046 ms
+[ 19/50] hard         #4    FAIL  get_action_details            9207 ms
+[ 20/50] hard         #4   [L2:10] FAIL  go_to_detected_object         3803 ms
+[ 21/50] hard         #5   [L2:10] FAIL  go_to_detected_object         3210 ms
+[ 22/50] hard         #5   [L3:18] FAIL  go_to_detected_object         4059 ms
+[ 23/50] hard         #5    FAIL  get_topics                    8549 ms
+[ 24/50] hard         #5   [L1:5] FAIL  go_to_detected_object         2716 ms
+[ 25/50] hard         #6   [L1:5] FAIL  go_to_detected_object         2427 ms
+[ 26/50] hard         #7   [L1:5] FAIL  go_to_detected_object         2083 ms
+[ 27/50] hard         #6    FAIL  get_topics                    8517 ms
+[ 28/50] hard         #7    FAIL  -                              581 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 29/50] hard         #5   [L4:25] PASS  go_to_detected_object        38102 ms
+[ 30/50] hard         #6   [L2:10] FAIL  go_to_detected_object         3295 ms
+[ 31/50] hard         #6   [L3:18] PASS  go_to_detected_object         4018 ms
+[ 32/50] hard         #8    FAIL  get_verified_robots_list      8790 ms
+[ 33/50] hard         #8   [L1:5] FAIL  go_to_detected_object         2902 ms
+[ 34/50] hard         #6   [L4:25] PASS  go_to_detected_object         6922 ms
+[ 35/50] hard         #7   [L2:10] FAIL  go_to_detected_object         2890 ms
+[ 36/50] hard         #9   [L1:5] FAIL  go_to_detected_object         2516 ms
+[ 37/50] hard         #9    FAIL  go_to_detected_object         9036 ms
+[ 38/50] hard         #8   [L2:10] FAIL  -                            10483 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 39/50] hard         #7   [L4:25] FAIL  get_zed_object_labels        37999 ms
+[ 40/50] hard         #7   [L3:18] PASS  go_to_detected_object         4094 ms
+[ 41/50] hard         #8   [L4:25] PASS  go_to_detected_object         6893 ms
+[ 42/50] hard         #9   [L2:10] FAIL  go_to_detected_object         3343 ms
+[ 43/50] hard         #8   [L3:18] FAIL  go_to_detected_object         4123 ms
+[ 44/50] hard         #9   [L4:25] PASS  go_to_detected_object         6908 ms
+[ 45/50] hard         #10  [L4:25] FAIL  go_to_detected_object         6942 ms
+[ 46/50] hard         #10  [L2:10] FAIL  -                            10430 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 47/50] hard         #10  [L1:5] FAIL  go_to_detected_object        33217 ms
+[ 48/50] hard         #9   [L3:18] FAIL  go_to_detected_object         3968 ms
+[ 49/50] hard         #10   FAIL  get_topics                    8588 ms
+[ 50/50] hard         #10  [L3:18] FAIL  go_to_detected_object         4181 ms
+all:36       pass 1/10 (10%)  latency mean 11348 ms, median 8790 ms
+L1:5         pass 0/10 (0%)  latency mean 5746 ms, median 2855 ms
+L3:18        pass 4/10 (40%)  latency mean 3751 ms, median 4082 ms
+L2:10        pass 0/10 (0%)  latency mean 4701 ms, median 3343 ms
+L4:25        pass 6/10 (60%)  latency mean 13332 ms, median 6942 ms
+Saved in 
+/home/husarion/benchmarks/bag_ablation_granite4-3b/hard__sweep__server/20261104-
+104400_llm_granite4-3b
+[rosbot] Benchmark finished.

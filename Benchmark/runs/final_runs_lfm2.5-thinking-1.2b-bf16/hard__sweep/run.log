@@ -1,0 +1,76 @@
+# 2026-10-29T20:58:36 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/hard__sweep --note batch=final_runs_lfm2.5-thinking-1.2b-bf16 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1763 MiB available with 'lfm2.5-thinking:1.2b-bf16' already loaded (file
+2235 MiB = 2.3 GB).
+Run folder: 
+/home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/hard__sweep/20261
+029-205841_llm_lfm2.5-thinking-1.2b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] hard         #1    PASS  go_to_detected_object        20439 ms
+[  2/50] hard         #1   [L1:5] FAIL  no_tool                      39328 ms
+[  3/50] hard         #1   [L3:18] PASS  go_to_detected_object        15913 ms
+[  4/50] hard         #1   [L2:10] PASS  go_to_detected_object         9036 ms
+[  5/50] hard         #1   [L4:25] PASS  go_to_detected_object        20306 ms
+[  6/50] hard         #2   [L2:10] PASS  go_to_detected_object        23817 ms
+[  7/50] hard         #2   [L1:5] PASS  go_to_detected_object        25965 ms
+[  8/50] hard         #2   [L3:18] PASS  go_to_detected_object        19596 ms
+[  9/50] hard         #2    PASS  go_to_detected_object        13353 ms
+[ 10/50] hard         #3   [L1:5] FAIL  no_tool                      21078 ms
+[ 11/50] hard         #2   [L4:25] PASS  go_to_detected_object         9133 ms
+[ 12/50] hard         #3   [L4:25] FAIL  move_robot                   35464 ms
+[ 13/50] hard         #3   [L3:18] PASS  go_to_detected_object        26258 ms
+[ 14/50] hard         #3    PASS  go_to_detected_object        13425 ms
+[ 15/50] hard         #4   [L1:5] FAIL  no_tool                      22890 ms
+[ 16/50] hard         #4   [L4:25] PASS  go_to_detected_object        29595 ms
+[ 17/50] hard         #3   [L2:10] PASS  go_to_detected_object         9326 ms
+[ 18/50] hard         #4   [L3:18] PASS  go_to_detected_object        13094 ms
+[ 19/50] hard         #4    PASS  go_to_detected_object        20115 ms
+[ 20/50] hard         #4   [L2:10] PASS  go_to_detected_object        17498 ms
+[ 21/50] hard         #5   [L2:10] FAIL  no_tool                      80414 ms
+[ 22/50] hard         #5   [L3:18] PASS  go_to_detected_object        14179 ms
+[ 23/50] hard         #5    PASS  go_to_detected_object        27186 ms
+[ 24/50] hard         #5   [L1:5] FAIL  no_tool                      19214 ms
+[ 25/50] hard         #6   [L1:5] FAIL  no_tool                      16678 ms
+[ 26/50] hard         #7   [L1:5] FAIL  no_tool                      50703 ms
+[ 27/50] hard         #6    PASS  go_to_detected_object        20575 ms
+[ 28/50] hard         #7    FAIL  -                            10642 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 29/50] hard         #5   [L4:25] FAIL  -                           120116 ms  
+Chat request timed out: no answer after 120 s (ReadTimeout).
+[ 30/50] hard         #6   [L2:10] PASS  go_to_detected_object        17321 ms
+[ 31/50] hard         #6   [L3:18] PASS  go_to_detected_object        10253 ms
+[ 32/50] hard         #8    PASS  go_to_detected_object        14710 ms
+[ 33/50] hard         #8   [L1:5] FAIL  no_tool                      21318 ms
+[ 34/50] hard         #6   [L4:25] PASS  go_to_detected_object        30912 ms
+[ 35/50] hard         #7   [L2:10] PASS  go_to_detected_object        16513 ms
+[ 36/50] hard         #9   [L1:5] FAIL  no_tool                      63688 ms
+[ 37/50] hard         #9    PASS  go_to_detected_object        13238 ms
+[ 38/50] hard         #8   [L2:10] PASS  go_to_detected_object        18755 ms
+[ 39/50] hard         #7   [L4:25] PASS  go_to_detected_object        24629 ms
+[ 40/50] hard         #7   [L3:18] PASS  go_to_detected_object        15170 ms
+[ 41/50] hard         #8   [L4:25] PASS  go_to_detected_object        15422 ms
+[ 42/50] hard         #9   [L2:10] PASS  go_to_detected_object        17533 ms
+[ 43/50] hard         #8   [L3:18] PASS  go_to_detected_object        14550 ms
+[ 44/50] hard         #9   [L4:25] PASS  go_to_detected_object        14411 ms
+[ 45/50] hard         #10  [L4:25] PASS  go_to_detected_object        16860 ms
+[ 46/50] hard         #10  [L2:10] PASS  go_to_detected_object        14330 ms
+[ 47/50] hard         #10  [L1:5] FAIL  no_tool                      44097 ms
+[ 48/50] hard         #9   [L3:18] PASS  go_to_detected_object        16550 ms
+[ 49/50] hard         #10   PASS  go_to_detected_object        25793 ms
+[ 50/50] hard         #10  [L3:18] PASS  go_to_detected_object        12916 ms
+all:36       pass 9/10 (90%)  latency mean 17948 ms, median 20115 ms
+L1:5         pass 1/10 (10%)  latency mean 32496 ms, median 25965 ms
+L3:18        pass 10/10 (100%)  latency mean 15848 ms, median 15170 ms
+L2:10        pass 9/10 (90%)  latency mean 22454 ms, median 17498 ms
+L4:25        pass 8/10 (80%)  latency mean 31685 ms, median 24629 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/hard__sweep/20261
+029-205841_llm_lfm2.5-thinking-1.2b-bf16
+[rosbot] Benchmark finished.

@@ -1,0 +1,11 @@
+model,status,exit_code,batch,started_at,ended_at,detail
+tev1:4b-q4_K_M,done,0,t1b_tev1-4b-q4_K_M,2026-11-26T20:36:08,2026-11-26T22:27:45,1 attempt(s)
+d1:3b,done,0,t1b_d1-3b,2026-11-26T22:27:45,2026-11-27T01:02:55,1 attempt(s)
+granite4:3b,done,0,t1b_granite4-3b,2026-11-27T01:02:55,2026-11-27T02:18:41,1 attempt(s)
+granite4:3b#2,done,0,t1b_granite4-3b,2026-11-27T02:18:41,2026-11-27T02:48:36,1 attempt(s)
+qwen3.5:0.8b-bf16,done,0,t1b_qwen3.5-0.8b-bf16,2026-11-27T02:48:36,2026-11-27T04:20:34,1 attempt(s)
+qwen3.5:0.8b-bf16#2,done,0,t1b_qwen3.5-0.8b-bf16,2026-11-27T04:20:34,2026-11-27T05:00:27,1 attempt(s)
+granite4:350m,done,0,t1b_granite4-350m,2026-11-27T05:00:27,2026-11-27T05:44:43,1 attempt(s)
+granite4:350m#2,done,0,t1b_granite4-350m,2026-11-27T05:44:43,2026-11-27T05:55:40,1 attempt(s)
+lfm2.5-thinking:1.2b-bf16,done,0,t1b_lfm2.5-thinking-1.2b-bf16,2026-11-27T05:55:40,2026-11-27T07:45:22,1 attempt(s)
+lfm2.5-thinking:1.2b-bf16#2,done,0,t1b_lfm2.5-thinking-1.2b-bf16,2026-11-27T07:45:22,2026-11-27T09:07:37,1 attempt(s)

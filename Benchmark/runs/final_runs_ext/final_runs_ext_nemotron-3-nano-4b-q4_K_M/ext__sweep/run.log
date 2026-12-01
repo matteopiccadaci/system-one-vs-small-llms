@@ -1,0 +1,220 @@
+# 2026-11-03T11:57:57 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 2 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_ext/final_runs_ext_nemotron-3-nano-4b-q4_K_M/ext__sweep --note batch=final_runs_ext_nemotron-3-nano-4b-q4_K_M run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4906 MiB available; 'nemotron-3-nano:4b-q4_K_M' needs about 3377 MiB 
+(file 2706 MiB = 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_ext/final_runs_ext_nemotron-3-nano-4b-q4_K_
+M/ext__sweep/20261103-115801_llm_nemotron-3-nano-4b-q4_K_M
+tegrastats: recording
+144 request(s): 4 tool set(s) x 18 query(ies) x 2; at least 12 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/144] battery_en1  #1   [L3:18] FAIL  get_vehicle_battery_state      7689 ms
+Unknown tool: get_vehicle_battery_state
+[  2/144] goto_person_en #1   [L3:18] FAIL  -                             4883 
+ms  Ollama chat HTTP 500: an error was encountered while running
+[  3/144] version_en   #1   [L1:10] PASS  detect_ros_version           43404 ms
+[  4/144] none_joke    #1   [L1:10] PASS  no_tool                       5938 ms
+[  5/144] battery_en1  #2   [L3:18] PASS  get_battery_state             6798 ms
+[  6/144] move_forward_en #1   [L4:25] FAIL  -                            11167 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  7/144] move_forward_en #1    PASS  move_robot                   65851 ms
+[  8/144] battery_en1  #1   [L4:25] PASS  get_battery_state            12884 ms
+[  9/144] stop_en2     #1   [L3:18] FAIL  -                            11148 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 10/144] battery_en2  #1   [L3:18] PASS  get_battery_state            46381 ms
+[ 11/144] none_hello   #1   [L3:18] PASS  no_tool                       6447 ms
+[ 12/144] stop_en2     #1   [L4:25] FAIL  -                            10636 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/144] services_en  #1    PASS  get_services                 52403 ms
+[ 14/144] stop_en2     #1   [L1:10] PASS  stop_robot                    4639 ms
+[ 15/144] goto_person_en #1   [L4:25] FAIL  -                            10627 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 16/144] move_forward_en #2   [L4:25] PASS  move_robot                   51990 
+ms
+[ 17/144] services_en  #1   [L1:10] PASS  get_services                  4473 ms
+[ 18/144] battery_en2  #1   [L4:25] FAIL  -                            10536 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 19/144] move_left_en #1   [L1:10] PASS  move_robot                   45374 ms
+[ 20/144] nodes_en1    #1   [L1:10] PASS  get_nodes                     4440 ms
+[ 21/144] goto_backpack_en #1   [L1:10] FAIL  get_zed_object_labels         7284
+ms
+[ 22/144] topics_en    #1   [L4:25] FAIL  -                            50053 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[ 23/144] goto_person_en #2   [L4:25] PASS  go_to_detected_object        19282 
+ms
+[ 24/144] stop_en2     #2   [L3:18] FAIL  -                             4918 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 25/144] stop_en2     #2   [L1:10] PASS  stop_robot                   42546 ms
+[ 26/144] nodes_en1    #1   [L4:25] PASS  get_nodes                    11202 ms
+[ 27/144] stop_en1     #1   [L1:10] FAIL  -                             4695 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 28/144] nodes_en1    #1    PASS  get_nodes                    51513 ms
+[ 29/144] see_en       #1   [L1:10] PASS  get_zed_object_labels         7830 ms
+[ 30/144] battery_en2  #2   [L3:18] FAIL  get_brand_state               7027 ms 
+Unknown tool: get_brand_state
+[ 31/144] goto_backpack_en #1   [L3:18] FAIL  get_zed_object_labels        12576
+ms
+[ 32/144] goto_backpack_en #1    FAIL  get_zed_object_labels        16507 ms
+[ 33/144] nodes_en2    #1   [L4:25] PASS  get_nodes                    11176 ms
+[ 34/144] none_geo     #1    PASS  no_tool                      14736 ms
+[ 35/144] version_en   #1   [L4:25] FAIL  -                            11583 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[ 36/144] goto_person_en #1   [L1:10] FAIL  get_zed_object_labels         8034 
+ms
+[ 37/144] none_geo     #2    FAIL  -                              930 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 38/144] move_forward_en #1   [L1:10] PASS  move_robot                   49391 
+ms
+[ 39/144] none_geo     #1   [L1:10] PASS  no_tool                      11317 ms
+[ 40/144] actions_en   #1   [L3:18] PASS  get_actions                   6607 ms
+[ 41/144] see_en       #1   [L3:18] PASS  get_zed_object_labels        13285 ms
+[ 42/144] battery_en2  #1    PASS  get_battery_state            16319 ms
+[ 43/144] battery_en1  #2   [L4:25] PASS  get_battery_state            11873 ms
+[ 44/144] services_en  #1   [L3:18] PASS  get_services                  7341 ms
+[ 45/144] version_en   #2   [L4:25] PASS  detect_ros_version           12284 ms
+[ 46/144] nodes_en2    #1   [L1:10] FAIL  -                            10608 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 47/144] nodes_en2    #1    PASS  get_nodes                    51709 ms
+[ 48/144] goto_person_en #2   [L1:10] PASS  go_to_detected_object         9498 
+ms
+[ 49/144] nodes_en1    #2    FAIL  -                            14525 ms  Ollama
+chat HTTP 500: XML syntax error on line 5: element <f
+[ 50/144] battery_en1  #1    FAIL  get_robot_battery_state      16960 ms  
+Unknown tool: get_robot_battery_state
+[ 51/144] nodes_en1    #2   [L1:10] PASS  get_nodes                     4748 ms
+[ 52/144] goto_person_en #2   [L3:18] PASS  go_to_detected_object        11495 
+ms
+[ 53/144] topics_en    #1    FAIL  -                            10714 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 54/144] nodes_en1    #2   [L4:25] FAIL  -                            49014 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[ 55/144] battery_en2  #2    PASS  get_battery_state            15961 ms
+[ 56/144] move_left_en #1   [L4:25] PASS  move_robot                   12516 ms
+[ 57/144] see_en       #1   [L4:25] PASS  get_zed_object_labels        14574 ms
+[ 58/144] stop_en1     #2   [L1:10] PASS  stop_robot                    4873 ms
+[ 59/144] none_joke    #1   [L4:25] PASS  no_tool                      23329 ms
+[ 60/144] goto_person_en #1    FAIL  -                            10757 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 61/144] none_hello   #1    PASS  no_tool                      54410 ms
+[ 62/144] nodes_en2    #2   [L1:10] PASS  get_nodes                     4941 ms
+[ 63/144] services_en  #1   [L4:25] PASS  get_services                 11334 ms
+[ 64/144] topics_en    #1   [L3:18] FAIL  -                             6652 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[ 65/144] move_left_en #1    PASS  move_robot                   16769 ms
+[ 66/144] move_left_en #2    PASS  move_robot                   17095 ms
+[ 67/144] see_en       #2   [L1:10] FAIL  -                            10555 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 68/144] topics_en    #2   [L3:18] PASS  get_topics                   43569 ms
+[ 69/144] nodes_en1    #1   [L3:18] PASS  get_nodes                     7760 ms
+[ 70/144] battery_en2  #1   [L1:10] FAIL  get_robot_battery_status      7791 ms 
+Unknown tool: get_robot_battery_status
+[ 71/144] move_left_en #1   [L3:18] PASS  move_robot                   13590 ms
+[ 72/144] version_en   #1   [L3:18] PASS  detect_ros_version            7040 ms
+[ 73/144] none_geo     #1   [L4:25] PASS  no_tool                      13211 ms
+[ 74/144] none_joke    #1    PASS  no_tool                      16031 ms
+[ 75/144] stop_en2     #2   [L4:25] FAIL  -                            10558 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 76/144] stop_en1     #1   [L3:18] PASS  stop_robot                   44502 ms
+[ 77/144] none_joke    #1   [L3:18] PASS  no_tool                       7362 ms
+[ 78/144] battery_en1  #2    PASS  get_battery_state            15981 ms
+[ 79/144] none_hello   #1   [L1:10] PASS  no_tool                       5650 ms
+[ 80/144] version_en   #2   [L1:10] PASS  detect_ros_version            4532 ms
+[ 81/144] none_hello   #2    PASS  no_tool                      14214 ms
+[ 82/144] stop_en1     #1    FAIL  -                            10710 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 83/144] actions_en   #1   [L1:10] PASS  get_actions                  42783 ms
+[ 84/144] nodes_en2    #1   [L3:18] PASS  get_nodes                     5986 ms
+[ 85/144] none_hello   #2   [L1:10] PASS  no_tool                       5220 ms
+[ 86/144] nodes_en2    #2    PASS  get_nodes                    13835 ms
+[ 87/144] move_left_en #2   [L3:18] PASS  move_robot                   11564 ms
+[ 88/144] none_joke    #2   [L4:25] PASS  no_tool                      12456 ms
+[ 89/144] topics_en    #1   [L1:10] FAIL  -                            10588 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 90/144] actions_en   #1   [L4:25] FAIL  -                            50010 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[ 91/144] battery_en2  #2   [L4:25] PASS  get_battery_state            11060 ms
+[ 92/144] see_en       #1    PASS  get_zed_object_labels        19235 ms
+[ 93/144] see_en       #2   [L3:18] PASS  get_zed_object_labels        10981 ms
+[ 94/144] stop_en1     #1   [L4:25] PASS  stop_robot                   10633 ms
+[ 95/144] battery_en1  #1   [L1:10] PASS  get_battery_state             6229 ms
+[ 96/144] topics_en    #2   [L1:10] FAIL  -                            10496 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 97/144] none_hello   #1   [L4:25] PASS  no_tool                      49304 ms
+[ 98/144] services_en  #2   [L1:10] PASS  get_services                  8021 ms
+[ 99/144] none_joke    #2   [L1:10] PASS  no_tool                       5871 ms
+[100/144] none_joke    #2    PASS  no_tool                      16796 ms
+[101/144] stop_en1     #2   [L3:18] FAIL  -                             7212 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[102/144] move_forward_en #1   [L3:18] PASS  move_robot                   11630 
+ms
+[103/144] none_geo     #1   [L3:18] FAIL  -                            10529 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[104/144] move_left_en #2   [L1:10] PASS  move_robot                   47901 ms
+[105/144] actions_en   #2   [L4:25] FAIL  get_robot_info               13040 ms 
+Unknown tool: get_robot_info
+[106/144] services_en  #2   [L4:25] PASS  get_services                 11389 ms
+[107/144] nodes_en2    #2   [L3:18] PASS  get_nodes                     6062 ms
+[108/144] move_forward_en #2    PASS  move_robot                   19886 ms
+[109/144] actions_en   #2   [L3:18] FAIL  -                            10649 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[110/144] actions_en   #1    PASS  get_actions                  52102 ms
+[111/144] none_geo     #2   [L3:18] PASS  no_tool                       8275 ms
+[112/144] move_forward_en #2   [L3:18] PASS  move_robot                   11813 
+ms
+[113/144] services_en  #2   [L3:18] PASS  get_services                  7194 ms
+[114/144] see_en       #2   [L4:25] PASS  get_zed_object_labels        16344 ms
+[115/144] topics_en    #2    FAIL  -                            21300 ms  Ollama
+chat HTTP 500: an error was encountered while running
+[116/144] actions_en   #2   [L1:10] PASS  get_actions                  42421 ms
+[117/144] stop_en1     #2   [L4:25] FAIL  -                            14753 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[118/144] battery_en2  #2   [L1:10] PASS  get_battery_state             5062 ms
+[119/144] nodes_en1    #2   [L3:18] PASS  get_nodes                     6986 ms
+[120/144] goto_backpack_en #2   [L1:10] FAIL  get_zed_object_labels         8976
+ms
+[121/144] services_en  #2    PASS  get_services                 14855 ms
+[122/144] version_en   #1    FAIL  -                            10622 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[123/144] version_en   #2    PASS  detect_ros_version           51874 ms
+[124/144] goto_backpack_en #1   [L4:25] PASS  go_to_detected_object        23213
+ms
+[125/144] none_joke    #2   [L3:18] PASS  no_tool                       9229 ms
+[126/144] actions_en   #2    PASS  get_actions                  14890 ms
+[127/144] goto_backpack_en #2    FAIL  get_zed_object_labels        23680 ms
+[128/144] version_en   #2   [L3:18] FAIL  -                            10571 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[129/144] move_forward_en #2   [L1:10] PASS  move_robot                   45953 
+ms
+[130/144] stop_en2     #1    PASS  stop_robot                   15399 ms
+[131/144] topics_en    #2   [L4:25] FAIL  -                            10807 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[132/144] none_geo     #2   [L1:10] PASS  no_tool                       5433 ms
+[133/144] stop_en1     #2    PASS  stop_robot                   14468 ms
+[134/144] goto_backpack_en #2   [L3:18] FAIL  -                            10674
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[135/144] goto_backpack_en #2   [L4:25] PASS  go_to_detected_object        56150
+ms
+[136/144] see_en       #2    PASS  get_zed_object_labels        15795 ms
+[137/144] nodes_en2    #2   [L4:25] FAIL  -                            10648 ms 
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[138/144] none_hello   #2   [L4:25] PASS  no_tool                      13898 ms
+[139/144] goto_person_en #2    PASS  go_to_detected_object        17736 ms
+[140/144] stop_en2     #2    FAIL  -                            10674 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[141/144] none_hello   #2   [L3:18] PASS  no_tool                      45948 ms
+[142/144] battery_en1  #2   [L1:10] PASS  get_battery_state             5495 ms
+[143/144] none_geo     #2   [L4:25] PASS  no_tool                      11912 ms
+[144/144] move_left_en #2   [L4:25] PASS  move_robot                   14434 ms
+L3:18        pass 24/36 (67%)  latency mean 12844 ms, median 9229 ms
+L1:10        pass 27/36 (75%)  latency mean 15361 ms, median 7830 ms
+L4:25        pass 23/36 (64%)  latency mean 19441 ms, median 12516 ms
+all:36       pass 25/36 (69%)  latency mean 22701 ms, median 16319 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_ext/final_runs_ext_nemotron-3-nano-4b-q4_K_
+M/ext__sweep/20261103-115801_llm_nemotron-3-nano-4b-q4_K_M
+[rosbot] Benchmark finished.

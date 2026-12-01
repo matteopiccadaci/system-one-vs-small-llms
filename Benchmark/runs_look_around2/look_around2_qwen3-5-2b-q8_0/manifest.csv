@@ -1,0 +1,3 @@
+label,status,exit_code,started_at,ended_at,run_folder
+medium__sweep,done,0,2026-11-17T10:27:48,2026-11-17T10:49:00,/home/husarion/benchmarks_look_around2/look_around2_qwen3-5-2b-q8_0/medium__sweep/20261117-102752_llm_qwen3.5-2b-q8_0
+id-see_en__sweep,done,0,2026-11-17T10:49:00,2026-11-17T11:10:20,/home/husarion/benchmarks_look_around2/look_around2_qwen3-5-2b-q8_0/id-see_en__sweep/20261117-104908_llm_qwen3.5-2b-q8_0

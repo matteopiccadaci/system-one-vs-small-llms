@@ -1,0 +1,132 @@
+# 2026-11-16T08:39:01 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2/medium__sweep --note batch=look_around2 run=medium__sweep rename look_around --queries medium --tool-set L1 L2 L3 L4 all --check-determinism 50
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5507 MiB available; 'tev1:0.8b-bf16' needs about 2034 MiB (file 1486 MiB
+= 1.6 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2/medium__sweep/20261116-08390
+5_s1_tev1-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (50 identical requests, L1: 5 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/50    0.5 s  about 0.4 min in all
+    2/50    0.4 s
+    3/50    0.4 s
+    4/50    0.3 s
+    5/50    0.3 s
+    6/50    0.3 s
+    7/50    0.3 s
+    8/50    0.4 s
+    9/50    0.3 s
+   10/50    0.3 s
+   11/50    0.3 s
+   12/50    0.3 s
+   13/50    0.3 s
+   14/50    0.3 s
+   15/50    0.3 s
+   16/50    0.3 s
+   17/50    0.3 s
+   18/50    0.3 s
+   19/50    0.3 s
+   20/50    0.3 s
+   21/50    0.3 s
+   22/50    0.3 s
+   23/50    0.4 s
+   24/50    0.3 s
+   25/50    0.3 s
+   26/50    0.3 s
+   27/50    0.3 s
+   28/50    0.3 s
+   29/50    0.3 s
+   30/50    0.3 s
+   31/50    0.3 s
+   32/50    0.3 s
+   33/50    0.3 s
+   34/50    0.3 s
+   35/50    0.3 s
+   36/50    0.3 s
+   37/50    0.3 s
+   38/50    0.3 s
+   39/50    0.4 s
+   40/50    0.3 s
+   41/50    0.3 s
+   42/50    0.3 s
+   43/50    0.3 s
+   44/50    0.3 s
+   45/50    0.3 s
+   46/50    0.4 s
+   47/50    0.3 s
+   48/50    0.3 s
+   49/50    0.3 s
+   50/50    0.3 s
+determinism: {'requests': 50, 'text': 'What do you see?', 'choices': 
+{'look_around': 50}, 'identical_choice': True, 'max_probability_diff': 0.0, 
+'tool_set': 'L1'}
+[  1/50] medium       #1    FAIL  get_action_details            1366 ms  Action 
+type for /go_to_detected_object not found
+[  2/50] medium       #1   [L1:5] FAIL  no_tool                        336 ms
+[  3/50] medium       #1   [L3:18] PASS  look_around                    702 ms
+[  4/50] medium       #1   [L2:10] PASS  look_around                    714 ms
+[  5/50] medium       #1   [L4:25] PASS  look_around                   1123 ms
+[  6/50] medium       #2   [L2:10] PASS  look_around                    554 ms
+[  7/50] medium       #2   [L1:5] PASS  look_around                    449 ms
+[  8/50] medium       #2   [L3:18] PASS  look_around                    770 ms
+[  9/50] medium       #2    PASS  look_around                   1424 ms
+[ 10/50] medium       #3   [L1:5] FAIL  no_tool                        325 ms
+[ 11/50] medium       #2   [L4:25] FAIL  no_tool                       1055 ms
+[ 12/50] medium       #3   [L4:25] PASS  look_around                   1176 ms
+[ 13/50] medium       #3   [L3:18] PASS  look_around                    909 ms
+[ 14/50] medium       #3    FAIL  subscribe_once               14333 ms  Timeout
+waiting for message from topic
+[ 15/50] medium       #4   [L1:5] PASS  look_around                    451 ms
+[ 16/50] medium       #4   [L4:25] PASS  look_around                   1120 ms
+[ 17/50] medium       #3   [L2:10] PASS  look_around                    569 ms
+[ 18/50] medium       #4   [L3:18] PASS  look_around                    816 ms
+[ 19/50] medium       #4    PASS  look_around                   1532 ms
+[ 20/50] medium       #4   [L2:10] PASS  look_around                    563 ms
+[ 21/50] medium       #5   [L2:10] PASS  look_around                    601 ms
+[ 22/50] medium       #5   [L3:18] PASS  look_around                    771 ms
+[ 23/50] medium       #5    FAIL  get_parameter_details         1380 ms
+[ 24/50] medium       #5   [L1:5] PASS  look_around                    470 ms
+[ 25/50] medium       #6   [L1:5] PASS  look_around                    495 ms
+[ 26/50] medium       #7   [L1:5] PASS  look_around                    455 ms
+[ 27/50] medium       #6    PASS  look_around                   1529 ms
+[ 28/50] medium       #7    PASS  look_around                   1521 ms
+[ 29/50] medium       #5   [L4:25] PASS  look_around                   1192 ms
+[ 30/50] medium       #6   [L2:10] PASS  look_around                    555 ms
+[ 31/50] medium       #6   [L3:18] PASS  look_around                    808 ms
+[ 32/50] medium       #8    FAIL  get_service_details           4174 ms
+[ 33/50] medium       #8   [L1:5] FAIL  no_tool                        351 ms
+[ 34/50] medium       #6   [L4:25] PASS  look_around                   1207 ms
+[ 35/50] medium       #7   [L2:10] PASS  look_around                    559 ms
+[ 36/50] medium       #9   [L1:5] PASS  look_around                    527 ms
+[ 37/50] medium       #9    FAIL  analyze_previously_received_image      1425 ms
+No image found at ./camera/received_image.jpeg
+[ 38/50] medium       #8   [L2:10] PASS  look_around                    579 ms
+[ 39/50] medium       #7   [L4:25] PASS  look_around                   1172 ms
+[ 40/50] medium       #7   [L3:18] PASS  look_around                    783 ms
+[ 41/50] medium       #8   [L4:25] PASS  look_around                   1179 ms
+[ 42/50] medium       #9   [L2:10] PASS  look_around                    566 ms
+[ 43/50] medium       #8   [L3:18] PASS  look_around                    766 ms
+[ 44/50] medium       #9   [L4:25] FAIL  no_tool                       1066 ms
+[ 45/50] medium       #10  [L4:25] PASS  look_around                   1163 ms
+[ 46/50] medium       #10  [L2:10] PASS  look_around                    682 ms
+[ 47/50] medium       #10  [L1:5] PASS  look_around                    475 ms
+[ 48/50] medium       #9   [L3:18] PASS  look_around                    814 ms
+[ 49/50] medium       #10   FAIL  go_to_detected_object         1597 ms
+[ 50/50] medium       #10  [L3:18] PASS  look_around                    903 ms
+all:36       pass 4/10 (40%)  latency mean 3028 ms, median 1529 ms
+L1:5         pass 7/10 (70%)  latency mean 433 ms, median 455 ms
+L3:18        pass 10/10 (100%)  latency mean 804 ms, median 808 ms
+L2:10        pass 10/10 (100%)  latency mean 594 ms, median 569 ms
+L4:25        pass 8/10 (80%)  latency mean 1145 ms, median 1172 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2/medium__sweep/20261116-08390
+5_s1_tev1-0.8b-bf16
+[rosbot] Benchmark finished.

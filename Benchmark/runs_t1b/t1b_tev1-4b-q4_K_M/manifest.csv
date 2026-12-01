@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_name__sweep__names,done,0,2026-11-26T20:41:22,2026-11-26T22:27:25,/home/husarion/benchmarks/t1b_tev1-4b-q4_K_M/tag-t1b_name__sweep__names/20261126-204126_s1_tev1-4b-q4_K_M

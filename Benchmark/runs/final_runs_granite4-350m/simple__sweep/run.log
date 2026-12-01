@@ -1,0 +1,86 @@
+# 2026-10-28T10:30:42 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --require-tegrastats --out /home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep --note batch=final_runs_granite4-350m run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4864 MiB available; 'granite4:350m' needs about 1143 MiB (file 676 MiB =
+0.7 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep/20261028-103046
+_llm_granite4-350m
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10  301.0 s  about 45.2 min in all
+    2/10  300.7 s
+    3/10  300.7 s
+    4/10   33.6 s
+    5/10   26.4 s
+    6/10  300.6 s
+    7/10    1.4 s
+    8/10   20.3 s
+    9/10   32.2 s
+   10/10  300.6 s
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {'get_topics': 10}, 'identical_choice': True, 'max_probability_diff':
+None, 'tool_set': 'L1'}
+[  1/50] simple       #1    PASS  get_topics                   46594 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                   30553 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                  301104 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                  301005 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                   28344 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                  300899 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                  300855 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                  301114 ms
+[  9/50] simple       #2    FAIL  get_topic_details             2089 ms  Topic 
+name cannot be empty
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                  300851 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    2294 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                   34633 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                   73077 ms
+[ 14/50] simple       #3    PASS  get_topics                    2225 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                  300874 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                  301414 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                  301030 ms
+[ 18/50] simple       #4   [L3:18] FAIL  get_topic_details             1522 ms
+[ 19/50] simple       #4    PASS  get_topics                  301694 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                  301044 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                  301029 ms
+[ 22/50] simple       #5   [L3:18] FAIL  -                              734 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 23/50] simple       #5    PASS  get_topics                   47573 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                   29361 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                   29367 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                  301095 ms
+[ 27/50] simple       #6    PASS  get_topics                    2563 ms
+[ 28/50] simple       #7    PASS  get_topics                    1895 ms
+[ 29/50] simple       #5   [L4:25] FAIL  get_topic_details             1586 ms  
+Topic name cannot be empty
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                   29260 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                  301057 ms
+# 2026-10-29T08:33:18 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep --note batch=final_runs_granite4-350m run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --resume /home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep/20261028-103046_llm_granite4-350m
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5605 MiB available; 'granite4:350m' needs about 1143 MiB (file 676 MiB =
+0.7 GB) and 100 MiB are kept for the rest.
+The run had stopped abruptly; repaired tegrastats.log: 3075 byte(s) of damaged 
+end removed
+These arguments do not make the schedule of the run being resumed (queries, tool
+sets, -n, --order, --seed, --tool-order or --selection-only differ).
+[rosbot] Benchmark finished.
+# 2026-10-29T10:14:18 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep --note batch=final_runs_granite4-350m run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --resume /home/husarion/benchmarks/final_runs_granite4-350m/simple__sweep/20261028-103046_llm_granite4-350m
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1244 MiB available with 'granite4:350m' already loaded (file 676 MiB = 
+0.7 GB).
+These arguments do not make the schedule of the run being resumed (queries, tool
+sets, -n, --order, --seed, --tool-order or --selection-only differ).
+[rosbot] Benchmark finished.

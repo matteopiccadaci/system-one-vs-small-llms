@@ -1,0 +1,91 @@
+# 2026-10-29T10:18:21 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_granite4-3b/simple__sweep --note batch=final_runs_granite4-3b run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 3825 MiB available; 'granite4:3b' needs about 2602 MiB (file 2002 MiB = 
+2.1 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_granite4-3b/simple__sweep/20261029-101825_l
+lm_granite4-3b
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10    4.9 s  about 0.7 min in all
+    2/10    2.3 s
+    3/10    2.4 s
+    4/10    3.4 s
+    5/10    3.1 s
+    6/10    1.7 s
+    7/10    1.9 s
+    8/10    1.5 s
+    9/10    2.6 s
+   10/10    2.1 s
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {'get_topics': 10}, 'identical_choice': True, 'max_probability_diff':
+None, 'tool_set': 'L1'}
+[  1/50] simple       #1    PASS  get_topics                   11297 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                    2705 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                    3874 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                    2977 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    6573 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                    3098 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                    2685 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                    4143 ms
+[  9/50] simple       #2    PASS  get_topics                    8736 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                    2990 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    6155 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    6305 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    3777 ms
+[ 14/50] simple       #3    PASS  get_topics                    8649 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                    2635 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                    6587 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                    3086 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                    3879 ms
+[ 19/50] simple       #4    FAIL  -                              763 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                   35732 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                    2537 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                    3289 ms
+[ 23/50] simple       #5    PASS  get_topics                    8275 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                    2225 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                    2087 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                    2242 ms
+[ 27/50] simple       #6    PASS  get_topics                    7815 ms
+[ 28/50] simple       #7    PASS  get_topics                    8445 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    6409 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                    2644 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                    3256 ms
+[ 32/50] simple       #8    PASS  get_topics                    7915 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                    2363 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    6008 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                    2796 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                    2137 ms
+[ 37/50] simple       #9    PASS  get_topics                    7949 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                    2596 ms
+[ 39/50] simple       #7   [L4:25] FAIL  -                            11051 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                   34431 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    5485 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                    2917 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                    3342 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    5962 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    5607 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                    2533 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                    1987 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                    3543 ms
+[ 49/50] simple       #10   PASS  get_topics                    7758 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                    3354 ms
+all:36       pass 9/10 (90%)  latency mean 7760 ms, median 8275 ms
+L1:6         pass 10/10 (100%)  latency mean 2406 ms, median 2363 ms
+L3:18        pass 10/10 (100%)  latency mean 6689 ms, median 3777 ms
+L2:10        pass 10/10 (100%)  latency mean 6092 ms, median 2917 ms
+L4:25        pass 9/10 (90%)  latency mean 6614 ms, median 6305 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_granite4-3b/simple__sweep/20261029-101825_l
+lm_granite4-3b
+[rosbot] Benchmark finished.

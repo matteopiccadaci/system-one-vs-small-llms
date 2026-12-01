@@ -1,0 +1,249 @@
+{
+  "run_id": "20261029-150347_llm_qwen3.5-2b-q8_0",
+  "started_at": "2026-10-29T15:03:47",
+  "completed": true,
+  "backend": "llm",
+  "model": "qwen3.5:2b-q8_0",
+  "model_digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+  "model_size_bytes": 2683396812,
+  "ollama_version": "0.40.6",
+  "ollama_host": "http://127.0.0.1:11434",
+  "ollama_options": {
+    "num_ctx": 8192
+  },
+  "request_timeout_s": 120.0,
+  "ollama_runtime": {
+    "parameters": "top_k                          20\ntop_p                          0.95\npresence_penalty               1.5\ntemperature                    1",
+    "context_length_max": 262144,
+    "loaded_context_length": null
+  },
+  "hostname": "husarion",
+  "queries": {
+    "simple": "Which are the available topics?"
+  },
+  "queries_spec": [
+    {
+      "id": "simple",
+      "text": "Which are the available topics?",
+      "lang": "en",
+      "accepted_tools": [
+        "get_topics"
+      ],
+      "args": {},
+      "tags": [
+        "legacy",
+        "topics"
+      ],
+      "group": "get_topics"
+    }
+  ],
+  "queries_fingerprint": "fe24d7aae7e4c446",
+  "expected_tool": {
+    "simple": "get_topics"
+  },
+  "expected_args": {
+    "simple": {}
+  },
+  "required_tools": [
+    "get_topics"
+  ],
+  "n": 10,
+  "delay_s": 5.0,
+  "order": "interleaved",
+  "seed": 0,
+  "tool_order": "shuffle",
+  "selection_only": true,
+  "strict_args": false,
+  "dry_run": true,
+  "warmup": true,
+  "tools": {
+    "count": 36,
+    "fingerprint": "042895ddb003721a"
+  },
+  "prompts_fingerprint": "2621363c0e066449",
+  "nvpmodel": "",
+  "battery_at_start": {
+    "topic": "/battery_state",
+    "voltage": 12.61,
+    "percentage": null,
+    "power_supply_status": 1
+  },
+  "memory_available_mb_at_start": 4606,
+  "note": "batch=final_runs_qwen3.5-2b-q8_0 run=simple__sweep",
+  "versions": {
+    "python": "3.10.12",
+    "mcp": "2.3.0",
+    "httpx": "0.28.1"
+  },
+  "tool_sets": [
+    {
+      "label": "L1",
+      "count": 6,
+      "seed": null,
+      "chars": 2785,
+      "fingerprint": "c29848f65647112b",
+      "tools": [
+        "get_topics",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L2",
+      "count": 10,
+      "seed": null,
+      "chars": 3319,
+      "fingerprint": "da7c06223a61094e",
+      "tools": [
+        "get_actions",
+        "detect_ros_version",
+        "get_nodes",
+        "get_services",
+        "get_topics",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L3",
+      "count": 18,
+      "seed": null,
+      "chars": 5706,
+      "fingerprint": "ee0eda7daad482ab",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "detect_ros_version",
+        "get_nodes",
+        "get_node_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "L4",
+      "count": 25,
+      "seed": null,
+      "chars": 12949,
+      "fingerprint": "bac3b110972c2f7d",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "detect_ros_version",
+        "get_nodes",
+        "get_node_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    },
+    {
+      "label": "all",
+      "count": 36,
+      "seed": null,
+      "chars": 17670,
+      "fingerprint": "042895ddb003721a",
+      "tools": [
+        "get_actions",
+        "get_action_details",
+        "get_action_status",
+        "send_action_goal",
+        "cancel_action_goal",
+        "connect_to_robot",
+        "ping_robot",
+        "get_verified_robot_spec",
+        "get_verified_robots_list",
+        "detect_ros_version",
+        "analyze_previously_received_image",
+        "get_nodes",
+        "get_node_details",
+        "get_parameter",
+        "set_parameter",
+        "has_parameter",
+        "delete_parameter",
+        "get_parameters",
+        "get_parameter_details",
+        "get_services",
+        "get_service_type",
+        "get_service_details",
+        "call_service",
+        "get_topics",
+        "get_topic_type",
+        "get_topic_details",
+        "get_message_details",
+        "subscribe_once",
+        "subscribe_for_duration",
+        "publish_for_durations",
+        "publish_once",
+        "get_zed_object_labels",
+        "go_to_detected_object",
+        "stop_robot",
+        "move_robot",
+        "get_battery_state"
+      ]
+    }
+  ],
+  "cache_policy": "cold: the tools change between requests",
+  "schedule": {
+    "requests": 50,
+    "fingerprint": "c4f32150c76769f8"
+  },
+  "clock": "synchronized",
+  "tegrastats": {
+    "interval_ms": 1000,
+    "log": "tegrastats.log",
+    "status": "recording"
+  },
+  "requests": 50,
+  "baseline": {
+    "start": "2026-10-29T15:03:52",
+    "end": "2026-10-29T15:04:22"
+  },
+  "determinism": {
+    "requests": 10,
+    "text": "Which are the available topics?",
+    "choices": {
+      "get_topics": 10
+    },
+    "identical_choice": true,
+    "max_probability_diff": null,
+    "tool_set": "L1"
+  },
+  "measurement_start": "2026-10-29T15:05:51",
+  "finished_at": "2026-10-29T15:17:14",
+  "tegrastats_lines": 796
+}

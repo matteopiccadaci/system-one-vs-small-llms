@@ -1,0 +1,5 @@
+label,status,exit_code,started_at,ended_at,run_folder
+ext__sweep,done,0,2026-10-27T13:34:01,2026-10-27T14:49:22,/home/husarion/benchmarks/final_runs_tev1-0.8b-bf16/ext__sweep/20261027-133406_s1_tev1-0.8b-bf16
+simple__sweep,done,0,2026-10-28T08:46:14,2026-10-28T08:52:23,/home/husarion/benchmarks/final_runs_tev1-0.8b-bf16/simple__sweep/20261028-084618_s1_tev1-0.8b-bf16
+medium__sweep,done,0,2026-10-28T08:52:23,2026-10-28T08:58:04,/home/husarion/benchmarks/final_runs_tev1-0.8b-bf16/medium__sweep/20261028-085227_s1_tev1-0.8b-bf16
+hard__sweep,done,0,2026-10-28T08:58:04,2026-10-28T09:03:44,/home/husarion/benchmarks/final_runs_tev1-0.8b-bf16/hard__sweep/20261028-085808_s1_tev1-0.8b-bf16

@@ -1,0 +1,132 @@
+# 2026-10-29T16:10:44 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_qwen3.5-4b-q4_K_M/simple__sweep --note batch=final_runs_qwen3.5-4b-q4_K_M run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4775 MiB available; 'qwen3.5:4b-q4_K_M' needs about 3887 MiB (file 3170 
+MiB = 3.3 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_qwen3.5-4b-q4_K_M/simple__sweep/20261029-16
+1048_llm_qwen3.5-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: Ollama chat HTTP 500: llama-server process has terminated: 
+signal: terminated
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+A request of the determinism check failed, so the check stops here (OllamaError:
+Ollama chat HTTP 500: llama-server process has terminated: signal: terminated). 
+The run goes on.
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {}, 'identical_choice': None, 'max_probability_diff': None, 
+'answered': 0, 'error': 'OllamaError: Ollama chat HTTP 500: llama-server process
+has terminated: signal: terminated', 'tool_set': 'L1'}
+[  1/50] simple       #1    FAIL  -                            50653 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[  2/50] simple       #1   [L1:6] FAIL  -                            49110 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  3/50] simple       #1   [L3:18] FAIL  -                            51196 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  4/50] simple       #1   [L2:10] FAIL  -                            51339 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  5/50] simple       #1   [L4:25] FAIL  -                            51855 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  6/50] simple       #2   [L2:10] FAIL  -                            49095 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  7/50] simple       #2   [L1:6] FAIL  -                            50709 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  8/50] simple       #2   [L3:18] FAIL  -                            49580 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  9/50] simple       #2    FAIL  -                            49829 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 10/50] simple       #3   [L1:6] FAIL  -                            50174 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 11/50] simple       #2   [L4:25] FAIL  -                            49799 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 12/50] simple       #3   [L4:25] FAIL  -                            49838 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 13/50] simple       #3   [L3:18] FAIL  -                            50311 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 14/50] simple       #3    FAIL  -                            50767 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 15/50] simple       #4   [L1:6] FAIL  -                            52439 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 16/50] simple       #4   [L4:25] FAIL  -                            51758 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 17/50] simple       #3   [L2:10] FAIL  -                            51564 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 18/50] simple       #4   [L3:18] FAIL  -                            51153 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 19/50] simple       #4    FAIL  -                            50099 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 20/50] simple       #4   [L2:10] FAIL  -                            50832 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 21/50] simple       #5   [L2:10] FAIL  -                            50440 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 22/50] simple       #5   [L3:18] FAIL  -                            50728 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 23/50] simple       #5    FAIL  -                            50634 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 24/50] simple       #5   [L1:6] FAIL  -                            51027 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 25/50] simple       #6   [L1:6] FAIL  -                            52444 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 26/50] simple       #7   [L1:6] FAIL  -                            51324 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 27/50] simple       #6    FAIL  -                            50290 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 28/50] simple       #7    FAIL  -                            50472 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 29/50] simple       #5   [L4:25] FAIL  -                            51039 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 30/50] simple       #6   [L2:10] FAIL  -                            50792 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 31/50] simple       #6   [L3:18] FAIL  -                            52980 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 32/50] simple       #8    FAIL  -                            50527 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 33/50] simple       #8   [L1:6] FAIL  -                            50327 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 34/50] simple       #6   [L4:25] FAIL  -                            49836 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 35/50] simple       #7   [L2:10] FAIL  -                            50648 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 36/50] simple       #9   [L1:6] FAIL  -                            51343 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 37/50] simple       #9    FAIL  -                            50307 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 38/50] simple       #8   [L2:10] FAIL  -                            50329 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 39/50] simple       #7   [L4:25] FAIL  -                            50790 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 40/50] simple       #7   [L3:18] FAIL  -                            51360 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 41/50] simple       #8   [L4:25] FAIL  -                            50988 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 42/50] simple       #9   [L2:10] FAIL  -                            50395 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 43/50] simple       #8   [L3:18] FAIL  -                            50306 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 44/50] simple       #9   [L4:25] FAIL  -                            50085 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 45/50] simple       #10  [L4:25] FAIL  -                            51761 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 46/50] simple       #10  [L2:10] FAIL  -                            50367 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 47/50] simple       #10  [L1:6] FAIL  -                            51530 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                   60984 ms
+[ 49/50] simple       #10   PASS  get_topics                   14533 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                   13127 ms
+all:36       pass 1/10 (10%)  latency mean 46811 ms, median 50472 ms
+L1:6         pass 0/10 (0%)  latency mean 51043 ms, median 51324 ms
+L3:18        pass 2/10 (20%)  latency mean 48172 ms, median 51153 ms
+L2:10        pass 0/10 (0%)  latency mean 50580 ms, median 50648 ms
+L4:25        pass 0/10 (0%)  latency mean 50775 ms, median 50988 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_qwen3.5-4b-q4_K_M/simple__sweep/20261029-16
+1048_llm_qwen3.5-4b-q4_K_M
+[rosbot] Benchmark finished.

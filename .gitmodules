@@ -1,0 +1,4 @@
+[submodule "MCP/ros-mcp-server"]
+	path = MCP/ros-mcp-server
+	url = ../ros-mcp-server
+	branch = rosbot-xl

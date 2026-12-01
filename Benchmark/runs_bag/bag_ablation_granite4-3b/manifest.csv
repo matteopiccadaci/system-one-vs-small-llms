@@ -1,0 +1,4 @@
+label,status,exit_code,started_at,ended_at,run_folder
+hard__sweep__server,done,0,2026-11-04T10:43:56,2026-11-04T10:55:59,/home/husarion/benchmarks/bag_ablation_granite4-3b/hard__sweep__server/20261104-104400_llm_granite4-3b
+hard__sweep__neutral,done,0,2026-11-04T10:56:23,2026-11-04T11:13:43,/home/husarion/benchmarks/bag_ablation_granite4-3b/hard__sweep__neutral/20261104-105627_llm_granite4-3b
+hard__sweep__enum,done,0,2026-11-04T11:13:54,2026-11-04T11:32:30,/home/husarion/benchmarks/bag_ablation_granite4-3b/hard__sweep__enum/20261104-111358_llm_granite4-3b

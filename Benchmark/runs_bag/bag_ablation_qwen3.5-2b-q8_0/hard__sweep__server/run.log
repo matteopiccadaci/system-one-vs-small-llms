@@ -1,0 +1,76 @@
+# 2026-11-04T11:37:49 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --schema-variant server --selection-only --require-tegrastats --out /home/husarion/benchmarks/bag_ablation_qwen3.5-2b-q8_0/hard__sweep__server --note batch=bag_ablation_qwen3.5-2b-q8_0 run=hard__sweep__server --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4462 MiB available; 'qwen3.5:2b-q8_0' needs about 3215 MiB (file 2559 
+MiB = 2.7 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/bag_ablation_qwen3.5-2b-q8_0/hard__sweep__server/20261
+104-113753_llm_qwen3.5-2b-q8_0
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] hard         #1    PASS  go_to_detected_object        16009 ms
+[  2/50] hard         #1   [L1:5] PASS  go_to_detected_object        16198 ms
+[  3/50] hard         #1   [L3:18] PASS  go_to_detected_object         8772 ms
+[  4/50] hard         #1   [L2:10] FAIL  go_to_detected_object        13590 ms
+[  5/50] hard         #1   [L4:25] PASS  go_to_detected_object        11419 ms
+[  6/50] hard         #2   [L2:10] FAIL  -                            10352 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  7/50] hard         #2   [L1:5] FAIL  go_to_detected_object        63641 ms
+[  8/50] hard         #2   [L3:18] FAIL  get_zed_object_labels        15824 ms
+[  9/50] hard         #2    PASS  go_to_detected_object        17224 ms
+[ 10/50] hard         #3   [L1:5] FAIL  go_to_detected_object         7990 ms
+[ 11/50] hard         #2   [L4:25] FAIL  go_to_detected_object        13524 ms
+[ 12/50] hard         #3   [L4:25] FAIL  go_to_detected_object        12853 ms
+[ 13/50] hard         #3   [L3:18] PASS  go_to_detected_object         9199 ms
+[ 14/50] hard         #3    PASS  go_to_detected_object        15690 ms
+[ 15/50] hard         #4   [L1:5] FAIL  go_to_detected_object         9883 ms
+[ 16/50] hard         #4   [L4:25] PASS  go_to_detected_object        13951 ms
+[ 17/50] hard         #3   [L2:10] PASS  go_to_detected_object        21775 ms
+[ 18/50] hard         #4   [L3:18] PASS  go_to_detected_object        14234 ms
+[ 19/50] hard         #4    PASS  go_to_detected_object        16646 ms
+[ 20/50] hard         #4   [L2:10] FAIL  get_zed_object_labels        14688 ms
+[ 21/50] hard         #5   [L2:10] FAIL  go_to_detected_object        10650 ms
+[ 22/50] hard         #5   [L3:18] PASS  go_to_detected_object         6130 ms
+[ 23/50] hard         #5    FAIL  go_to_detected_object        17383 ms
+[ 24/50] hard         #5   [L1:5] FAIL  get_zed_object_labels         6506 ms
+[ 25/50] hard         #6   [L1:5] PASS  go_to_detected_object        10563 ms
+[ 26/50] hard         #7   [L1:5] FAIL  go_to_detected_object         9189 ms
+[ 27/50] hard         #6    PASS  go_to_detected_object        26785 ms
+[ 28/50] hard         #7    FAIL  go_to_detected_object        30909 ms
+[ 29/50] hard         #5   [L4:25] PASS  go_to_detected_object        15876 ms
+[ 30/50] hard         #6   [L2:10] PASS  go_to_detected_object         7352 ms
+[ 31/50] hard         #6   [L3:18] FAIL  go_to_detected_object        26190 ms
+[ 32/50] hard         #8    FAIL  go_to_detected_object        16309 ms
+[ 33/50] hard         #8   [L1:5] PASS  go_to_detected_object        10277 ms
+[ 34/50] hard         #6   [L4:25] PASS  go_to_detected_object        14674 ms
+[ 35/50] hard         #7   [L2:10] FAIL  go_to_detected_object        24447 ms
+[ 36/50] hard         #9   [L1:5] PASS  go_to_detected_object         4391 ms
+[ 37/50] hard         #9    FAIL  get_zed_object_labels        22268 ms
+[ 38/50] hard         #8   [L2:10] FAIL  -                              765 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 39/50] hard         #7   [L4:25] FAIL  get_zed_object_labels        64010 ms
+[ 40/50] hard         #7   [L3:18] FAIL  get_zed_object_labels        11137 ms
+[ 41/50] hard         #8   [L4:25] PASS  go_to_detected_object        15262 ms
+[ 42/50] hard         #9   [L2:10] FAIL  go_to_detected_object         9743 ms
+[ 43/50] hard         #8   [L3:18] PASS  go_to_detected_object         9453 ms
+[ 44/50] hard         #9   [L4:25] FAIL  go_to_detected_object        14716 ms
+[ 45/50] hard         #10  [L4:25] FAIL  go_to_detected_object        19224 ms
+[ 46/50] hard         #10  [L2:10] FAIL  go_to_detected_object        19366 ms
+[ 47/50] hard         #10  [L1:5] FAIL  go_to_detected_object         9558 ms
+[ 48/50] hard         #9   [L3:18] PASS  go_to_detected_object        10254 ms
+[ 49/50] hard         #10   PASS  go_to_detected_object         8382 ms
+[ 50/50] hard         #10  [L3:18] FAIL  go_to_detected_object        13012 ms
+all:36       pass 6/10 (60%)  latency mean 18761 ms, median 17224 ms
+L1:5         pass 4/10 (40%)  latency mean 14820 ms, median 9883 ms
+L3:18        pass 6/10 (60%)  latency mean 12420 ms, median 11137 ms
+L2:10        pass 2/10 (20%)  latency mean 13273 ms, median 13590 ms
+L4:25        pass 5/10 (50%)  latency mean 19551 ms, median 14716 ms
+Saved in 
+/home/husarion/benchmarks/bag_ablation_qwen3.5-2b-q8_0/hard__sweep__server/20261
+104-113753_llm_qwen3.5-2b-q8_0
+[rosbot] Benchmark finished.

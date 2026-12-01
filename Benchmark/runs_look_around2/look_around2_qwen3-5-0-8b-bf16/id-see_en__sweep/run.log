@@ -1,0 +1,77 @@
+# 2026-11-17T10:09:22 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_qwen3-5-0-8b-bf16/id-see_en__sweep --note batch=look_around2_qwen3-5-0-8b-bf16 run=id-see_en__sweep rename look_around --queries see_en --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1876 MiB available with 'qwen3.5:0.8b-bf16' already loaded (file 1684 
+MiB = 1.8 GB).
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_qwen3-5-0-8b-bf16/id-see_en_
+_sweep/20261117-100927_llm_qwen3.5-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] see_en       #1    PASS  look_around                   9344 ms
+[  2/50] see_en       #1   [L1:5] PASS  look_around                   8850 ms
+[  3/50] see_en       #1   [L3:18] PASS  look_around                   9558 ms
+[  4/50] see_en       #1   [L2:10] PASS  look_around                   7272 ms
+[  5/50] see_en       #1   [L4:25] PASS  look_around                   7260 ms
+[  6/50] see_en       #2   [L2:10] PASS  look_around                  12041 ms
+[  7/50] see_en       #2   [L1:5] PASS  look_around                   3836 ms
+[  8/50] see_en       #2   [L3:18] PASS  look_around                  11145 ms
+[  9/50] see_en       #2    PASS  look_around                   6652 ms
+[ 10/50] see_en       #3   [L1:5] PASS  look_around                   7367 ms
+[ 11/50] see_en       #2   [L4:25] PASS  look_around                   8891 ms
+[ 12/50] see_en       #3   [L4:25] FAIL  -                            10543 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/50] see_en       #3   [L3:18] PASS  look_around                  41198 ms
+[ 14/50] see_en       #3    PASS  look_around                   8141 ms
+[ 15/50] see_en       #4   [L1:5] PASS  look_around                   7850 ms
+[ 16/50] see_en       #4   [L4:25] PASS  look_around                   7066 ms
+[ 17/50] see_en       #3   [L2:10] PASS  look_around                  12923 ms
+[ 18/50] see_en       #4   [L3:18] PASS  look_around                   5610 ms
+[ 19/50] see_en       #4    PASS  look_around                   8490 ms
+[ 20/50] see_en       #4   [L2:10] PASS  look_around                   5915 ms
+[ 21/50] see_en       #5   [L2:10] PASS  look_around                   6265 ms
+[ 22/50] see_en       #5   [L3:18] PASS  look_around                   8433 ms
+[ 23/50] see_en       #5    PASS  look_around                   7552 ms
+[ 24/50] see_en       #5   [L1:5] PASS  look_around                   7311 ms
+[ 25/50] see_en       #6   [L1:5] PASS  look_around                   6012 ms
+[ 26/50] see_en       #7   [L1:5] PASS  look_around                  11021 ms
+[ 27/50] see_en       #6    PASS  look_around                  10414 ms
+[ 28/50] see_en       #7    PASS  look_around                   9256 ms
+[ 29/50] see_en       #5   [L4:25] FAIL  -                            10515 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 30/50] see_en       #6   [L2:10] PASS  look_around                  44343 ms
+[ 31/50] see_en       #6   [L3:18] PASS  look_around                   8239 ms
+[ 32/50] see_en       #8    PASS  look_around                   9896 ms
+[ 33/50] see_en       #8   [L1:5] PASS  look_around                   8711 ms
+[ 34/50] see_en       #6   [L4:25] PASS  look_around                   9929 ms
+[ 35/50] see_en       #7   [L2:10] PASS  look_around                  11606 ms
+[ 36/50] see_en       #9   [L1:5] PASS  look_around                   8868 ms
+[ 37/50] see_en       #9    PASS  look_around                   9805 ms
+[ 38/50] see_en       #8   [L2:10] PASS  look_around                   7970 ms
+[ 39/50] see_en       #7   [L4:25] PASS  look_around                   4578 ms
+[ 40/50] see_en       #7   [L3:18] PASS  look_around                   7684 ms
+[ 41/50] see_en       #8   [L4:25] PASS  look_around                   8354 ms
+[ 42/50] see_en       #9   [L2:10] PASS  look_around                   8866 ms
+[ 43/50] see_en       #8   [L3:18] PASS  look_around                   6922 ms
+[ 44/50] see_en       #9   [L4:25] PASS  look_around                   9516 ms
+[ 45/50] see_en       #10  [L4:25] FAIL  -                            10690 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 46/50] see_en       #10  [L2:10] PASS  look_around                  38815 ms
+[ 47/50] see_en       #10  [L1:5] PASS  look_around                  11088 ms
+[ 48/50] see_en       #9   [L3:18] PASS  look_around                   9400 ms
+[ 49/50] see_en       #10   PASS  look_around                   6916 ms
+[ 50/50] see_en       #10  [L3:18] PASS  look_around                   5917 ms
+all:36       pass 10/10 (100%)  latency mean 8647 ms, median 9256 ms
+L1:5         pass 10/10 (100%)  latency mean 8092 ms, median 8711 ms
+L3:18        pass 10/10 (100%)  latency mean 11411 ms, median 8433 ms
+L2:10        pass 10/10 (100%)  latency mean 15601 ms, median 11606 ms
+L4:25        pass 7/10 (70%)  latency mean 8734 ms, median 9516 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_qwen3-5-0-8b-bf16/id-see_en_
+_sweep/20261117-100927_llm_qwen3.5-0.8b-bf16
+[rosbot] Benchmark finished.

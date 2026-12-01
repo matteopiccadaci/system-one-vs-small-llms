@@ -1,0 +1,89 @@
+# 2026-11-17T09:00:02 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_granite4-350m/id-see_en__sweep --note batch=look_around2_granite4-350m run=id-see_en__sweep rename look_around --queries see_en --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4421 MiB available; 'granite4:350m' needs about 1143 MiB (file 676 MiB =
+0.7 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/id-see_en__swe
+ep/20261117-090006_llm_granite4-350m
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 5 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10    1.2 s  about 0.2 min in all
+    2/10    0.4 s
+    3/10    0.5 s
+    4/10    0.6 s
+    5/10    0.5 s
+    6/10    0.4 s
+    7/10    0.4 s
+    8/10    0.8 s
+    9/10    0.6 s
+   10/10    0.5 s
+determinism: {'requests': 10, 'text': 'Which objects are in front of you?', 
+'choices': {'look_around': 10}, 'identical_choice': True, 
+'max_probability_diff': None, 'tool_set': 'L1'}
+[  1/50] see_en       #1    PASS  look_around                   1571 ms
+[  2/50] see_en       #1   [L1:5] PASS  look_around                    787 ms
+[  3/50] see_en       #1   [L3:18] PASS  look_around                   1497 ms
+[  4/50] see_en       #1   [L2:10] PASS  look_around                    774 ms
+[  5/50] see_en       #1   [L4:25] PASS  look_around                   1517 ms
+[  6/50] see_en       #2   [L2:10] PASS  look_around                    878 ms
+[  7/50] see_en       #2   [L1:5] PASS  look_around                   1285 ms
+[  8/50] see_en       #2   [L3:18] PASS  look_around                   1228 ms
+[  9/50] see_en       #2    PASS  look_around                   2023 ms
+[ 10/50] see_en       #3   [L1:5] PASS  look_around                    778 ms
+[ 11/50] see_en       #2   [L4:25] PASS  look_around                   1484 ms
+[ 12/50] see_en       #3   [L4:25] PASS  look_around                   1523 ms
+[ 13/50] see_en       #3   [L3:18] PASS  look_around                   1197 ms
+[ 14/50] see_en       #3    PASS  look_around                   1809 ms
+[ 15/50] see_en       #4   [L1:5] PASS  look_around                   1115 ms
+[ 16/50] see_en       #4   [L4:25] PASS  look_around                   1471 ms
+[ 17/50] see_en       #3   [L2:10] PASS  look_around                    779 ms
+[ 18/50] see_en       #4   [L3:18] PASS  look_around                   1542 ms
+[ 19/50] see_en       #4    PASS  look_around                   1967 ms
+[ 20/50] see_en       #4   [L2:10] PASS  look_around                    847 ms
+[ 21/50] see_en       #5   [L2:10] FAIL  get_nodes                      753 ms
+[ 22/50] see_en       #5   [L3:18] PASS  look_around                   1205 ms
+[ 23/50] see_en       #5    PASS  look_around                   1636 ms
+[ 24/50] see_en       #5   [L1:5] PASS  look_around                    923 ms
+[ 25/50] see_en       #6   [L1:5] PASS  look_around                   1286 ms
+[ 26/50] see_en       #7   [L1:5] PASS  look_around                    723 ms
+[ 27/50] see_en       #6    PASS  look_around                   2166 ms
+[ 28/50] see_en       #7    PASS  look_around                   1854 ms
+[ 29/50] see_en       #5   [L4:25] PASS  look_around                   1789 ms
+[ 30/50] see_en       #6   [L2:10] PASS  look_around                   1386 ms
+[ 31/50] see_en       #6   [L3:18] PASS  look_around                   1471 ms
+[ 32/50] see_en       #8    PASS  look_around                   1769 ms
+[ 33/50] see_en       #8   [L1:5] PASS  look_around                    803 ms
+[ 34/50] see_en       #6   [L4:25] PASS  look_around                   1506 ms
+[ 35/50] see_en       #7   [L2:10] PASS  look_around                   1384 ms
+[ 36/50] see_en       #9   [L1:5] PASS  look_around                    760 ms
+[ 37/50] see_en       #9    PASS  look_around                   1965 ms
+[ 38/50] see_en       #8   [L2:10] PASS  look_around                    881 ms
+[ 39/50] see_en       #7   [L4:25] PASS  look_around                   1662 ms
+[ 40/50] see_en       #7   [L3:18] PASS  look_around                   1409 ms
+[ 41/50] see_en       #8   [L4:25] PASS  look_around                   1512 ms
+[ 42/50] see_en       #9   [L2:10] PASS  look_around                   1134 ms
+[ 43/50] see_en       #8   [L3:18] PASS  look_around                   1213 ms
+[ 44/50] see_en       #9   [L4:25] PASS  look_around                   1474 ms
+[ 45/50] see_en       #10  [L4:25] PASS  look_around                   1647 ms
+[ 46/50] see_en       #10  [L2:10] PASS  look_around                   1095 ms
+[ 47/50] see_en       #10  [L1:5] PASS  look_around                    748 ms
+[ 48/50] see_en       #9   [L3:18] PASS  look_around                    928 ms
+[ 49/50] see_en       #10   PASS  look_around                   1811 ms
+[ 50/50] see_en       #10  [L3:18] PASS  look_around                   1608 ms
+all:36       pass 10/10 (100%)  latency mean 1857 ms, median 1854 ms
+L1:5         pass 10/10 (100%)  latency mean 921 ms, median 803 ms
+L3:18        pass 10/10 (100%)  latency mean 1330 ms, median 1409 ms
+L2:10        pass 9/10 (90%)  latency mean 991 ms, median 881 ms
+L4:25        pass 10/10 (100%)  latency mean 1558 ms, median 1517 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/id-see_en__swe
+ep/20261117-090006_llm_granite4-350m
+[rosbot] Benchmark finished.

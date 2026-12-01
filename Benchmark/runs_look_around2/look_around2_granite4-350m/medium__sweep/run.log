@@ -1,0 +1,177 @@
+# 2026-11-23T12:00:23 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep --note batch=look_around2_granite4-350m run=medium__sweep rename look_around --queries medium --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5510 MiB available; 'granite4:350m' needs about 1143 MiB (file 676 MiB =
+0.7 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep/
+20261123-120027_llm_granite4-350m
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: Ollama chat HTTP 404: model 'granite4:350m' not found
+Checking determinism (10 identical requests, L1: 5 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+A request of the determinism check failed, so the check stops here (OllamaError:
+Ollama chat HTTP 404: model 'granite4:350m' not found). The run goes on.
+determinism: {'requests': 10, 'text': 'What do you see?', 'choices': {}, 
+'identical_choice': None, 'max_probability_diff': None, 'answered': 0, 'error': 
+"OllamaError: Ollama chat HTTP 404: model 'granite4:350m' not found", 
+'tool_set': 'L1'}
+[  1/50] medium       #1    FAIL  -                               12 ms  Ollama 
+chat HTTP 404: model 'granite4:350m' not found
+[  2/50] medium       #1   [L1:5] FAIL  -                               21 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[  3/50] medium       #1   [L3:18] FAIL  -                               11 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[  4/50] medium       #1   [L2:10] FAIL  -                               21 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[  5/50] medium       #1   [L4:25] FAIL  -                               17 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[  6/50] medium       #2   [L2:10] FAIL  -                               15 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[  7/50] medium       #2   [L1:5] FAIL  -                               11 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[  8/50] medium       #2   [L3:18] FAIL  -                               13 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[  9/50] medium       #2    FAIL  -                               16 ms  Ollama 
+chat HTTP 404: model 'granite4:350m' not found
+[ 10/50] medium       #3   [L1:5] FAIL  -                               16 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+[ 11/50] medium       #2   [L4:25] FAIL  -                               27 ms  
+Ollama chat HTTP 404: model 'granite4:350m' not found
+# 2026-11-23T12:02:18 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep --note batch=look_around2_granite4-350m run=medium__sweep rename look_around --queries medium --tool-set L1 L2 L3 L4 all --resume /home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep/20261123-120027_llm_granite4-350m
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 3960 MiB available; 'granite4:350m' needs about 1143 MiB (file 676 MiB =
+0.7 GB) and 100 MiB are kept for the rest.
+Resuming 20261123-120027_llm_granite4-350m: 11 done, 39 to go.
+Run folder: 
+/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep/
+20261123-120027_llm_granite4-350m
+tegrastats: recording
+39 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 3 min of pauses 
+between requests.
+Warm-up request (not measured)...
+[ 12/50] medium       #3   [L4:25] FAIL  get_node_details             16692 ms  
+Missing required tool arguments: node
+[ 13/50] medium       #3   [L3:18] FAIL  get_nodes                      974 ms
+[  1/39] medium       #3   [L4:25] FAIL  get_node_details               926 ms  
+Missing required tool arguments: node
+[  2/39] medium       #3   [L3:18] PASS  look_around                   1602 ms
+[ 14/50] medium       #3    FAIL  get_parameter                 3065 ms  Missing
+required tool arguments: name
+[  3/39] medium       #3    FAIL  get_parameter_details          963 ms
+[ 15/50] medium       #4   [L1:5] FAIL  get_battery_state             1368 ms
+[  4/39] medium       #4   [L1:5] FAIL  get_battery_state              607 ms
+[ 16/50] medium       #4   [L4:25] FAIL  get_message_details           1604 ms
+[  5/39] medium       #4   [L4:25] FAIL  get_nodes                      659 ms
+[ 17/50] medium       #3   [L2:10] FAIL  get_nodes                      814 ms
+[  6/39] medium       #3   [L2:10] FAIL  get_services                   553 ms
+[ 18/50] medium       #4   [L3:18] PASS  look_around                   1099 ms
+[  7/39] medium       #4   [L3:18] PASS  look_around                   1154 ms
+[ 19/50] medium       #4    FAIL  get_node_details              1890 ms  Missing
+required tool arguments: node
+[  8/39] medium       #4    FAIL  no_tool                       1029 ms
+[ 20/50] medium       #4   [L2:10] FAIL  get_nodes                      819 ms
+[  9/39] medium       #4   [L2:10] FAIL  get_nodes                      541 ms
+[ 21/50] medium       #5   [L2:10] FAIL  get_nodes                      735 ms
+[ 10/39] medium       #5   [L2:10] FAIL  get_nodes                      536 ms
+[ 22/50] medium       #5   [L3:18] FAIL  get_node_details              1255 ms
+[ 11/39] medium       #5   [L3:18] FAIL  get_action_status              817 ms  
+Missing required tool arguments: action_name
+[ 23/50] medium       #5    FAIL  get_parameters                1967 ms  Missing
+required tool arguments: node_name
+[ 12/39] medium       #5    FAIL  get_node_details               884 ms
+[ 24/50] medium       #5   [L1:5] FAIL  get_battery_state              843 ms
+[ 13/39] medium       #5   [L1:5] FAIL  get_battery_state              485 ms
+[ 25/50] medium       #6   [L1:5] FAIL  get_battery_state              739 ms
+[ 14/39] medium       #6   [L1:5] FAIL  get_battery_state              645 ms
+[ 26/50] medium       #7   [L1:5] PASS  look_around                    753 ms
+[ 15/39] medium       #7   [L1:5] FAIL  no_tool                        635 ms
+[ 27/50] medium       #6    FAIL  get_node_details              3664 ms  Missing
+required tool arguments: node
+[ 16/39] medium       #6    FAIL  get_node_details              3781 ms  Missing
+required tool arguments: node
+[ 28/50] medium       #7    FAIL  get_services                  1666 ms
+[ 17/39] medium       #7    FAIL  get_services                  1680 ms
+[ 29/50] medium       #5   [L4:25] FAIL  get_node_details              1536 ms
+[ 18/39] medium       #5   [L4:25] FAIL  get_node_details              1679 ms
+[ 30/50] medium       #6   [L2:10] FAIL  get_nodes                      843 ms
+[ 19/39] medium       #6   [L2:10] FAIL  get_nodes                      645 ms
+[ 31/50] medium       #6   [L3:18] FAIL  no_tool                       1315 ms
+[ 20/39] medium       #6   [L3:18] FAIL  get_node_details              1629 ms
+[ 32/50] medium       #8    FAIL  get_node_details              2628 ms  Missing
+required tool arguments: node
+[ 21/39] medium       #8    FAIL  get_node_details              2102 ms  Missing
+required tool arguments: node
+[ 33/50] medium       #8   [L1:5] PASS  look_around                   1360 ms
+[ 22/39] medium       #8   [L1:5] FAIL  no_tool                       1522 ms
+[ 23/39] medium       #6   [L4:25] FAIL  get_nodes                     1431 ms
+[ 34/50] medium       #6   [L4:25] FAIL  get_node_details              2168 ms  
+Missing required tool arguments: node
+[ 24/39] medium       #7   [L2:10] FAIL  no_tool                       1147 ms
+[ 35/50] medium       #7   [L2:10] FAIL  no_tool                       1502 ms
+[ 25/39] medium       #9   [L1:5] FAIL  get_battery_state              717 ms
+[ 36/50] medium       #9   [L1:5] FAIL  get_battery_state              521 ms
+[ 26/39] medium       #9    FAIL  get_node_details              1823 ms
+[ 37/50] medium       #9    FAIL  get_message_details           2235 ms
+[ 27/39] medium       #8   [L2:10] FAIL  get_nodes                      856 ms
+[ 38/50] medium       #8   [L2:10] FAIL  get_nodes                      456 ms
+[ 28/39] medium       #7   [L4:25] FAIL  get_nodes                     1361 ms
+[ 39/50] medium       #7   [L4:25] FAIL  get_nodes                     1284 ms
+[ 29/39] medium       #7   [L3:18] FAIL  get_node_details              1738 ms  
+Missing required tool arguments: node
+[ 40/50] medium       #7   [L3:18] FAIL  get_message_details           1581 ms  
+Missing required tool arguments: message_type
+[ 30/39] medium       #8   [L4:25] FAIL  get_node_details              2791 ms  
+Missing required tool arguments: node
+[ 41/50] medium       #8   [L4:25] FAIL  get_node_details              2652 ms  
+Missing required tool arguments: node
+[ 31/39] medium       #9   [L2:10] FAIL  get_nodes                      774 ms
+[ 42/50] medium       #9   [L2:10] FAIL  get_nodes                     1022 ms
+[ 32/39] medium       #8   [L3:18] FAIL  get_message_details           1340 ms
+[ 43/50] medium       #8   [L3:18] FAIL  get_node_details              1825 ms  
+Missing required tool arguments: node
+[ 33/39] medium       #9   [L4:25] FAIL  get_message_details           1790 ms
+[ 44/50] medium       #9   [L4:25] FAIL  get_node_details              1686 ms
+[ 34/39] medium       #10  [L4:25] FAIL  get_services                  1397 ms
+[ 45/50] medium       #10  [L4:25] FAIL  get_services                  1068 ms
+[ 35/39] medium       #10  [L2:10] FAIL  no_tool                        809 ms
+[ 46/50] medium       #10  [L2:10] FAIL  get_topics                     738 ms
+[ 36/39] medium       #10  [L1:5] FAIL  get_battery_state              787 ms
+[ 47/50] medium       #10  [L1:5] FAIL  get_battery_state              808 ms
+[ 37/39] medium       #9   [L3:18] FAIL  get_message_details           1404 ms
+[ 48/50] medium       #9   [L3:18] FAIL  get_node_details              1669 ms  
+Missing required tool arguments: node
+[ 38/39] medium       #10   FAIL  get_parameters                2648 ms  Missing
+required tool arguments: node_name
+[ 49/50] medium       #10   FAIL  get_parameters                2231 ms  Missing
+required tool arguments: node_name
+[ 50/50] medium       #10  [L3:18] FAIL  get_node_details              1497 ms
+[ 39/39] medium       #10  [L3:18] FAIL  get_node_details              2078 ms  
+Missing required tool arguments: node
+all:36       pass 0/10 (0%)  latency mean 1938 ms, median 2231 ms
+L1:5         pass 2/10 (20%)  latency mean 644 ms, median 753 ms
+L3:18        pass 1/10 (10%)  latency mean 1124 ms, median 1315 ms
+L2:10        pass 0/10 (0%)  latency mean 696 ms, median 814 ms
+L4:25        pass 0/10 (0%)  latency mean 2873 ms, median 1604 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep/
+20261123-120027_llm_granite4-350m
+L4:25        pass 0/8 (0%)  latency mean 1504 ms, median 1431 ms
+L3:18        pass 2/8 (25%)  latency mean 1470 ms, median 1602 ms
+all:36       pass 0/8 (0%)  latency mean 1864 ms, median 1823 ms
+L1:5         pass 0/7 (0%)  latency mean 771 ms, median 645 ms
+L2:10        pass 0/8 (0%)  latency mean 733 ms, median 774 ms
+Saved in 
+/home/husarion/benchmarks_look_around2/look_around2_granite4-350m/medium__sweep/
+20261123-120027_llm_granite4-350m
+[rosbot] Benchmark finished.
+[rosbot] Benchmark finished.

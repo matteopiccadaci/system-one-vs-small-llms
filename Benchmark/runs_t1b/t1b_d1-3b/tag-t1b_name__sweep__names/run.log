@@ -1,0 +1,363 @@
+# 2026-11-26T22:34:06 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 3 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --name-variant look_around=get_zed_object_labels --require-tegrastats --out /home/husarion/benchmarks/t1b_d1-3b/tag-t1b_name__sweep__names --note batch=t1b_d1-3b run=tag-t1b_name__sweep__names --query-tags t1b_name --tool-set L1 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4529 MiB available; 'd1:3b' needs about 4313 MiB (file 3558 MiB = 3.7 
+GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/t1b_d1-3b/tag-t1b_name__sweep__names/20261126-223410_s
+1_d1-3b
+tegrastats: recording
+168 request(s): 4 tool set(s) x 14 query(ies) x 3; at least 14 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: Post "http://127.0.0.1:42925/v1/systemone":
+EOF
+[  1/168] see_detect_en #1    FAIL  -                            72889 ms  
+System One HTTP 500: Post "http://127.0.0.1:44667/v1/systemo
+[  2/168] see_en       #1    FAIL  -                            46641 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  3/168] battery_en1  #1    FAIL  -                            55586 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  4/168] see_scene_en #1   [L1~get_zed_object_labels:7] FAIL  -                
+59103 ms  System One HTTP 500: llama-server process has terminated: si
+[  5/168] topics_en    #1    FAIL  -                            58645 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  6/168] stop_en1     #1    FAIL  -                            51454 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  7/168] see_scene_en #1   [L1~look_around:7] FAIL  -                          
+52028 ms  System One HTTP 500: llama-server process has terminated: si
+[  8/168] see_scene_en #1    FAIL  -                            46690 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  9/168] nodes_en1    #1    FAIL  -                            52476 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 10/168] see_around_en #1    FAIL  -                            51250 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 11/168] move_forward_en #1    FAIL  -                            48125 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 12/168] battery_en1  #1   [L1~get_zed_object_labels:7] FAIL  -                
+47548 ms  System One HTTP 500: llama-server process has terminated: si
+[ 13/168] medium       #1   [L1~get_zed_object_labels:7] FAIL  -                
+48750 ms  System One HTTP 500: llama-server process has terminated: si
+[ 14/168] move_forward_en #1    FAIL  -                            45680 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 15/168] move_forward_en #1   [L1~get_zed_object_labels:7] FAIL  -             
+49555 ms  System One HTTP 500: llama-server process has terminated: si
+[ 16/168] see_around_en #1   [L1~get_zed_object_labels:7] FAIL  -               
+50262 ms  System One HTTP 500: llama-server process has terminated: si
+[ 17/168] topics_en    #1   [L1~get_zed_object_labels:7] FAIL  -                
+45210 ms  System One HTTP 500: llama-server process has terminated: si
+[ 18/168] battery_en2  #1   [L1~get_zed_object_labels:7] FAIL  -                
+48962 ms  System One HTTP 500: llama-server process has terminated: si
+[ 19/168] see_anybody_en #1   [L1~look_around:7] FAIL  -                        
+45497 ms  System One HTTP 500: llama-server process has terminated: si
+[ 20/168] see_around_en #1    FAIL  -                            45411 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 21/168] see_detect_en #1   [L1~look_around:7] FAIL  -                         
+45712 ms  System One HTTP 500: llama-server process has terminated: si
+[ 22/168] battery_en1  #1    FAIL  -                            49953 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 23/168] see_look_en  #1   [L1~get_zed_object_labels:7] FAIL  -                
+49528 ms  System One HTTP 500: llama-server process has terminated: si
+[ 24/168] see_anybody_en #1    FAIL  -                            45709 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 25/168] topics_en    #2    FAIL  -                            51988 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 26/168] nodes_en1    #1   [L1~get_zed_object_labels:7] FAIL  -                
+47204 ms  System One HTTP 500: llama-server process has terminated: si
+[ 27/168] medium       #1    FAIL  -                            49719 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 28/168] see_en       #1   [L1~get_zed_object_labels:7] FAIL  -                
+46160 ms  System One HTTP 500: llama-server process has terminated: si
+[ 29/168] battery_en2  #1    FAIL  -                            49466 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 30/168] see_scene_en #1    FAIL  -                            49762 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 31/168] battery_en2  #1    FAIL  -                            49185 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 32/168] medium       #1   [L1~look_around:7] FAIL  -                          
+48057 ms  System One HTTP 500: llama-server process has terminated: si
+[ 33/168] topics_en    #2   [L1~get_zed_object_labels:7] FAIL  -                
+47882 ms  System One HTTP 500: llama-server process has terminated: si
+[ 34/168] battery_en1  #1   [L1~look_around:7] FAIL  -                          
+47952 ms  System One HTTP 500: llama-server process has terminated: si
+[ 35/168] nodes_en1    #1   [L1~look_around:7] FAIL  -                          
+45456 ms  System One HTTP 500: llama-server process has terminated: si
+[ 36/168] nodes_en1    #1    FAIL  -                            49438 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 37/168] see_look_en  #1    FAIL  -                            47713 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 38/168] topics_en    #3   [L1~get_zed_object_labels:7] FAIL  -                
+47669 ms  System One HTTP 500: llama-server process has terminated: si
+[ 39/168] see_anybody_en #1   [L1~get_zed_object_labels:7] FAIL  -              
+48144 ms  System One HTTP 500: llama-server process has terminated: si
+[ 40/168] see_around_en #2   [L1~get_zed_object_labels:7] FAIL  -               
+47642 ms  System One HTTP 500: llama-server process has terminated: si
+[ 41/168] battery_en2  #1   [L1~look_around:7] FAIL  -                          
+47476 ms  System One HTTP 500: llama-server process has terminated: si
+[ 42/168] see_scene_en #2    FAIL  -                            48424 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 43/168] stop_en1     #1   [L1~get_zed_object_labels:7] FAIL  -                
+47666 ms  System One HTTP 500: llama-server process has terminated: si
+[ 44/168] medium       #2   [L1~look_around:7] FAIL  -                          
+47888 ms  System One HTTP 500: llama-server process has terminated: si
+[ 45/168] see_en       #1    FAIL  -                            47935 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 46/168] battery_en2  #2   [L1~look_around:7] FAIL  -                          
+47978 ms  System One HTTP 500: llama-server process has terminated: si
+[ 47/168] move_forward_en #1   [L1~look_around:7] FAIL  -                       
+48171 ms  System One HTTP 500: llama-server process has terminated: si
+[ 48/168] topics_en    #3    FAIL  -                            48420 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 49/168] move_forward_en #2    FAIL  -                            47959 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 50/168] see_en       #2   [L1~get_zed_object_labels:7] FAIL  -                
+48704 ms  System One HTTP 500: llama-server process has terminated: si
+[ 51/168] nodes_en1    #2   [L1~look_around:7] FAIL  -                          
+47952 ms  System One HTTP 500: llama-server process has terminated: si
+[ 52/168] see_around_en #1   [L1~look_around:7] FAIL  -                         
+47510 ms  System One HTTP 500: llama-server process has terminated: si
+[ 53/168] stop_en1     #1   [L1~look_around:7] FAIL  -                          
+48293 ms  System One HTTP 500: llama-server process has terminated: si
+[ 54/168] topics_en    #1   [L1~look_around:7] FAIL  -                          
+48020 ms  System One HTTP 500: llama-server process has terminated: si
+[ 55/168] move_forward_en #2   [L1~look_around:7] FAIL  -                       
+48088 ms  System One HTTP 500: llama-server process has terminated: si
+[ 56/168] battery_en1  #2    FAIL  -                            48438 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 57/168] medium       #2   [L1~get_zed_object_labels:7] FAIL  -                
+49210 ms  System One HTTP 500: llama-server process has terminated: si
+[ 58/168] see_backpack_en #1    FAIL  -                            48198 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 59/168] see_around_en #2    FAIL  -                            48744 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 60/168] medium       #1    FAIL  -                            48441 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 61/168] see_detect_en #2    FAIL  -                            47691 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 62/168] see_en       #1   [L1~look_around:7] FAIL  -                          
+48178 ms  System One HTTP 500: llama-server process has terminated: si
+[ 63/168] stop_en1     #1    FAIL  -                            48922 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 64/168] battery_en1  #2   [L1~get_zed_object_labels:7] FAIL  -                
+48176 ms  System One HTTP 500: llama-server process has terminated: si
+[ 65/168] see_anybody_en #2   [L1~look_around:7] FAIL  -                        
+45647 ms  System One HTTP 500: llama-server process has terminated: si
+[ 66/168] medium       #2    FAIL  -                            45647 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 67/168] nodes_en1    #2    FAIL  -                            48483 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 68/168] see_look_en  #2    FAIL  -                            45932 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 69/168] see_look_en  #2   [L1~get_zed_object_labels:7] FAIL  -                
+45727 ms  System One HTTP 500: llama-server process has terminated: si
+[ 70/168] nodes_en1    #2   [L1~get_zed_object_labels:7] FAIL  -                
+48648 ms  System One HTTP 500: llama-server process has terminated: si
+[ 71/168] battery_en2  #2    FAIL  -                            47747 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 72/168] see_look_en  #1    FAIL  -                            47652 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 73/168] battery_en2  #2    FAIL  -                            46150 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 74/168] stop_en1     #2   [L1~look_around:7] FAIL  -                          
+45666 ms  System One HTTP 500: llama-server process has terminated: si
+[ 75/168] see_en       #2   [L1~look_around:7] FAIL  -                          
+45921 ms  System One HTTP 500: llama-server process has terminated: si
+[ 76/168] see_en       #2    FAIL  -                            45665 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 77/168] see_backpack_en #1    FAIL  -                            46164 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 78/168] stop_en1     #2   [L1~get_zed_object_labels:7] FAIL  -                
+46445 ms  System One HTTP 500: llama-server process has terminated: si
+[ 79/168] see_detect_en #2   [L1~look_around:7] FAIL  -                         
+45840 ms  System One HTTP 500: llama-server process has terminated: si
+[ 80/168] see_backpack_en #1   [L1~get_zed_object_labels:7] FAIL  -             
+45708 ms  System One HTTP 500: llama-server process has terminated: si
+[ 81/168] topics_en    #2   [L1~look_around:7] FAIL  -                          
+46172 ms  System One HTTP 500: llama-server process has terminated: si
+[ 82/168] see_around_en #3   [L1~get_zed_object_labels:7] FAIL  -               
+47169 ms  System One HTTP 500: llama-server process has terminated: si
+[ 83/168] see_en       #2    FAIL  -                            45905 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 84/168] topics_en    #1    FAIL  -                            45913 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 85/168] see_scene_en #3    FAIL  -                            45954 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 86/168] see_scene_en #2    FAIL  -                            45907 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 87/168] see_scene_en #2   [L1~get_zed_object_labels:7] FAIL  -                
+45939 ms  System One HTTP 500: llama-server process has terminated: si
+[ 88/168] see_look_en  #2    FAIL  -                            45536 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 89/168] nodes_en1    #3   [L1~get_zed_object_labels:7] FAIL  -                
+45961 ms  System One HTTP 500: llama-server process has terminated: si
+[ 90/168] see_detect_en #1   [L1~get_zed_object_labels:7] FAIL  -               
+46453 ms  System One HTTP 500: llama-server process has terminated: si
+[ 91/168] see_look_en  #3    FAIL  -                            45900 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 92/168] battery_en2  #2   [L1~get_zed_object_labels:7] FAIL  -                
+45871 ms  System One HTTP 500: llama-server process has terminated: si
+[ 93/168] see_backpack_en #1   [L1~look_around:7] FAIL  -                       
+46415 ms  System One HTTP 500: llama-server process has terminated: si
+[ 94/168] see_detect_en #2   [L1~get_zed_object_labels:7] FAIL  -               
+46370 ms  System One HTTP 500: llama-server process has terminated: si
+[ 95/168] see_en       #3    FAIL  -                            47200 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 96/168] see_detect_en #1    FAIL  -                            48199 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 97/168] see_look_en  #1   [L1~look_around:7] FAIL  -                          
+48197 ms  System One HTTP 500: llama-server process has terminated: si
+[ 98/168] see_anybody_en #1    FAIL  -                            46637 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 99/168] medium       #3   [L1~get_zed_object_labels:7] FAIL  -                
+45675 ms  System One HTTP 500: llama-server process has terminated: si
+[100/168] see_detect_en #2    FAIL  -                            45925 ms  
+System One HTTP 500: llama-server process has terminated: si
+[101/168] battery_en1  #2    FAIL  -                            45778 ms  System
+One HTTP 500: llama-server process has terminated: si
+[102/168] see_around_en #2    FAIL  -                            45944 ms  
+System One HTTP 500: llama-server process has terminated: si
+[103/168] move_forward_en #2    FAIL  -                            45719 ms  
+System One HTTP 500: llama-server process has terminated: si
+[104/168] see_anybody_en #2   [L1~get_zed_object_labels:7] FAIL  -              
+45684 ms  System One HTTP 500: llama-server process has terminated: si
+[105/168] see_backpack_en #2   [L1~look_around:7] FAIL  -                       
+46159 ms  System One HTTP 500: llama-server process has terminated: si
+[106/168] battery_en2  #3   [L1~look_around:7] FAIL  -                          
+45995 ms  System One HTTP 500: llama-server process has terminated: si
+[107/168] stop_en1     #3   [L1~get_zed_object_labels:7] FAIL  -                
+46426 ms  System One HTTP 500: llama-server process has terminated: si
+[108/168] move_forward_en #2   [L1~get_zed_object_labels:7] FAIL  -             
+45557 ms  System One HTTP 500: llama-server process has terminated: si
+[109/168] see_around_en #2   [L1~look_around:7] FAIL  -                         
+45680 ms  System One HTTP 500: llama-server process has terminated: si
+[110/168] see_around_en #3    FAIL  -                            45974 ms  
+System One HTTP 500: llama-server process has terminated: si
+[111/168] battery_en1  #2   [L1~look_around:7] FAIL  -                          
+46426 ms  System One HTTP 500: llama-server process has terminated: si
+[112/168] see_en       #3   [L1~get_zed_object_labels:7] FAIL  -                
+45633 ms  System One HTTP 500: llama-server process has terminated: si
+[113/168] see_anybody_en #3   [L1~get_zed_object_labels:7] FAIL  -              
+45653 ms  System One HTTP 500: llama-server process has terminated: si
+[114/168] see_scene_en #3    FAIL  -                            45679 ms  System
+One HTTP 500: llama-server process has terminated: si
+[115/168] stop_en1     #2    FAIL  -                            46382 ms  System
+One HTTP 500: llama-server process has terminated: si
+[116/168] see_backpack_en #2    FAIL  -                            46264 ms  
+System One HTTP 500: llama-server process has terminated: si
+[117/168] see_scene_en #2   [L1~look_around:7] FAIL  -                          
+45948 ms  System One HTTP 500: llama-server process has terminated: si
+[118/168] see_anybody_en #3   [L1~look_around:7] FAIL  -                        
+45396 ms  System One HTTP 500: llama-server process has terminated: si
+[119/168] see_anybody_en #2    FAIL  -                            45742 ms  
+System One HTTP 500: llama-server process has terminated: si
+[120/168] see_detect_en #3    FAIL  -                            46181 ms  
+System One HTTP 500: llama-server process has terminated: si
+[121/168] see_look_en  #3    FAIL  -                            45691 ms  System
+One HTTP 500: llama-server process has terminated: si
+[122/168] nodes_en1    #3   [L1~look_around:7] FAIL  -                          
+45949 ms  System One HTTP 500: llama-server process has terminated: si
+[123/168] battery_en2  #3    FAIL  -                            46185 ms  System
+One HTTP 500: llama-server process has terminated: si
+[124/168] see_en       #3    FAIL  -                            46163 ms  System
+One HTTP 500: llama-server process has terminated: si
+[125/168] see_around_en #3   [L1~look_around:7] FAIL  -                         
+45686 ms  System One HTTP 500: llama-server process has terminated: si
+[126/168] battery_en1  #3    FAIL  -                            45914 ms  System
+One HTTP 500: llama-server process has terminated: si
+[127/168] see_scene_en #3   [L1~look_around:7] FAIL  -                          
+45910 ms  System One HTTP 500: llama-server process has terminated: si
+[128/168] medium       #2    FAIL  -                            46148 ms  System
+One HTTP 500: llama-server process has terminated: si
+[129/168] medium       #3    FAIL  -                            45662 ms  System
+One HTTP 500: llama-server process has terminated: si
+[130/168] medium       #3   [L1~look_around:7] FAIL  -                          
+45620 ms  System One HTTP 500: llama-server process has terminated: si
+[131/168] stop_en1     #2    FAIL  -                            46159 ms  System
+One HTTP 500: llama-server process has terminated: si
+[132/168] move_forward_en #3   [L1~look_around:7] FAIL  -                       
+45651 ms  System One HTTP 500: llama-server process has terminated: si
+[133/168] topics_en    #3   [L1~look_around:7] FAIL  -                          
+46145 ms  System One HTTP 500: llama-server process has terminated: si
+[134/168] see_en       #3   [L1~look_around:7] FAIL  -                          
+45512 ms  System One HTTP 500: llama-server process has terminated: si
+[135/168] see_backpack_en #3    FAIL  -                            46767 ms  
+System One HTTP 500: llama-server process has terminated: si
+[136/168] nodes_en1    #3    FAIL  -                            45990 ms  System
+One HTTP 500: llama-server process has terminated: si
+[137/168] see_anybody_en #2    FAIL  -                            45897 ms  
+System One HTTP 500: llama-server process has terminated: si
+[138/168] see_detect_en #3    FAIL  -                            45689 ms  
+System One HTTP 500: llama-server process has terminated: si
+[139/168] battery_en1  #3   [L1~get_zed_object_labels:7] FAIL  -                
+45914 ms  System One HTTP 500: llama-server process has terminated: si
+[140/168] see_backpack_en #2   [L1~get_zed_object_labels:7] FAIL  -             
+45428 ms  System One HTTP 500: llama-server process has terminated: si
+[141/168] see_anybody_en #3    FAIL  -                            45427 ms  
+System One HTTP 500: llama-server process has terminated: si
+[142/168] nodes_en1    #2    FAIL  -                            45927 ms  System
+One HTTP 500: llama-server process has terminated: si
+[143/168] stop_en1     #3    FAIL  -                            45920 ms  System
+One HTTP 500: llama-server process has terminated: si
+[144/168] see_backpack_en #2    FAIL  -                            45923 ms  
+System One HTTP 500: llama-server process has terminated: si
+[145/168] medium       #3    FAIL  -                            45914 ms  System
+One HTTP 500: llama-server process has terminated: si
+[146/168] stop_en1     #3   [L1~look_around:7] FAIL  -                          
+45690 ms  System One HTTP 500: llama-server process has terminated: si
+[147/168] see_look_en  #2   [L1~look_around:7] FAIL  -                          
+45973 ms  System One HTTP 500: llama-server process has terminated: si
+[148/168] see_backpack_en #3   [L1~get_zed_object_labels:7] FAIL  -             
+48218 ms  System One HTTP 500: llama-server process has terminated: si
+[149/168] see_backpack_en #3   [L1~look_around:7] FAIL  -                       
+45893 ms  System One HTTP 500: llama-server process has terminated: si
+[150/168] battery_en1  #3    FAIL  -                            45927 ms  System
+One HTTP 500: llama-server process has terminated: si
+[151/168] move_forward_en #3   [L1~get_zed_object_labels:7] FAIL  -             
+45920 ms  System One HTTP 500: llama-server process has terminated: si
+[152/168] see_look_en  #3   [L1~look_around:7] FAIL  -                          
+45679 ms  System One HTTP 500: llama-server process has terminated: si
+[153/168] see_anybody_en #3    FAIL  -                            47655 ms  
+System One HTTP 500: llama-server process has terminated: si
+[154/168] see_scene_en #3   [L1~get_zed_object_labels:7] FAIL  -                
+45944 ms  System One HTTP 500: llama-server process has terminated: si
+[155/168] see_detect_en #3   [L1~look_around:7] FAIL  -                         
+45959 ms  System One HTTP 500: llama-server process has terminated: si
+[156/168] topics_en    #2    FAIL  -                            46199 ms  System
+One HTTP 500: llama-server process has terminated: si
+[157/168] battery_en2  #3   [L1~get_zed_object_labels:7] FAIL  -                
+47953 ms  System One HTTP 500: llama-server process has terminated: si
+[158/168] move_forward_en #3    FAIL  -                            46001 ms  
+System One HTTP 500: llama-server process has terminated: si
+[159/168] nodes_en1    #3    FAIL  -                            45906 ms  System
+One HTTP 500: llama-server process has terminated: si
+[160/168] see_backpack_en #3    FAIL  -                            45670 ms  
+System One HTTP 500: llama-server process has terminated: si
+[161/168] see_detect_en #3   [L1~get_zed_object_labels:7] FAIL  -               
+46689 ms  System One HTTP 500: llama-server process has terminated: si
+[162/168] stop_en1     #3    FAIL  -                            46223 ms  System
+One HTTP 500: llama-server process has terminated: si
+[163/168] see_around_en #3    FAIL  -                            45714 ms  
+System One HTTP 500: llama-server process has terminated: si
+[164/168] topics_en    #3    FAIL  -                            46145 ms  System
+One HTTP 500: llama-server process has terminated: si
+[165/168] see_look_en  #3   [L1~get_zed_object_labels:7] FAIL  -                
+45925 ms  System One HTTP 500: llama-server process has terminated: si
+[166/168] battery_en1  #3   [L1~look_around:7] FAIL  -                          
+45947 ms  System One HTTP 500: llama-server process has terminated: si
+[167/168] move_forward_en #3    FAIL  -                            46427 ms  
+System One HTTP 500: llama-server process has terminated: si
+[168/168] battery_en2  #3    FAIL  -                            45910 ms  System
+One HTTP 500: llama-server process has terminated: si
+all~look_around:36 pass 0/42 (0%)  latency mean 48162 ms, median 46223 ms
+all~get_zed_object_labels:36 pass 0/42 (0%)  latency mean 46940 ms, median 46163
+ms
+L1~get_zed_object_labels:7 pass 0/42 (0%)  latency mean 47340 ms, median 46689 
+ms
+L1~look_around:7 pass 0/42 (0%)  latency mean 46651 ms, median 45973 ms
+Saved in 
+/home/husarion/benchmarks/t1b_d1-3b/tag-t1b_name__sweep__names/20261126-223410_s
+1_d1-3b
+[rosbot] Benchmark finished.

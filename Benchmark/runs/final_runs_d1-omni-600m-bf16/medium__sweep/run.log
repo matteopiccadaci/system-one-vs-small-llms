@@ -1,0 +1,76 @@
+# 2026-10-28T09:11:41 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/medium__sweep --note batch=final_runs_d1-omni-600m-bf16 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] Starting the ZED (camera_model: zed2); right after power-on this can take 1-2 minutes...
+[rosbot] waiting for the pose on /zed/zed_node/pose .....
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 438 MiB available with 'd1-omni:600m-bf16' already loaded (file 1151 MiB
+= 1.2 GB).
+Run folder: 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/medium__sweep/20261028-09
+1206_s1_d1-omni-600m-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] medium       #1    FAIL  no_tool                        332 ms
+[  2/50] medium       #1   [L1:5] FAIL  no_tool                        136 ms
+[  3/50] medium       #1   [L3:18] FAIL  no_tool                        227 ms
+[  4/50] medium       #1   [L2:10] FAIL  get_actions                    259 ms
+[  5/50] medium       #1   [L4:25] FAIL  no_tool                        294 ms
+[  6/50] medium       #2   [L2:10] FAIL  no_tool                        162 ms
+[  7/50] medium       #2   [L1:5] PASS  get_zed_object_labels          766 ms
+[  8/50] medium       #2   [L3:18] FAIL  no_tool                        195 ms
+[  9/50] medium       #2    FAIL  no_tool                        346 ms
+[ 10/50] medium       #3   [L1:5] FAIL  move_robot                     219 ms
+[ 11/50] medium       #2   [L4:25] FAIL  no_tool                        270 ms
+[ 12/50] medium       #3   [L4:25] FAIL  no_tool                        314 ms
+[ 13/50] medium       #3   [L3:18] FAIL  no_tool                        225 ms
+[ 14/50] medium       #3    FAIL  no_tool                        348 ms
+[ 15/50] medium       #4   [L1:5] FAIL  move_robot                     199 ms
+[ 16/50] medium       #4   [L4:25] FAIL  no_tool                        294 ms
+[ 17/50] medium       #3   [L2:10] FAIL  get_actions                    262 ms
+[ 18/50] medium       #4   [L3:18] FAIL  no_tool                        211 ms
+[ 19/50] medium       #4    FAIL  no_tool                        316 ms
+[ 20/50] medium       #4   [L2:10] FAIL  no_tool                        168 ms
+[ 21/50] medium       #5   [L2:10] FAIL  no_tool                        181 ms
+[ 22/50] medium       #5   [L3:18] FAIL  no_tool                        243 ms
+[ 23/50] medium       #5    FAIL  no_tool                        313 ms
+[ 24/50] medium       #5   [L1:5] PASS  get_zed_object_labels          297 ms
+[ 25/50] medium       #6   [L1:5] FAIL  no_tool                        151 ms
+[ 26/50] medium       #7   [L1:5] FAIL  no_tool                        126 ms
+[ 27/50] medium       #6    FAIL  no_tool                        328 ms
+[ 28/50] medium       #7    FAIL  no_tool                        320 ms
+[ 29/50] medium       #5   [L4:25] FAIL  no_tool                        337 ms
+[ 30/50] medium       #6   [L2:10] FAIL  get_actions                    243 ms
+[ 31/50] medium       #6   [L3:18] FAIL  no_tool                        220 ms
+[ 32/50] medium       #8    FAIL  no_tool                        324 ms
+[ 33/50] medium       #8   [L1:5] FAIL  move_robot                     184 ms
+[ 34/50] medium       #6   [L4:25] FAIL  no_tool                        295 ms
+[ 35/50] medium       #7   [L2:10] FAIL  no_tool                        163 ms
+[ 36/50] medium       #9   [L1:5] FAIL  move_robot                     178 ms
+[ 37/50] medium       #9    FAIL  no_tool                        335 ms
+[ 38/50] medium       #8   [L2:10] FAIL  no_tool                        151 ms
+[ 39/50] medium       #7   [L4:25] FAIL  no_tool                        305 ms
+[ 40/50] medium       #7   [L3:18] FAIL  no_tool                        224 ms
+[ 41/50] medium       #8   [L4:25] FAIL  no_tool                        268 ms
+[ 42/50] medium       #9   [L2:10] FAIL  get_actions                    242 ms
+[ 43/50] medium       #8   [L3:18] FAIL  no_tool                        217 ms
+[ 44/50] medium       #9   [L4:25] FAIL  no_tool                        301 ms
+[ 45/50] medium       #10  [L4:25] FAIL  no_tool                        306 ms
+[ 46/50] medium       #10  [L2:10] FAIL  no_tool                        163 ms
+[ 47/50] medium       #10  [L1:5] PASS  get_zed_object_labels          381 ms
+[ 48/50] medium       #9   [L3:18] FAIL  no_tool                        195 ms
+[ 49/50] medium       #10   FAIL  no_tool                        317 ms
+[ 50/50] medium       #10  [L3:18] FAIL  no_tool                        203 ms
+all:36       pass 0/10 (0%)  latency mean 328 ms, median 328 ms
+L1:5         pass 3/10 (30%)  latency mean 264 ms, median 199 ms
+L3:18        pass 0/10 (0%)  latency mean 216 ms, median 220 ms
+L2:10        pass 0/10 (0%)  latency mean 199 ms, median 181 ms
+L4:25        pass 0/10 (0%)  latency mean 298 ms, median 301 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_d1-omni-600m-bf16/medium__sweep/20261028-09
+1206_s1_d1-omni-600m-bf16
+[rosbot] Benchmark finished.
+[rosbot] Stopping zed...

@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+hard__sweep,done,0,2026-10-22T09:52:24,2026-10-22T09:59:38,/home/husarion/benchmarks/20261022-095217/hard__sweep/20261022-095228_s1_tev1-0.8b

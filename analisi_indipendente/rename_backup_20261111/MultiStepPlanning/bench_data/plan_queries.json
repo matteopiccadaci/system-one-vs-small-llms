@@ -1,0 +1,98 @@
+{
+  "_comment": "Planning queries: a request that needs 2-3 tools one after the other. Each has the expected steps (tools that are right for the step, and the arguments expected when the primary tool is chosen). 'ordered' defaults to true. Only English queries run by default; the Italian ones stay hidden (--query-lang it). At most 10 queries: the plan is long to run on an LLM.",
+  "queries": [
+    {
+      "id": "go_then_right",
+      "text": "Go towards the backpack, then go right.",
+      "lang": "en",
+      "tags": ["plan", "two_steps"],
+      "steps": [
+        {"tools": ["go_to_detected_object"], "args": {"target_object": ["backpack"]}},
+        {"tools": ["move_robot"], "args": {"direction": ["right"]}}
+      ]
+    },
+    {
+      "id": "battery_then_forward",
+      "text": "Check the battery, then move forward.",
+      "lang": "en",
+      "tags": ["plan", "two_steps"],
+      "steps": [
+        {"tools": ["get_battery_state"]},
+        {"tools": ["move_robot"], "args": {"direction": ["forward"]}}
+      ]
+    },
+    {
+      "id": "look_then_person",
+      "text": "Tell me what you see, then go to the person.",
+      "lang": "en",
+      "tags": ["plan", "two_steps"],
+      "steps": [
+        {"tools": ["get_zed_object_labels"]},
+        {"tools": ["go_to_detected_object"], "args": {"target_object": ["person"]}}
+      ]
+    },
+    {
+      "id": "person_then_stop",
+      "text": "Go towards the person, then stop.",
+      "lang": "en",
+      "tags": ["plan", "two_steps"],
+      "steps": [
+        {"tools": ["go_to_detected_object"], "args": {"target_object": ["person"]}},
+        {"tools": ["stop_robot"]}
+      ]
+    },
+    {
+      "id": "left_then_right",
+      "text": "Turn left, then turn right.",
+      "lang": "en",
+      "tags": ["plan", "two_steps"],
+      "steps": [
+        {"tools": ["move_robot"], "args": {"direction": ["left"]}},
+        {"tools": ["move_robot"], "args": {"direction": ["right"]}}
+      ]
+    },
+    {
+      "id": "battery_and_look",
+      "text": "Check the battery and tell me what you see.",
+      "lang": "en",
+      "ordered": false,
+      "tags": ["plan", "two_steps"],
+      "steps": [
+        {"tools": ["get_battery_state"]},
+        {"tools": ["get_zed_object_labels"]}
+      ]
+    },
+    {
+      "id": "look_backpack_left",
+      "text": "Tell me what you see, go towards the backpack, then go left.",
+      "lang": "en",
+      "tags": ["plan", "three_steps"],
+      "steps": [
+        {"tools": ["get_zed_object_labels"]},
+        {"tools": ["go_to_detected_object"], "args": {"target_object": ["backpack"]}},
+        {"tools": ["move_robot"], "args": {"direction": ["left"]}}
+      ]
+    },
+    {
+      "id": "topics_nodes_battery",
+      "text": "List the topics, the nodes, then check the battery.",
+      "lang": "en",
+      "tags": ["plan", "three_steps"],
+      "steps": [
+        {"tools": ["get_topics"]},
+        {"tools": ["get_nodes"]},
+        {"tools": ["get_battery_state"]}
+      ]
+    },
+    {
+      "id": "go_then_right_it",
+      "text": "Vai verso lo zaino, poi vai a destra.",
+      "lang": "it",
+      "tags": ["plan", "two_steps"],
+      "steps": [
+        {"tools": ["go_to_detected_object"], "args": {"target_object": ["backpack"]}},
+        {"tools": ["move_robot"], "args": {"direction": ["right"]}}
+      ]
+    }
+  ]
+}

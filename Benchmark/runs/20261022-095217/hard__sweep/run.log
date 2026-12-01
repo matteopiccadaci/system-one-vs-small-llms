@@ -1,0 +1,79 @@
+# 2026-10-22T09:52:24 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --require-tegrastats --out /home/husarion/benchmarks/20261022-095217/hard__sweep --note batch=20261022-095217 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all --check-determinism 50
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 2956 MiB available with 'tev1:0.8b' already loaded (file 795 MiB = 0.8 
+GB).
+Run folder: 
+/home/husarion/benchmarks/20261022-095217/hard__sweep/20261022-095228_s1_tev1-0.
+8b
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (50 identical requests)...
+determinism: {'requests': 50, 'text': 'Go towards the bag.', 'choices': 
+{'go_to_detected_object': 50}, 'identical_choice': True, 'max_probability_diff':
+0.0}
+[  1/50] hard         #1    FAIL  get_actions                   1675 ms
+[  2/50] hard         #1   [L1:5] FAIL  no_tool                        356 ms
+[  3/50] hard         #1   [L3:18] PASS  go_to_detected_object          958 ms
+[  4/50] hard         #1   [L2:10] FAIL  no_tool                        452 ms
+[  5/50] hard         #1   [L4:25] PASS  go_to_detected_object         1537 ms
+[  6/50] hard         #2   [L2:10] FAIL  no_tool                        444 ms
+[  7/50] hard         #2   [L1:5] PASS  go_to_detected_object          580 ms
+[  8/50] hard         #2   [L3:18] PASS  go_to_detected_object          940 ms
+[  9/50] hard         #2    PASS  go_to_detected_object         1842 ms
+[ 10/50] hard         #3   [L1:5] FAIL  no_tool                        362 ms
+[ 11/50] hard         #2   [L4:25] PASS  go_to_detected_object         1450 ms
+[ 12/50] hard         #3   [L4:25] PASS  go_to_detected_object         1367 ms
+[ 13/50] hard         #3   [L3:18] PASS  go_to_detected_object          911 ms
+[ 14/50] hard         #3    PASS  go_to_detected_object         1782 ms
+[ 15/50] hard         #4   [L1:5] PASS  go_to_detected_object          601 ms
+[ 16/50] hard         #4   [L4:25] PASS  go_to_detected_object         1419 ms
+[ 17/50] hard         #3   [L2:10] PASS  go_to_detected_object          726 ms
+[ 18/50] hard         #4   [L3:18] PASS  go_to_detected_object          908 ms
+[ 19/50] hard         #4    FAIL  analyze_previously_received_image      1591 ms
+No image found at ./camera/received_image.jpeg
+[ 20/50] hard         #4   [L2:10] PASS  go_to_detected_object          698 ms
+[ 21/50] hard         #5   [L2:10] PASS  go_to_detected_object          728 ms
+[ 22/50] hard         #5   [L3:18] PASS  go_to_detected_object          905 ms
+[ 23/50] hard         #5    PASS  go_to_detected_object         1824 ms
+[ 24/50] hard         #5   [L1:5] FAIL  no_tool                        419 ms
+[ 25/50] hard         #6   [L1:5] PASS  go_to_detected_object          594 ms
+[ 26/50] hard         #7   [L1:5] FAIL  no_tool                        332 ms
+[ 27/50] hard         #6    PASS  go_to_detected_object         1796 ms
+[ 28/50] hard         #7    PASS  go_to_detected_object         1802 ms
+[ 29/50] hard         #5   [L4:25] PASS  go_to_detected_object         1445 ms
+[ 30/50] hard         #6   [L2:10] FAIL  no_tool                        455 ms
+[ 31/50] hard         #6   [L3:18] PASS  go_to_detected_object          918 ms
+[ 32/50] hard         #8    PASS  go_to_detected_object         1907 ms
+[ 33/50] hard         #8   [L1:5] FAIL  no_tool                        368 ms
+[ 34/50] hard         #6   [L4:25] PASS  go_to_detected_object         1553 ms
+[ 35/50] hard         #7   [L2:10] PASS  go_to_detected_object          750 ms
+[ 36/50] hard         #9   [L1:5] FAIL  no_tool                        365 ms
+[ 37/50] hard         #9    PASS  go_to_detected_object         1903 ms
+[ 38/50] hard         #8   [L2:10] FAIL  move_robot                     619 ms
+[ 39/50] hard         #7   [L4:25] PASS  go_to_detected_object         1473 ms
+[ 40/50] hard         #7   [L3:18] PASS  go_to_detected_object         1006 ms
+[ 41/50] hard         #8   [L4:25] PASS  go_to_detected_object         1525 ms
+[ 42/50] hard         #9   [L2:10] PASS  go_to_detected_object          729 ms
+[ 43/50] hard         #8   [L3:18] PASS  go_to_detected_object          975 ms
+[ 44/50] hard         #9   [L4:25] PASS  go_to_detected_object         1471 ms
+[ 45/50] hard         #10  [L4:25] PASS  go_to_detected_object         1482 ms
+[ 46/50] hard         #10  [L2:10] PASS  go_to_detected_object          723 ms
+[ 47/50] hard         #10  [L1:5] PASS  go_to_detected_object          640 ms
+[ 48/50] hard         #9   [L3:18] FAIL  no_tool                        717 ms
+[ 49/50] hard         #10   FAIL  get_parameter                 1642 ms
+[ 50/50] hard         #10  [L3:18] PASS  go_to_detected_object          961 ms
+all:36       pass 7/10 (70%)  latency mean 1776 ms, median 1802 ms
+L1:5         pass 4/10 (40%)  latency mean 462 ms, median 419 ms
+L3:18        pass 9/10 (90%)  latency mean 920 ms, median 940 ms
+L2:10        pass 6/10 (60%)  latency mean 632 ms, median 723 ms
+L4:25        pass 10/10 (100%)  latency mean 1472 ms, median 1473 ms
+Saved in 
+/home/husarion/benchmarks/20261022-095217/hard__sweep/20261022-095228_s1_tev1-0.
+8b
+[rosbot] Benchmark finished.

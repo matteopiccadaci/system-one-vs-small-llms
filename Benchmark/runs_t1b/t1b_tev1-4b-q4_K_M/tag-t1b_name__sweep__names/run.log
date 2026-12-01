@@ -1,0 +1,345 @@
+# 2026-11-26T20:41:22 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 3 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --name-variant look_around=get_zed_object_labels --require-tegrastats --out /home/husarion/benchmarks/t1b_tev1-4b-q4_K_M/tag-t1b_name__sweep__names --note batch=t1b_tev1-4b-q4_K_M run=tag-t1b_name__sweep__names --query-tags t1b_name --tool-set L1 all
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4993 MiB available; 'tev1:4b-q4_K_M' needs about 3320 MiB (file 2655 MiB
+= 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/t1b_tev1-4b-q4_K_M/tag-t1b_name__sweep__names/20261126
+-204126_s1_tev1-4b-q4_K_M
+tegrastats: recording
+168 request(s): 4 tool set(s) x 14 query(ies) x 3; at least 14 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: llama-server process has terminated: 
+signal: terminated
+[  1/168] see_detect_en #1    FAIL  -                            50336 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  2/168] see_en       #1    FAIL  -                            49455 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  3/168] battery_en1  #1    FAIL  -                            50328 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  4/168] see_scene_en #1   [L1~get_zed_object_labels:7] FAIL  -                
+50757 ms  System One HTTP 500: llama-server process has terminated: si
+[  5/168] topics_en    #1    FAIL  -                            49814 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  6/168] stop_en1     #1    FAIL  -                            49475 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  7/168] see_scene_en #1   [L1~look_around:7] FAIL  -                          
+49733 ms  System One HTTP 500: llama-server process has terminated: si
+[  8/168] see_scene_en #1    FAIL  -                            50310 ms  System
+One HTTP 500: llama-server process has terminated: si
+[  9/168] nodes_en1    #1    FAIL  -                            50005 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 10/168] see_around_en #1    FAIL  -                            49490 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 11/168] move_forward_en #1    FAIL  -                            49972 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 12/168] battery_en1  #1   [L1~get_zed_object_labels:7] FAIL  -                
+50477 ms  System One HTTP 500: llama-server process has terminated: si
+[ 13/168] medium       #1   [L1~get_zed_object_labels:7] FAIL  -                
+50209 ms  System One HTTP 500: llama-server process has terminated: si
+[ 14/168] move_forward_en #1    FAIL  -                            50337 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 15/168] move_forward_en #1   [L1~get_zed_object_labels:7] FAIL  -             
+49479 ms  System One HTTP 500: llama-server process has terminated: si
+[ 16/168] see_around_en #1   [L1~get_zed_object_labels:7] FAIL  -               
+49570 ms  System One HTTP 500: llama-server process has terminated: si
+[ 17/168] topics_en    #1   [L1~get_zed_object_labels:7] FAIL  -                
+49993 ms  System One HTTP 500: llama-server process has terminated: si
+[ 18/168] battery_en2  #1   [L1~get_zed_object_labels:7] FAIL  -                
+49985 ms  System One HTTP 500: llama-server process has terminated: si
+[ 19/168] see_anybody_en #1   [L1~look_around:7] FAIL  -                        
+50516 ms  System One HTTP 500: llama-server process has terminated: si
+[ 20/168] see_around_en #1    FAIL  -                            49885 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 21/168] see_detect_en #1   [L1~look_around:7] FAIL  -                         
+49792 ms  System One HTTP 500: llama-server process has terminated: si
+[ 22/168] battery_en1  #1    FAIL  -                            49746 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 23/168] see_look_en  #1   [L1~get_zed_object_labels:7] FAIL  -                
+49277 ms  System One HTTP 500: llama-server process has terminated: si
+[ 24/168] see_anybody_en #1    FAIL  -                            49977 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 25/168] topics_en    #2    FAIL  -                            50772 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 26/168] nodes_en1    #1   [L1~get_zed_object_labels:7] FAIL  -                
+50300 ms  System One HTTP 500: llama-server process has terminated: si
+[ 27/168] medium       #1    FAIL  -                            49748 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 28/168] see_en       #1   [L1~get_zed_object_labels:7] FAIL  -                
+50321 ms  System One HTTP 500: llama-server process has terminated: si
+[ 29/168] battery_en2  #1    FAIL  -                            50303 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 30/168] see_scene_en #1    FAIL  -                            49987 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 31/168] battery_en2  #1    FAIL  -                            50579 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 32/168] medium       #1   [L1~look_around:7] FAIL  -                          
+49869 ms  System One HTTP 500: llama-server process has terminated: si
+[ 33/168] topics_en    #2   [L1~get_zed_object_labels:7] FAIL  -                
+49749 ms  System One HTTP 500: llama-server process has terminated: si
+[ 34/168] battery_en1  #1   [L1~look_around:7] FAIL  -                          
+49970 ms  System One HTTP 500: llama-server process has terminated: si
+[ 35/168] nodes_en1    #1   [L1~look_around:7] FAIL  -                          
+49701 ms  System One HTTP 500: llama-server process has terminated: si
+[ 36/168] nodes_en1    #1    FAIL  -                            49772 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 37/168] see_look_en  #1    FAIL  -                            50752 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 38/168] topics_en    #3   [L1~get_zed_object_labels:7] FAIL  -                
+50027 ms  System One HTTP 500: llama-server process has terminated: si
+[ 39/168] see_anybody_en #1   [L1~get_zed_object_labels:7] FAIL  -              
+50385 ms  System One HTTP 500: llama-server process has terminated: si
+[ 40/168] see_around_en #2   [L1~get_zed_object_labels:7] FAIL  -               
+50070 ms  System One HTTP 500: llama-server process has terminated: si
+[ 41/168] battery_en2  #1   [L1~look_around:7] FAIL  -                          
+50784 ms  System One HTTP 500: llama-server process has terminated: si
+[ 42/168] see_scene_en #2    FAIL  -                            50731 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 43/168] stop_en1     #1   [L1~get_zed_object_labels:7] FAIL  -                
+49943 ms  System One HTTP 500: llama-server process has terminated: si
+[ 44/168] medium       #2   [L1~look_around:7] FAIL  -                          
+50949 ms  System One HTTP 500: llama-server process has terminated: si
+[ 45/168] see_en       #1    FAIL  -                            51219 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 46/168] battery_en2  #2   [L1~look_around:7] FAIL  -                          
+49776 ms  System One HTTP 500: llama-server process has terminated: si
+[ 47/168] move_forward_en #1   [L1~look_around:7] FAIL  -                       
+50463 ms  System One HTTP 500: llama-server process has terminated: si
+[ 48/168] topics_en    #3    FAIL  -                            50744 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 49/168] move_forward_en #2    FAIL  -                            50248 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 50/168] see_en       #2   [L1~get_zed_object_labels:7] FAIL  -                
+49968 ms  System One HTTP 500: llama-server process has terminated: si
+[ 51/168] nodes_en1    #2   [L1~look_around:7] FAIL  -                          
+50265 ms  System One HTTP 500: llama-server process has terminated: si
+[ 52/168] see_around_en #1   [L1~look_around:7] FAIL  -                         
+50184 ms  System One HTTP 500: llama-server process has terminated: si
+[ 53/168] stop_en1     #1   [L1~look_around:7] FAIL  -                          
+50567 ms  System One HTTP 500: llama-server process has terminated: si
+[ 54/168] topics_en    #1   [L1~look_around:7] FAIL  -                          
+49957 ms  System One HTTP 500: llama-server process has terminated: si
+[ 55/168] move_forward_en #2   [L1~look_around:7] FAIL  -                       
+50506 ms  System One HTTP 500: llama-server process has terminated: si
+[ 56/168] battery_en1  #2    FAIL  -                            50292 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 57/168] medium       #2   [L1~get_zed_object_labels:7] FAIL  -                
+50028 ms  System One HTTP 500: llama-server process has terminated: si
+[ 58/168] see_backpack_en #1    FAIL  -                            49548 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 59/168] see_around_en #2    FAIL  -                            50680 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 60/168] medium       #1    FAIL  -                            49805 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 61/168] see_detect_en #2    FAIL  -                            49990 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 62/168] see_en       #1   [L1~look_around:7] FAIL  -                          
+50009 ms  System One HTTP 500: llama-server process has terminated: si
+[ 63/168] stop_en1     #1    FAIL  -                            50426 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 64/168] battery_en1  #2   [L1~get_zed_object_labels:7] FAIL  -                
+50500 ms  System One HTTP 500: llama-server process has terminated: si
+[ 65/168] see_anybody_en #2   [L1~look_around:7] FAIL  -                        
+50104 ms  System One HTTP 500: llama-server process has terminated: si
+[ 66/168] medium       #2    FAIL  -                            50233 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 67/168] nodes_en1    #2    FAIL  -                            50973 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 68/168] see_look_en  #2    FAIL  -                            50367 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 69/168] see_look_en  #2   [L1~get_zed_object_labels:7] FAIL  -                
+50485 ms  System One HTTP 500: llama-server process has terminated: si
+[ 70/168] nodes_en1    #2   [L1~get_zed_object_labels:7] FAIL  -                
+50179 ms  System One HTTP 500: llama-server process has terminated: si
+[ 71/168] battery_en2  #2    FAIL  -                            50508 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 72/168] see_look_en  #1    FAIL  -                            50290 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 73/168] battery_en2  #2    FAIL  -                            50227 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 74/168] stop_en1     #2   [L1~look_around:7] FAIL  -                          
+50249 ms  System One HTTP 500: llama-server process has terminated: si
+[ 75/168] see_en       #2   [L1~look_around:7] FAIL  -                          
+51024 ms  System One HTTP 500: llama-server process has terminated: si
+[ 76/168] see_en       #2    FAIL  -                            49716 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 77/168] see_backpack_en #1    FAIL  -                            50238 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 78/168] stop_en1     #2   [L1~get_zed_object_labels:7] FAIL  -                
+50416 ms  System One HTTP 500: llama-server process has terminated: si
+[ 79/168] see_detect_en #2   [L1~look_around:7] FAIL  -                         
+50994 ms  System One HTTP 500: llama-server process has terminated: si
+[ 80/168] see_backpack_en #1   [L1~get_zed_object_labels:7] FAIL  -             
+50572 ms  System One HTTP 500: llama-server process has terminated: si
+[ 81/168] topics_en    #2   [L1~look_around:7] FAIL  -                          
+49827 ms  System One HTTP 500: llama-server process has terminated: si
+[ 82/168] see_around_en #3   [L1~get_zed_object_labels:7] FAIL  -               
+50226 ms  System One HTTP 500: llama-server process has terminated: si
+[ 83/168] see_en       #2    FAIL  -                            50245 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 84/168] topics_en    #1    FAIL  -                            51253 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 85/168] see_scene_en #3    FAIL  -                            50347 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 86/168] see_scene_en #2    FAIL  -                            50029 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 87/168] see_scene_en #2   [L1~get_zed_object_labels:7] FAIL  -                
+50167 ms  System One HTTP 500: llama-server process has terminated: si
+[ 88/168] see_look_en  #2    FAIL  -                            50211 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 89/168] nodes_en1    #3   [L1~get_zed_object_labels:7] FAIL  -                
+49961 ms  System One HTTP 500: llama-server process has terminated: si
+[ 90/168] see_detect_en #1   [L1~get_zed_object_labels:7] FAIL  -               
+50288 ms  System One HTTP 500: llama-server process has terminated: si
+[ 91/168] see_look_en  #3    FAIL  -                            50766 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 92/168] battery_en2  #2   [L1~get_zed_object_labels:7] FAIL  -                
+50232 ms  System One HTTP 500: llama-server process has terminated: si
+[ 93/168] see_backpack_en #1   [L1~look_around:7] FAIL  -                       
+50061 ms  System One HTTP 500: llama-server process has terminated: si
+[ 94/168] see_detect_en #2   [L1~get_zed_object_labels:7] FAIL  -               
+50218 ms  System One HTTP 500: llama-server process has terminated: si
+[ 95/168] see_en       #3    FAIL  -                            50779 ms  System
+One HTTP 500: llama-server process has terminated: si
+[ 96/168] see_detect_en #1    FAIL  -                            49934 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 97/168] see_look_en  #1   [L1~look_around:7] FAIL  -                          
+50482 ms  System One HTTP 500: llama-server process has terminated: si
+[ 98/168] see_anybody_en #1    FAIL  -                            50538 ms  
+System One HTTP 500: llama-server process has terminated: si
+[ 99/168] medium       #3   [L1~get_zed_object_labels:7] FAIL  -                
+50661 ms  System One HTTP 500: llama-server process has terminated: si
+[100/168] see_detect_en #2    FAIL  -                            51709 ms  
+System One HTTP 500: llama-server process has terminated: si
+[101/168] battery_en1  #2    FAIL  -                            50225 ms  System
+One HTTP 500: llama-server process has terminated: si
+[102/168] see_around_en #2    FAIL  -                            51868 ms  
+System One HTTP 500: llama-server process has terminated: si
+[103/168] move_forward_en #2    PASS  move_robot                   56371 ms
+[104/168] see_anybody_en #2   [L1~get_zed_object_labels:7] PASS  look_around    
+1453 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[105/168] see_backpack_en #2   [L1~look_around:7] PASS  look_around             
+1297 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[106/168] battery_en2  #3   [L1~look_around:7] PASS  get_battery_state          
+1985 ms
+[107/168] stop_en1     #3   [L1~get_zed_object_labels:7] PASS  stop_robot       
+1705 ms
+[108/168] move_forward_en #2   [L1~get_zed_object_labels:7] PASS  move_robot    
+1555 ms
+[109/168] see_around_en #2   [L1~look_around:7] PASS  look_around               
+1313 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[110/168] see_around_en #3    PASS  look_around                   5339 ms  Topic
+/zed/zed_node/obj_det/objects does not exist (is the p
+[111/168] battery_en1  #2   [L1~look_around:7] PASS  get_battery_state          
+1931 ms
+[112/168] see_en       #3   [L1~get_zed_object_labels:7] PASS  look_around      
+1256 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[113/168] see_anybody_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool        
+1289 ms
+[114/168] see_scene_en #3    PASS  look_around                   5307 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[115/168] stop_en1     #2    PASS  stop_robot                    5915 ms
+[116/168] see_backpack_en #2    PASS  look_around                   5474 ms  
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[117/168] see_scene_en #2   [L1~look_around:7] PASS  look_around                
+1364 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[118/168] see_anybody_en #3   [L1~look_around:7] PASS  look_around              
+1294 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[119/168] see_anybody_en #2    PASS  look_around                   5524 ms  
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[120/168] see_detect_en #3    PASS  look_around                   5403 ms  Topic
+/zed/zed_node/obj_det/objects does not exist (is the p
+[121/168] see_look_en  #3    PASS  look_around                   5302 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[122/168] nodes_en1    #3   [L1~look_around:7] PASS  get_nodes                  
+1306 ms
+[123/168] battery_en2  #3    PASS  get_battery_state             5684 ms
+[124/168] see_en       #3    PASS  look_around                   5353 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[125/168] see_around_en #3   [L1~look_around:7] PASS  look_around               
+1273 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[126/168] battery_en1  #3    PASS  get_battery_state             5935 ms
+[127/168] see_scene_en #3   [L1~look_around:7] PASS  look_around                
+1355 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[128/168] medium       #2    PASS  look_around                   5549 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[129/168] medium       #3    FAIL  no_tool                       5397 ms
+[130/168] medium       #3   [L1~look_around:7] PASS  look_around                
+1268 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[131/168] stop_en1     #2    PASS  stop_robot                    6054 ms
+[132/168] move_forward_en #3   [L1~look_around:7] PASS  move_robot              
+1657 ms
+[133/168] topics_en    #3   [L1~look_around:7] PASS  get_topics                 
+1361 ms
+[134/168] see_en       #3   [L1~look_around:7] PASS  look_around                
+1306 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[135/168] see_backpack_en #3    PASS  look_around                   5530 ms  
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[136/168] nodes_en1    #3    PASS  get_nodes                     5455 ms
+[137/168] see_anybody_en #2    PASS  look_around                   5563 ms  
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[138/168] see_detect_en #3    PASS  look_around                   5476 ms  Topic
+/zed/zed_node/obj_det/objects does not exist (is the p
+[139/168] battery_en1  #3   [L1~get_zed_object_labels:7] PASS  get_battery_state
+1985 ms
+[140/168] see_backpack_en #2   [L1~get_zed_object_labels:7] PASS  look_around   
+1410 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[141/168] see_anybody_en #3    PASS  look_around                   5371 ms  
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[142/168] nodes_en1    #2    PASS  get_nodes                     5518 ms
+[143/168] stop_en1     #3    PASS  stop_robot                    5924 ms
+[144/168] see_backpack_en #2    PASS  look_around                   5584 ms  
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[145/168] medium       #3    PASS  look_around                   5497 ms  Topic 
+/zed/zed_node/obj_det/objects does not exist (is the p
+[146/168] stop_en1     #3   [L1~look_around:7] PASS  stop_robot                 
+1754 ms
+[147/168] see_look_en  #2   [L1~look_around:7] PASS  look_around                
+1399 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[148/168] see_backpack_en #3   [L1~get_zed_object_labels:7] PASS  look_around   
+1349 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[149/168] see_backpack_en #3   [L1~look_around:7] PASS  look_around             
+1429 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[150/168] battery_en1  #3    PASS  get_battery_state             5730 ms
+[151/168] move_forward_en #3   [L1~get_zed_object_labels:7] PASS  move_robot    
+1711 ms
+[152/168] see_look_en  #3   [L1~look_around:7] PASS  look_around                
+1303 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[153/168] see_anybody_en #3    FAIL  no_tool                       5319 ms
+[154/168] see_scene_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+1298 ms
+[155/168] see_detect_en #3   [L1~look_around:7] PASS  look_around               
+1282 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[156/168] topics_en    #2    PASS  get_topics                    5660 ms
+[157/168] battery_en2  #3   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2187 ms
+[158/168] move_forward_en #3    PASS  move_robot                    5960 ms
+[159/168] nodes_en1    #3    PASS  get_nodes                     5310 ms
+[160/168] see_backpack_en #3    PASS  look_around                   5407 ms  
+Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[161/168] see_detect_en #3   [L1~get_zed_object_labels:7] PASS  look_around     
+1257 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[162/168] stop_en1     #3    PASS  stop_robot                    6064 ms
+[163/168] see_around_en #3    PASS  look_around                   5477 ms  Topic
+/zed/zed_node/obj_det/objects does not exist (is the p
+[164/168] topics_en    #3    PASS  get_topics                    5350 ms
+[165/168] see_look_en  #3   [L1~get_zed_object_labels:7] PASS  look_around      
+1420 ms  Topic /zed/zed_node/obj_det/objects does not exist (is the p
+[166/168] battery_en1  #3   [L1~look_around:7] PASS  get_battery_state          
+3958 ms
+[167/168] move_forward_en #3    PASS  move_robot                    5738 ms
+[168/168] battery_en2  #3    PASS  get_battery_state             5728 ms
+all~look_around:36 pass 16/42 (38%)  latency mean 33267 ms, median 49814 ms
+all~get_zed_object_labels:36 pass 16/42 (38%)  latency mean 32339 ms, median 
+49885 ms
+L1~get_zed_object_labels:7 pass 11/42 (26%)  latency mean 35103 ms, median 49993
+ms
+L1~look_around:7 pass 19/42 (45%)  latency mean 28229 ms, median 49776 ms
+Saved in 
+/home/husarion/benchmarks/t1b_tev1-4b-q4_K_M/tag-t1b_name__sweep__names/20261126
+-204126_s1_tev1-4b-q4_K_M
+[rosbot] Benchmark finished.

@@ -1,0 +1,90 @@
+# 2026-10-29T20:06:31 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --request-timeout 120 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/simple__sweep --note batch=final_runs_lfm2.5-thinking-1.2b-bf16 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4988 MiB available; 'lfm2.5-thinking:1.2b-bf16' needs about 2859 MiB 
+(file 2235 MiB = 2.3 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/simple__sweep/202
+61029-200635_llm_lfm2.5-thinking-1.2b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+A request of the determinism check failed, so the check stops here (OllamaError:
+Chat request timed out: no answer after 120 s (ReadTimeout). The model was still
+generating (a thinking model can go on for minutes): raise --request-timeout, or
+limit the answer with --num-predict.). The run goes on.
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {}, 'identical_choice': None, 'max_probability_diff': None, 
+'answered': 0, 'error': 'OllamaError: Chat request timed out: no answer after 
+120 s (ReadTimeout). The model was still generating (a thinking model can go on 
+for minutes): raise --request-timeout, or limit the answer with --num-predict.',
+'tool_set': 'L1'}
+[  1/50] simple       #1    PASS  get_topics                    8439 ms
+[  2/50] simple       #1   [L1:6] FAIL  no_tool                      58268 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                    9644 ms
+[  4/50] simple       #1   [L2:10] FAIL  no_tool                      41455 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    9307 ms
+[  6/50] simple       #2   [L2:10] FAIL  no_tool                      46916 ms
+[  7/50] simple       #2   [L1:6] FAIL  -                           120097 ms  
+Chat request timed out: no answer after 120 s (ReadTimeout).
+[  8/50] simple       #2   [L3:18] PASS  get_topics                    7530 ms
+[  9/50] simple       #2    PASS  get_topics                    8412 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                   44139 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                   11359 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    8461 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    9214 ms
+[ 14/50] simple       #3    PASS  get_topics                    9318 ms
+[ 15/50] simple       #4   [L1:6] FAIL  no_tool                      62188 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                    6862 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                   10167 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                    8118 ms
+[ 19/50] simple       #4    PASS  get_topics                    6678 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                    8480 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                    9491 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                    8974 ms
+[ 23/50] simple       #5    PASS  get_topics                    9036 ms
+[ 24/50] simple       #5   [L1:6] FAIL  -                           120114 ms  
+Chat request timed out: no answer after 120 s (ReadTimeout).
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                   66423 ms
+[ 26/50] simple       #7   [L1:6] FAIL  -                           120118 ms  
+Chat request timed out: no answer after 120 s (ReadTimeout).
+[ 27/50] simple       #6    PASS  get_topics                    8750 ms
+[ 28/50] simple       #7    PASS  get_topics                    8668 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                   12010 ms
+[ 30/50] simple       #6   [L2:10] FAIL  no_tool                      57006 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                    8307 ms
+[ 32/50] simple       #8    FAIL  -                            10819 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 33/50] simple       #8   [L1:6] FAIL  no_tool                      91517 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    8156 ms
+[ 35/50] simple       #7   [L2:10] FAIL  no_tool                      44252 ms
+[ 36/50] simple       #9   [L1:6] FAIL  no_tool                      33741 ms
+[ 37/50] simple       #9    PASS  get_topics                    7344 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                   11588 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                   14018 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                    8292 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    8129 ms
+[ 42/50] simple       #9   [L2:10] FAIL  no_tool                      36957 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                    9969 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    6948 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    8243 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                   12097 ms
+[ 47/50] simple       #10  [L1:6] FAIL  no_tool                      42222 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                   17752 ms
+[ 49/50] simple       #10   PASS  get_topics                    8323 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                   11376 ms
+all:36       pass 9/10 (90%)  latency mean 8579 ms, median 8668 ms
+L1:6         pass 2/10 (20%)  latency mean 75883 ms, median 66423 ms
+L3:18        pass 10/10 (100%)  latency mean 9918 ms, median 9214 ms
+L2:10        pass 5/10 (50%)  latency mean 27841 ms, median 36957 ms
+L4:25        pass 10/10 (100%)  latency mean 9349 ms, median 8461 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_lfm2.5-thinking-1.2b-bf16/simple__sweep/202
+61029-200635_llm_lfm2.5-thinking-1.2b-bf16
+[rosbot] Benchmark finished.

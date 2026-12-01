@@ -1,0 +1,98 @@
+# 2026-10-29T08:33:30 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --num-ctx 8192 --selection-only --require-tegrastats --out /home/husarion/benchmarks/final_runs_granite4-350m/medium__sweep --note batch=final_runs_granite4-350m run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5601 MiB available; 'granite4:350m' needs about 1143 MiB (file 676 MiB =
+0.7 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/final_runs_granite4-350m/medium__sweep/20261029-083334
+_llm_granite4-350m
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 5 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10    0.9 s  about 0.1 min in all
+    2/10    0.5 s
+    3/10    0.5 s
+    4/10    0.5 s
+    5/10    0.5 s
+    6/10    0.5 s
+    7/10    0.5 s
+    8/10    0.5 s
+    9/10    0.5 s
+   10/10    0.5 s
+determinism: {'requests': 10, 'text': 'What do you see?', 'choices': 
+{'get_zed_object_labels': 10}, 'identical_choice': True, 'max_probability_diff':
+None, 'tool_set': 'L1'}
+[  1/50] medium       #1    FAIL  no_tool                       1446 ms
+[  2/50] medium       #1   [L1:5] FAIL  no_tool                        743 ms
+[  3/50] medium       #1   [L3:18] FAIL  get_nodes                      922 ms
+[  4/50] medium       #1   [L2:10] FAIL  get_nodes                      789 ms
+[  5/50] medium       #1   [L4:25] FAIL  get_message_details           1995 ms  
+Missing required tool arguments: message_type
+[  6/50] medium       #2   [L2:10] FAIL  get_services                   764 ms
+[  7/50] medium       #2   [L1:5] PASS  get_zed_object_labels          835 ms
+[  8/50] medium       #2   [L3:18] FAIL  get_nodes                      905 ms
+[  9/50] medium       #2    FAIL  get_parameters                1964 ms  Missing
+required tool arguments: node_name
+[ 10/50] medium       #3   [L1:5] PASS  get_zed_object_labels          789 ms
+[ 11/50] medium       #2   [L4:25] FAIL  get_nodes                     1616 ms
+[ 12/50] medium       #3   [L4:25] FAIL  get_node_details              2555 ms  
+Missing required tool arguments: node
+[ 13/50] medium       #3   [L3:18] FAIL  no_tool                       1490 ms
+[ 14/50] medium       #3    FAIL  get_parameter                 1975 ms  Missing
+required tool arguments: name
+[ 15/50] medium       #4   [L1:5] PASS  get_zed_object_labels          841 ms
+[ 16/50] medium       #4   [L4:25] FAIL  get_nodes                     1354 ms
+[ 17/50] medium       #3   [L2:10] PASS  get_zed_object_labels          935 ms
+[ 18/50] medium       #4   [L3:18] FAIL  get_nodes                      922 ms
+[ 19/50] medium       #4    FAIL  get_message_details           2147 ms
+[ 20/50] medium       #4   [L2:10] FAIL  get_nodes                      872 ms
+[ 21/50] medium       #5   [L2:10] FAIL  get_nodes                      755 ms
+[ 22/50] medium       #5   [L3:18] FAIL  get_battery_state              973 ms
+[ 23/50] medium       #5    FAIL  get_node_details              1739 ms
+[ 24/50] medium       #5   [L1:5] PASS  get_zed_object_labels          871 ms
+[ 25/50] medium       #6   [L1:5] PASS  get_zed_object_labels          787 ms
+[ 26/50] medium       #7   [L1:5] PASS  get_zed_object_labels          825 ms
+[ 27/50] medium       #6    FAIL  get_node_details              2013 ms  Missing
+required tool arguments: node
+[ 28/50] medium       #7    FAIL  get_services                  1658 ms
+[ 29/50] medium       #5   [L4:25] FAIL  get_nodes                     1445 ms
+[ 30/50] medium       #6   [L2:10] PASS  get_zed_object_labels          898 ms
+[ 31/50] medium       #6   [L3:18] FAIL  get_node_details              1539 ms
+[ 32/50] medium       #8    FAIL  get_node_details              1998 ms  Missing
+required tool arguments: node
+[ 33/50] medium       #8   [L1:5] FAIL  no_tool                       1121 ms
+[ 34/50] medium       #6   [L4:25] PASS  get_zed_object_labels         1497 ms
+[ 35/50] medium       #7   [L2:10] FAIL  no_tool                       1414 ms
+[ 36/50] medium       #9   [L1:5] PASS  get_zed_object_labels         1346 ms
+[ 37/50] medium       #9    FAIL  get_node_details              1999 ms
+[ 38/50] medium       #8   [L2:10] FAIL  get_services                   850 ms
+[ 39/50] medium       #7   [L4:25] FAIL  get_nodes                     1344 ms
+[ 40/50] medium       #7   [L3:18] PASS  get_zed_object_labels         1103 ms
+[ 41/50] medium       #8   [L4:25] FAIL  get_node_details              1804 ms  
+Missing required tool arguments: node
+[ 42/50] medium       #9   [L2:10] FAIL  no_tool                       1676 ms
+[ 43/50] medium       #8   [L3:18] PASS  get_zed_object_labels         1037 ms
+[ 44/50] medium       #9   [L4:25] FAIL  get_node_details              1472 ms
+[ 45/50] medium       #10  [L4:25] FAIL  get_message_details           1827 ms
+[ 46/50] medium       #10  [L2:10] FAIL  get_nodes                      879 ms
+[ 47/50] medium       #10  [L1:5] PASS  get_zed_object_labels          832 ms
+[ 48/50] medium       #9   [L3:18] FAIL  get_message_details           1406 ms
+[ 49/50] medium       #10   FAIL  get_parameters                1946 ms  Missing
+required tool arguments: node_name
+[ 50/50] medium       #10  [L3:18] FAIL  get_node_details              1353 ms  
+Missing required tool arguments: node
+all:36       pass 0/10 (0%)  latency mean 1889 ms, median 1975 ms
+L1:5         pass 8/10 (80%)  latency mean 899 ms, median 835 ms
+L3:18        pass 2/10 (20%)  latency mean 1165 ms, median 1103 ms
+L2:10        pass 2/10 (20%)  latency mean 983 ms, median 879 ms
+L4:25        pass 1/10 (10%)  latency mean 1691 ms, median 1616 ms
+Saved in 
+/home/husarion/benchmarks/final_runs_granite4-350m/medium__sweep/20261029-083334
+_llm_granite4-350m
+[rosbot] Benchmark finished.

@@ -1,0 +1,10 @@
+tev1:4b-q4_K_M tag:t1b_name REPS=3 DETERMINISM=0 NAME_VARIANT=look_around=get_zed_object_labels
+d1:3b tag:t1b_name REPS=3 DETERMINISM=0 NAME_VARIANT=look_around=get_zed_object_labels
+granite4:3b tag:t1b_name REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+granite4:3b tag:t1b_schema REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum
+qwen3.5:0.8b-bf16 tag:t1b_name REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+qwen3.5:0.8b-bf16 tag:t1b_schema REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum
+granite4:350m tag:t1b_name REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+granite4:350m tag:t1b_schema REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum
+lfm2.5-thinking:1.2b-bf16 tag:t1b_name REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 NAME_VARIANT=look_around=get_zed_object_labels
+lfm2.5-thinking:1.2b-bf16 tag:t1b_schema REPS=5 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300 SCHEMA_VARIANTS=server,enum
