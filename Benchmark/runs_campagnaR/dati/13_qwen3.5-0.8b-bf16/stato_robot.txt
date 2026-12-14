@@ -1,0 +1,116 @@
+== 2026-12-04 02:02:45 boot 98bf483a57594bc28ba35d5824b97dfa uptime 80 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         566        5979           1        1071        6957
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2046 91740 dockerd
+   2988 46964 python3
+   1594 44748 snapd
+   1702 42440 containerd
+   2472 39968 caddy
+   2652 39520 python3
+   2960 39520 python3
+   2110 36300 ollama
+   2120 29028 ros2
+   3103 26956 foxglove_bridge
+    524 25676 multipathd
+cpu-thermal 53625
+gpu-thermal 53906
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53468
+soc1-thermal 53593
+soc2-thermal 51468
+tj-thermal 53687
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-04 02:24:22 boot 0910d17e7b054b11bf52b7ca58ae0855 uptime 80 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         573        5975           1        1068        6949
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2016 92148 dockerd
+   2947 46856 python3
+   1558 44888 snapd
+   1658 41544 containerd
+   2433 39804 caddy
+   2918 39532 python3
+   2795 39512 python3
+   2072 35544 ollama
+   3063 26992 foxglove_bridge
+   2079 26444 ros2
+    527 25676 multipathd
+cpu-thermal 53656
+gpu-thermal 53625
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53218
+soc1-thermal 53437
+soc2-thermal 51375
+tj-thermal 53687
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-04 02:43:06 boot a9ebc8ac109a4153b1d1023755261aca uptime 79 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         565        5980           1        1071        6957
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2070 91976 dockerd
+   2965 46984 python3
+   1593 44192 snapd
+   1690 41772 containerd
+   2913 39532 python3
+   2574 39504 python3
+   2373 39360 caddy
+   2135 34868 ollama
+   2137 29028 ros2
+   3081 27120 foxglove_bridge
+    523 25676 multipathd
+cpu-thermal 53625
+gpu-thermal 53562
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53156
+soc1-thermal 53375
+soc2-thermal 51312
+tj-thermal 53718
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-10 19:13:47 boot 046803c7e3e649db87d25d11447eba84 uptime 3187 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617        1544        5293           1         779        5975
+Swap:            255         249           6
+    PID   RSS COMMAND
+   3614 32276 python3
+    525 25676 multipathd
+   4156 19520 python3
+   3621 19168 python3
+   1627 18680 tailscaled
+   2030 17772 dockerd
+   3123 16068 ros2_control_no
+    488 15304 systemd-journal
+   2088 14748 ollama
+   3047 13284 python3
+   2066 13216 nvargus-daemon
+cpu-thermal 55718
+gpu-thermal 56343
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 55937
+soc1-thermal 56218
+soc2-thermal 53750
+tj-thermal 56343
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 

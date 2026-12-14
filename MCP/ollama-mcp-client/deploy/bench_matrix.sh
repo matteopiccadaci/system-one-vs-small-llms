@@ -87,6 +87,7 @@ DETERMINISM="${DETERMINISM:-}"              # --check-determinism K: same reques
 DETERMINISM_SCOPE="${DETERMINISM_SCOPE:-first}" # first: only in the first run of the batch; all: in every run
 REPS="${REPS:-10}"                          # -n: repetitions per query (and tool set)
 DELAY="${DELAY:-5}"                         # --delay: seconds between requests
+MAX_CONSEC_FAIL="${MAX_CONSEC_FAIL:-}"      # --max-consecutive-failures: stop a run early after N failed requests in a row (empty: never)
 MAX_TEMP="${MAX_TEMP:-}"                    # --max-temp: empty = no control. The ROSbot idles at ~67 C and works at 73-75 C: a limit below that waits 10 minutes before every request
 ORDER="${ORDER:-interleaved}"               # --order: requests mixed (blocks: one tool set after the other)
 TOOL_ORDER="${TOOL_ORDER:-shuffle}"         # --tool-order: the tools shown in a different order every time
@@ -496,6 +497,7 @@ common_args() { # prints one option per line
   printf '%s\n' --memory-margin-mb "$MEMORY_MARGIN_MB" -n "$REPS" --delay "$DELAY" \
     --order "$ORDER" --tool-order "$TOOL_ORDER" --seed "$SEED" --baseline-seconds "$BASELINE_SECONDS"
   [ -n "$MAX_TEMP" ] && printf '%s\n' --max-temp "$MAX_TEMP"
+  [ -n "$MAX_CONSEC_FAIL" ] && printf '%s\n' --max-consecutive-failures "$MAX_CONSEC_FAIL"
   if [ "$BACKEND" = llm ]; then # options of the LLM requests; a System One model has none
     [ -n "$NUM_CTX" ] && printf '%s\n' --num-ctx "$NUM_CTX"
     [ -n "$TEMPERATURE" ] && printf '%s\n' --temperature "$TEMPERATURE"

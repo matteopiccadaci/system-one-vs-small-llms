@@ -1,0 +1,341 @@
+Dec 03 17:34:56 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 17:34:57 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 17:34:57 husarion kernel: hid-generic 0003:2B03:F781.0003: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 13
+Dec 03 17:44:14 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 17:44:14 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 15 using tegra-xusb
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 17:44:14 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 17:44:14 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 15
+Dec 03 17:52:37 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 17:52:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 16 using tegra-xusb
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 17:52:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 17:52:37 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 17:55:30 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 17:55:31 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 17:55:31 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 17:55:31 husarion kernel: hid-generic 0003:2B03:F781.0004: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 16
+Dec 03 17:58:21 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 17:58:21 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 17 using tegra-xusb
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 17:58:21 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 17:58:21 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 17
+Dec 03 18:09:26 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 18:09:26 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 18 using tegra-xusb
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 18:09:26 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 18:09:26 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 18:14:00 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 18:14:01 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 18:14:01 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 18:14:01 husarion kernel: hid-generic 0003:2B03:F781.0005: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 18:30:59 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 18
+Dec 03 18:30:59 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 18:30:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 18:30:59 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 19 using tegra-xusb
+Dec 03 18:31:00 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 18:31:00 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 18:31:00 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 18:31:00 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 18:31:00 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 18:31:00 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 18:31:00 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 18:31:00 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 19
+Dec 03 18:35:59 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 18:35:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 20 using tegra-xusb
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 18:35:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 18:35:59 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 20
+Dec 03 18:44:30 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 18:44:30 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 21 using tegra-xusb
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 18:44:30 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 18:44:30 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 18:45:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:46:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:46:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:46:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:46:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:50:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:50:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:45 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:50:45 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:50:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:50:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:50:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:50:55 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:50:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:51:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:51:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:51:45 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:51:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:51:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 18:51:53 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 21
+Dec 03 18:55:06 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 18:55:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 22 using tegra-xusb
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 18:55:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 18:55:06 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 22
+Dec 03 18:57:45 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 18:57:45 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 23 using tegra-xusb
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 18:57:45 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 18:57:45 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 19:02:20 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 19:02:21 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 19:02:21 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 19:02:22 husarion kernel: hid-generic 0003:2B03:F781.0006: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 19:12:52 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 19:12:53 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 19:12:53 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 19:12:53 husarion kernel: hid-generic 0003:2B03:F781.0007: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 23
+Dec 03 19:15:22 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 19:15:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 24 using tegra-xusb
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 19:15:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 19:15:22 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 24
+Dec 03 19:17:11 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 19:17:11 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 25 using tegra-xusb
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 19:17:11 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 19:17:11 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 19:20:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:21 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:33 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:33 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:20:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:20:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:08 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:16 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:17 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:24 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:33 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:38 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 25
+Dec 03 19:21:38 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 19:21:38 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 26 using tegra-xusb
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 19:21:39 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 19:21:39 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 19:21:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:21:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:21:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:22:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:22:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:22:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:22:04 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:22:04 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:22:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:22:18 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:22:19 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:22:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:22:36 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:22:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:22:44 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:24:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:24:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:24:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:24:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:24:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:24:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:24:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:24:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:24:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:24:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:24:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:08 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:10 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:16 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:16 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:18 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:55 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:56 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:25:56 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:25:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:04 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:12 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:14 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:19 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:21 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:33 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:37 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:37 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:26:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:26:55 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:04 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:10 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:10 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:13 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:19 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:21 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:27 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:29 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:36 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:57 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:27:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:27:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:28:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:28:06 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:28:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:28:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:28:36 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:28:44 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:28:45 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:28:45 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:28:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:28:53 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:28:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:08 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:08 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:11 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:17 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:18 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:18 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 19:29:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 19:29:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0

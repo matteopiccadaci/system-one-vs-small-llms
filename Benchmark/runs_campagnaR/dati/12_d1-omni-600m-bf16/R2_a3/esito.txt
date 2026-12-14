@@ -1,0 +1,8 @@
+runs=3
+incomplete=1
+stopped_early=2
+zed_lost=0
+requests=28
+failed=28
+fail_share=1.0
+status=incomplete

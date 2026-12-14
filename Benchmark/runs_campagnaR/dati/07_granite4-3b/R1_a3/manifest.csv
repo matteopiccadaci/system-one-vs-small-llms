@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+ext__sweep,done,0,2026-12-10T01:59:40,2026-12-10T02:44:50,/home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R1_a3/ext__sweep/20261210-015946_llm_granite4-3b

@@ -1,0 +1,34 @@
+# Campaign R (Benchmark/PIANO_RIVALUTAZIONE.md, sections 4-6): every evaluation on the 16 models, run by campagna.sh.
+# One line per item, in this order:   MODEL  KIND  [OPTIONS]
+#   KIND      s1 (System One: blocks R2 R1 R4 R3) or llm (blocks R2 R1 R4 R5 R3); anchor = the anchor run (tev1:0.8b-bf16,
+#             medium and see_en, 10 repetitions, as on 16/11) to see whether anything drifts during the campaign
+#   base=TAG  a variant made on the robot from TAG (pulled, then removed once the variant exists)
+#   num_batch=N  the variant's PARAMETER num_batch (kev: its package takes only 512 tokens per question)
+#   num_ctx=N  the variant's PARAMETER num_ctx (kev: its package loads 73 728 tokens, 3 GB on the GPU; with the ZED the
+#             robot froze in the pilot of 02/12; 8192 as tev1:0.8b, its twin on the same base)
+#   fallback=TAG  precision rule: if more than 10% of the requests of R2 fail, or the breaker stops it, the whole model
+#             is measured again with TAG (the next precision that fits)
+# The order of the 16 models was drawn on 02/12/2026 with random.Random(20261202).shuffle; the anchors come at the
+# start, after every 4 models and at the end. Do not reorder lines once the campaign has started: steps are named by
+# their position.
+tev1:0.8b-bf16             anchor
+lfm3:1.7b-bf16             llm   fallback=lfm3:1.7b-q8_0
+llama3.2:3b-instruct-q6_K  llm   fallback=llama3.2:3b-instruct-q4_K_M
+tev1:4b-q4_K_M             s1
+granite4:350m              llm
+tev1:0.8b-bf16             anchor
+granite4:3b                llm
+qwen3.5:4b-q4_K_M          llm
+lfm2.5-thinking:1.2b-bf16  llm
+phi4-mini:3.8b-q4_K_M      llm
+tev1:0.8b-bf16             anchor
+d1-omni:600m-bf16          s1
+qwen3.5:0.8b-bf16          llm
+d1:3b                      s1
+nemotron-3-nano:4b-q4_K_M  llm
+tev1:0.8b-bf16             anchor
+tev1:0.8b-bf16             s1
+kev-b2048-c8k:0.8b-bf16  s1    base=kev:0.8b-bf16 num_batch=2048 num_ctx=8192
+qwen3.5:2b-q8_0            llm
+d3:2b-q8_0                 s1
+tev1:0.8b-bf16             anchor

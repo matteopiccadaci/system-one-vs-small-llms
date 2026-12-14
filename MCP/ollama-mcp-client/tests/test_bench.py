@@ -377,3 +377,70 @@ async def test_clock_state_unknown_does_not_block():
     from rich.console import Console
 
     assert await bench.wait_for_clock(Console(record=True), check=lambda: None) == "unknown"
+
+
+# ---------------------------------------------------------------- the circuit breaker (--max-consecutive-failures)
+
+
+async def test_after_n_failures_in_a_row_the_run_stops_early_and_keeps_its_rows(tmp_path):
+    agent = ScriptedAgent(
+        [reply("get_topics"), OllamaError("killed"), OllamaError("killed"), OllamaError("killed")]
+    )
+    sleeps, stopped = [], {}
+
+    async def fake_sleep(seconds):
+        sleeps.append(seconds)
+
+    writer = RunWriter(tmp_path)
+    rows = await run_requests(
+        agent,
+        [("simple", i) for i in range(1, 7)],
+        backend="s1",
+        model="m",
+        writer=writer,
+        delay_s=5.0,
+        sleep=fake_sleep,
+        max_consecutive_failures=3,
+        stopped=stopped,
+    )
+    writer.close()
+    assert len(rows) == 4 and len(agent.requests) == 4  # the 5th and 6th requests are never sent
+    assert stopped == {"reason": "consecutive_failures", "failures": 3, "after_request": 4, "of": 6}
+    assert sleeps == [5.0, 5.0, 5.0]  # no pause after the last request
+    assert len((tmp_path / "simple.csv").read_text().splitlines()) == 5  # header + the 4 rows measured
+
+
+async def test_an_answer_resets_the_count_of_failures_in_a_row(tmp_path):
+    behaviours = [OllamaError("x"), OllamaError("x"), reply("get_topics"), OllamaError("x"), OllamaError("x")]
+    stopped = {}
+    rows = await run_requests(
+        ScriptedAgent(behaviours),
+        [("simple", i) for i in range(1, 6)],
+        backend="s1",
+        model="m",
+        writer=RunWriter(tmp_path),
+        delay_s=0,
+        max_consecutive_failures=3,
+        stopped=stopped,
+    )
+    assert len(rows) == 5 and stopped == {}
+
+
+async def test_without_the_option_failures_never_stop_the_run(tmp_path):
+    rows = await run_requests(
+        ScriptedAgent([OllamaError("x")] * 5),
+        [("simple", i) for i in range(1, 6)],
+        backend="s1",
+        model="m",
+        writer=RunWriter(tmp_path),
+        delay_s=0,
+    )
+    assert len(rows) == 5
+
+
+def test_the_option_is_offered_by_both_runners_and_defaults_to_never():
+    from bench import parse_args
+
+    for backend in ("s1", "llm"):
+        assert parse_args(backend, []).max_consecutive_failures == 0
+        assert parse_args(backend, ["--max-consecutive-failures", "10"]).max_consecutive_failures == 10

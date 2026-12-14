@@ -1,0 +1,8 @@
+runs=1
+incomplete=0
+stopped_early=1
+zed_lost=0
+requests=102
+failed=43
+fail_share=0.4216
+status=breaker

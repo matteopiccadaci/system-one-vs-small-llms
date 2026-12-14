@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_schema__sweep__schemas,done,0,2026-12-10T22:36:45,2026-12-10T23:06:14,/home/husarion/benchmarks/campagnaR/dati/13_qwen3.5-0.8b-bf16/R5_a3/tag-t1b_schema__sweep__schemas/20261210-223649_llm_qwen3.5-0.8b-bf16

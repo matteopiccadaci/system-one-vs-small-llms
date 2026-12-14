@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_schema__sweep__schemas,done,0,2026-12-11T06:04:38,2026-12-11T06:59:50,/home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R5_a3/tag-t1b_schema__sweep__schemas/20261211-060442_llm_nemotron-3-nano-4b-q4_K_M

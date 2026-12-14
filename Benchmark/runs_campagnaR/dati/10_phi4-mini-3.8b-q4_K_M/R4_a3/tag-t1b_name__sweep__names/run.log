@@ -1,0 +1,94 @@
+# 2026-12-10T17:11:51 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --name-variant look_around=get_zed_object_labels --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R4_a3/tag-t1b_name__sweep__names --note batch=R4_a3 run=tag-t1b_name__sweep__names --query-tags t1b_name --tool-set L1 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4900 MiB available; 'phi4-mini:3.8b-q4_K_M' needs about 3014 MiB (file 
+2376 MiB = 2.5 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R4_a3/tag-t1b_
+name__sweep__names/20261210-171155_llm_phi4-mini-3.8b-q4_K_M
+tegrastats: recording
+280 request(s): 4 tool set(s) x 14 query(ies) x 5; at least 23 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: Ollama chat HTTP 500: an error was encountered while running the
+model: unexpected EOF
+[  1/280] topics_en    #1    FAIL  no_tool                      54645 ms
+[  2/280] see_backpack_en #1    FAIL  -                            10404 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  3/280] battery_en1  #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+50092 ms
+[  4/280] see_en       #1    FAIL  no_tool                      22035 ms
+[  5/280] stop_en1     #1   [L1~get_zed_object_labels:7] FAIL  -                
+10858 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  6/280] see_en       #2    PASS  look_around                  67084 ms
+[  7/280] battery_en2  #1    FAIL  -                            10655 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[  8/280] see_scene_en #1   [L1~look_around:7] FAIL  no_tool                    
+51334 ms
+[  9/280] see_detect_en #1   [L1~get_zed_object_labels:7] FAIL  no_tool         
+5496 ms
+[ 10/280] see_look_en  #1   [L1~look_around:7] FAIL  no_tool                    
+17827 ms
+[ 11/280] battery_en2  #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+4512 ms
+[ 12/280] see_scene_en #1   [L1~get_zed_object_labels:7] FAIL  -                
+46900 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/280] see_backpack_en #2    FAIL  no_tool                      58548 ms
+[ 14/280] stop_en1     #1    FAIL  -                            10544 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 15/280] battery_en1  #1    FAIL  no_tool                      68110 ms
+[ 16/280] see_backpack_en #3    FAIL  -                            10616 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 17/280] medium       #1    FAIL  no_tool                      56025 ms
+[ 18/280] see_look_en  #2   [L1~look_around:7] FAIL  -                          
+10417 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 19/280] battery_en1  #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+48531 ms
+[ 20/280] see_scene_en #1    FAIL  no_tool                      19038 ms
+[ 21/280] medium       #2    FAIL  -                              522 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 22/280] see_detect_en #1    FAIL  no_tool                      69560 ms
+[ 23/280] nodes_en1    #1   [L1~look_around:7] FAIL  -                          
+10495 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 24/280] stop_en1     #2    FAIL  no_tool                      53896 ms
+[ 25/280] see_look_en  #1   [L1~get_zed_object_labels:7] FAIL  -                
+10484 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 26/280] see_backpack_en #1    FAIL  no_tool                      72109 ms
+[ 27/280] see_around_en #1   [L1~get_zed_object_labels:7] FAIL  -               
+435 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 28/280] move_forward_en #1    FAIL  no_tool                      63823 ms
+[ 29/280] topics_en    #1   [L1~get_zed_object_labels:7] FAIL  -                
+330 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 30/280] see_around_en #1   [L1~look_around:7] FAIL  -                         
+52344 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 31/280] see_look_en  #1    FAIL  -                            51953 ms  Ollama
+chat HTTP 500: an error was encountered while running
+[ 32/280] nodes_en1    #2   [L1~look_around:7] FAIL  -                          
+42285 ms  Ollama chat HTTP 500: llama-server process has terminated: s
+[ 33/280] see_anybody_en #1    FAIL  -                            41524 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 34/280] battery_en1  #3   [L1~get_zed_object_labels:7] FAIL  -                
+41031 ms  Ollama chat HTTP 500: llama-server process has terminated: s
+[ 35/280] see_backpack_en #2    FAIL  -                            42018 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 36/280] see_detect_en #1   [L1~look_around:7] FAIL  -                         
+41249 ms  Ollama chat HTTP 500: llama-server process has terminated: s
+[ 37/280] see_backpack_en #3    FAIL  -                            41477 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 38/280] see_anybody_en #1   [L1~get_zed_object_labels:7] FAIL  -              
+41178 ms  Ollama chat HTTP 500: llama-server process has terminated: s
+Stopped early: 10 failed requests in a row (after request 38 of 280). The rows 
+measured are kept; the run counts as complete.
+all~get_zed_object_labels:36 pass 1/11 (9%)  latency mean 49205 ms, median 54645
+ms
+all~look_around:36 pass 0/9 (0%)  latency mean 31482 ms, median 19038 ms
+L1~get_zed_object_labels:7 pass 0/11 (0%)  latency mean 23623 ms, median 10858 
+ms
+L1~look_around:7 pass 0/7 (0%)  latency mean 32279 ms, median 41249 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R4_a3/tag-t1b_
+name__sweep__names/20261210-171155_llm_phi4-mini-3.8b-q4_K_M
+[rosbot] Benchmark finished.

@@ -1,0 +1,116 @@
+== 2026-12-04 04:03:28 boot 9bc698f941ac4b5eb2eaf6da6e39da2d uptime 81 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         575        5960           2        1081        6947
+Swap:            255           0         255
+    PID   RSS COMMAND
+   1968 89632 dockerd
+   2870 46964 python3
+   3712 46964 python3
+   1480 44996 snapd
+   1588 42320 containerd
+   2481 39548 python3
+   2843 39540 python3
+   2354 39188 caddy
+   2027 36008 ollama
+   2034 29032 ros2
+   2982 27144 foxglove_bridge
+cpu-thermal 53781
+gpu-thermal 53656
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53375
+soc1-thermal 53593
+soc2-thermal 51406
+tj-thermal 53687
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-04 04:26:35 boot 6a5778a266a047b5b1f77818f4a91dc6 uptime 76 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         563        5986           1        1067        6959
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2068 91164 dockerd
+   2979 46972 python3
+   3880 46972 python3
+   1592 44384 snapd
+   1689 42156 containerd
+   2460 40220 caddy
+   2949 39532 python3
+   2727 39508 python3
+   2127 36780 ollama
+   2141 28984 ros2
+   3079 26640 foxglove_bridge
+cpu-thermal 53312
+gpu-thermal 53468
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53187
+soc1-thermal 53468
+soc2-thermal 51343
+tj-thermal 53562
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-09 09:00:48 boot 90639f2c09864335905ca9ed9b1689a1 uptime 92 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         566        5977           1        1073        6956
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2001 91344 dockerd
+   3012 46936 python3
+   1544 45408 snapd
+   1661 42868 containerd
+   2400 39656 caddy
+   2950 39528 python3
+   2538 39508 python3
+   2061 35504 ollama
+   2067 29000 ros2
+   3046 27040 foxglove_bridge
+    522 25676 multipathd
+cpu-thermal 46406
+gpu-thermal 46593
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 46125
+soc1-thermal 46062
+soc2-thermal 44531
+tj-thermal 46500
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-11 02:11:51 boot 2067ee8a90944c2392aadff7c8e5f7ad uptime 81 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         613        5897           2        1106        6910
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2095 89320 dockerd
+   3124 46596 python3
+   1681 44944 tailscaled
+   1579 44572 snapd
+   1689 42756 containerd
+   3093 39520 python3
+   2979 39512 python3
+   2616 39428 caddy
+   2152 36056 ollama
+   2158 29560 ros2
+   3193 26680 foxglove_bridge
+cpu-thermal 59343
+gpu-thermal 59531
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 58718
+soc1-thermal 58906
+soc2-thermal 56843
+tj-thermal 59343
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 

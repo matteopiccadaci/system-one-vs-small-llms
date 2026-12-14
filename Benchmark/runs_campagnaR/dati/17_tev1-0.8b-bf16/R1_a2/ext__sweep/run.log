@@ -1,0 +1,185 @@
+# 2026-12-09T11:42:28 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 2 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R1_a2/ext__sweep --note batch=R1_a2 run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 2545 MiB available with 'tev1:0.8b-bf16' already loaded (file 1486 MiB =
+1.6 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R1_a2/ext__sweep/2026
+1209-114234_s1_tev1-0.8b-bf16
+tegrastats: recording
+144 request(s): 4 tool set(s) x 18 query(ies) x 2; at least 12 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/144] battery_en1  #1   [L3:18] PASS  get_battery_state             1231 ms
+[  2/144] goto_person_en #1   [L3:18] PASS  go_to_detected_object          843 
+ms
+[  3/144] version_en   #1   [L1:10] PASS  detect_ros_version             484 ms
+[  4/144] none_joke    #1   [L1:10] PASS  no_tool                        459 ms
+[  5/144] battery_en1  #2   [L3:18] PASS  get_battery_state             1143 ms
+[  6/144] move_forward_en #1   [L4:25] PASS  move_robot                    1116 
+ms
+[  7/144] move_forward_en #1    FAIL  get_battery_state             2708 ms
+[  8/144] battery_en1  #1   [L4:25] PASS  get_battery_state             1990 ms
+[  9/144] stop_en2     #1   [L3:18] PASS  stop_robot                    1147 ms
+[ 10/144] battery_en2  #1   [L3:18] PASS  get_battery_state             1159 ms
+[ 11/144] none_hello   #1   [L3:18] PASS  no_tool                        615 ms
+[ 12/144] stop_en2     #1   [L4:25] PASS  stop_robot                    1561 ms
+[ 13/144] services_en  #1    PASS  get_services                  1388 ms
+[ 14/144] stop_en2     #1   [L1:10] PASS  stop_robot                     971 ms
+[ 15/144] goto_person_en #1   [L4:25] FAIL  no_tool                        959 
+ms
+[ 16/144] move_forward_en #2   [L4:25] PASS  move_robot                    1116 
+ms
+[ 17/144] services_en  #1   [L1:10] PASS  get_services                   476 ms
+[ 18/144] battery_en2  #1   [L4:25] PASS  get_battery_state             1220 ms
+[ 19/144] move_left_en #1   [L1:10] PASS  move_robot                     602 ms
+[ 20/144] nodes_en1    #1   [L1:10] PASS  get_nodes                      492 ms
+[ 21/144] goto_backpack_en #1   [L1:10] PASS  go_to_detected_object          672
+ms
+[ 22/144] topics_en    #1   [L4:25] PASS  get_topics                     995 ms
+[ 23/144] goto_person_en #2   [L4:25] PASS  go_to_detected_object         1193 
+ms
+[ 24/144] stop_en2     #2   [L3:18] PASS  stop_robot                    1148 ms
+[ 25/144] stop_en2     #2   [L1:10] PASS  stop_robot                     964 ms
+[ 26/144] nodes_en1    #1   [L4:25] PASS  get_nodes                     1045 ms
+[ 27/144] stop_en1     #1   [L1:10] PASS  stop_robot                     980 ms
+[ 28/144] nodes_en1    #1    FAIL  get_battery_state             1797 ms
+[ 29/144] see_en       #1   [L1:10] PASS  look_around                   2587 ms
+[ 30/144] battery_en2  #2   [L3:18] PASS  get_battery_state             1232 ms
+[ 31/144] goto_backpack_en #1   [L3:18] PASS  go_to_detected_object          865
+ms
+[ 32/144] goto_backpack_en #1    PASS  go_to_detected_object         1525 ms
+[ 33/144] nodes_en2    #1   [L4:25] PASS  get_nodes                     1045 ms
+[ 34/144] none_geo     #1    FAIL  detect_ros_version            1306 ms
+[ 35/144] version_en   #1   [L4:25] PASS  detect_ros_version            1030 ms
+[ 36/144] goto_person_en #1   [L1:10] PASS  go_to_detected_object          660 
+ms
+[ 37/144] none_geo     #2    FAIL  get_service_details           3604 ms
+[ 38/144] move_forward_en #1   [L1:10] PASS  move_robot                     567 
+ms
+[ 39/144] none_geo     #1   [L1:10] PASS  no_tool                        417 ms
+[ 40/144] actions_en   #1   [L3:18] FAIL  no_tool                        573 ms
+[ 41/144] see_en       #1   [L3:18] PASS  look_around                    755 ms
+[ 42/144] battery_en2  #1    FAIL  publish_once                  1333 ms
+[ 43/144] battery_en1  #2   [L4:25] PASS  get_battery_state             1990 ms
+[ 44/144] services_en  #1   [L3:18] PASS  get_services                   648 ms
+[ 45/144] version_en   #2   [L4:25] PASS  detect_ros_version            1033 ms
+[ 46/144] nodes_en2    #1   [L1:10] PASS  get_nodes                      498 ms
+[ 47/144] nodes_en2    #1    PASS  get_nodes                     1322 ms
+[ 48/144] goto_person_en #2   [L1:10] PASS  go_to_detected_object          677 
+ms
+[ 49/144] nodes_en1    #2    PASS  get_nodes                     1319 ms
+[ 50/144] battery_en1  #1    PASS  get_battery_state             2475 ms
+[ 51/144] nodes_en1    #2   [L1:10] PASS  get_nodes                      458 ms
+[ 52/144] goto_person_en #2   [L3:18] PASS  go_to_detected_object          827 
+ms
+[ 53/144] topics_en    #1    PASS  get_topics                    1337 ms
+[ 54/144] nodes_en1    #2   [L4:25] PASS  get_nodes                     1020 ms
+[ 55/144] battery_en2  #2    PASS  get_battery_state             2050 ms
+[ 56/144] move_left_en #1   [L4:25] PASS  move_robot                    1125 ms
+[ 57/144] see_en       #1   [L4:25] PASS  look_around                   1190 ms
+[ 58/144] stop_en1     #2   [L1:10] PASS  stop_robot                     970 ms
+[ 59/144] none_joke    #1   [L4:25] PASS  no_tool                       1035 ms
+[ 60/144] goto_person_en #1    PASS  go_to_detected_object         1505 ms
+[ 61/144] none_hello   #1    FAIL  detect_ros_version            1319 ms
+[ 62/144] nodes_en2    #2   [L1:10] PASS  get_nodes                      483 ms
+[ 63/144] services_en  #1   [L4:25] PASS  get_services                  1052 ms
+[ 64/144] topics_en    #1   [L3:18] PASS  get_topics                     625 ms
+[ 65/144] move_left_en #1    PASS  move_robot                    1359 ms
+[ 66/144] move_left_en #2    PASS  move_robot                    1390 ms
+[ 67/144] see_en       #2   [L1:10] PASS  look_around                    579 ms
+[ 68/144] topics_en    #2   [L3:18] PASS  get_topics                     745 ms
+[ 69/144] nodes_en1    #1   [L3:18] PASS  get_nodes                      641 ms
+[ 70/144] battery_en2  #1   [L1:10] PASS  get_battery_state              743 ms
+[ 71/144] move_left_en #1   [L3:18] PASS  move_robot                     756 ms
+[ 72/144] version_en   #1   [L3:18] PASS  detect_ros_version             640 ms
+[ 73/144] none_geo     #1   [L4:25] PASS  no_tool                        998 ms
+[ 74/144] none_joke    #1    FAIL  delete_parameter              1317 ms
+[ 75/144] stop_en2     #2   [L4:25] PASS  stop_robot                    1526 ms
+[ 76/144] stop_en1     #1   [L3:18] PASS  stop_robot                    1151 ms
+[ 77/144] none_joke    #1   [L3:18] PASS  no_tool                        604 ms
+[ 78/144] battery_en1  #2    PASS  get_battery_state             1486 ms
+[ 79/144] none_hello   #1   [L1:10] PASS  no_tool                        452 ms
+[ 80/144] version_en   #2   [L1:10] PASS  detect_ros_version             456 ms
+[ 81/144] none_hello   #2    FAIL  go_to_detected_object         1460 ms
+[ 82/144] stop_en1     #1    PASS  stop_robot                    1809 ms
+[ 83/144] actions_en   #1   [L1:10] PASS  get_actions                    502 ms
+[ 84/144] nodes_en2    #1   [L3:18] PASS  get_nodes                      657 ms
+[ 85/144] none_hello   #2   [L1:10] PASS  no_tool                        451 ms
+[ 86/144] nodes_en2    #2    PASS  get_nodes                     1341 ms
+[ 87/144] move_left_en #2   [L3:18] PASS  move_robot                     753 ms
+[ 88/144] none_joke    #2   [L4:25] PASS  no_tool                        978 ms
+[ 89/144] topics_en    #1   [L1:10] PASS  get_topics                     481 ms
+[ 90/144] actions_en   #1   [L4:25] PASS  get_actions                   1056 ms
+[ 91/144] battery_en2  #2   [L4:25] PASS  get_battery_state             2088 ms
+[ 92/144] see_en       #1    PASS  look_around                   1363 ms
+[ 93/144] see_en       #2   [L3:18] PASS  look_around                    808 ms
+[ 94/144] stop_en1     #1   [L4:25] PASS  stop_robot                    1500 ms
+[ 95/144] battery_en1  #1   [L1:10] PASS  get_battery_state              948 ms
+[ 96/144] topics_en    #2   [L1:10] PASS  get_topics                     471 ms
+[ 97/144] none_hello   #1   [L4:25] PASS  no_tool                        988 ms
+[ 98/144] services_en  #2   [L1:10] PASS  get_services                   468 ms
+[ 99/144] none_joke    #2   [L1:10] PASS  no_tool                        455 ms
+[100/144] none_joke    #2    FAIL  get_actions                   1351 ms
+[101/144] stop_en1     #2   [L3:18] PASS  stop_robot                    1160 ms
+[102/144] move_forward_en #1   [L3:18] PASS  move_robot                     777 
+ms
+[103/144] none_geo     #1   [L3:18] PASS  no_tool                        607 ms
+[104/144] move_left_en #2   [L1:10] PASS  move_robot                     614 ms
+[105/144] actions_en   #2   [L4:25] PASS  get_actions                   1073 ms
+[106/144] services_en  #2   [L4:25] PASS  get_services                  1006 ms
+[107/144] nodes_en2    #2   [L3:18] PASS  get_nodes                      627 ms
+[108/144] move_forward_en #2    PASS  move_robot                    1446 ms
+[109/144] actions_en   #2   [L3:18] FAIL  no_tool                        597 ms
+[110/144] actions_en   #1    FAIL  get_topics                    1294 ms
+[111/144] none_geo     #2   [L3:18] PASS  no_tool                        602 ms
+[112/144] move_forward_en #2   [L3:18] PASS  move_robot                     744 
+ms
+[113/144] services_en  #2   [L3:18] PASS  get_services                   653 ms
+[114/144] see_en       #2   [L4:25] PASS  look_around                   1212 ms
+[115/144] topics_en    #2    PASS  get_topics                    1285 ms
+[116/144] actions_en   #2   [L1:10] FAIL  no_tool                        452 ms
+[117/144] stop_en1     #2   [L4:25] PASS  stop_robot                    1524 ms
+[118/144] battery_en2  #2   [L1:10] PASS  get_battery_state              703 ms
+[119/144] nodes_en1    #2   [L3:18] PASS  get_nodes                      607 ms
+[120/144] goto_backpack_en #2   [L1:10] PASS  go_to_detected_object          666
+ms
+[121/144] services_en  #2    PASS  get_services                  1297 ms
+[122/144] version_en   #1    PASS  detect_ros_version            1280 ms
+[123/144] version_en   #2    PASS  detect_ros_version            1355 ms
+[124/144] goto_backpack_en #1   [L4:25] PASS  go_to_detected_object         1162
+ms
+[125/144] none_joke    #2   [L3:18] PASS  no_tool                        604 ms
+[126/144] actions_en   #2    FAIL  look_around                   1510 ms
+[127/144] goto_backpack_en #2    FAIL  publish_for_durations         1287 ms
+[128/144] version_en   #2   [L3:18] PASS  detect_ros_version             641 ms
+[129/144] move_forward_en #2   [L1:10] PASS  move_robot                     575 
+ms
+[130/144] stop_en2     #1    PASS  stop_robot                    1792 ms
+[131/144] topics_en    #2   [L4:25] PASS  get_topics                    1070 ms
+[132/144] none_geo     #2   [L1:10] PASS  no_tool                        415 ms
+[133/144] stop_en1     #2    PASS  stop_robot                    1796 ms
+[134/144] goto_backpack_en #2   [L3:18] PASS  go_to_detected_object          819
+ms
+[135/144] goto_backpack_en #2   [L4:25] PASS  go_to_detected_object         1176
+ms
+[136/144] see_en       #2    PASS  look_around                   1435 ms
+[137/144] nodes_en2    #2   [L4:25] PASS  get_nodes                     1029 ms
+[138/144] none_hello   #2   [L4:25] PASS  no_tool                       1014 ms
+[139/144] goto_person_en #2    PASS  go_to_detected_object         1454 ms
+[140/144] stop_en2     #2    PASS  stop_robot                    1796 ms
+[141/144] none_hello   #2   [L3:18] PASS  no_tool                        573 ms
+[142/144] battery_en1  #2   [L1:10] PASS  get_battery_state              528 ms
+[143/144] none_geo     #2   [L4:25] PASS  no_tool                        947 ms
+[144/144] move_left_en #2   [L4:25] PASS  move_robot                    1081 ms
+L3:18        pass 34/36 (94%)  latency mean 794 ms, median 745 ms
+L1:10        pass 35/36 (97%)  latency mean 649 ms, median 528 ms
+L4:25        pass 35/36 (97%)  latency mean 1198 ms, median 1073 ms
+all:36       pass 24/36 (67%)  latency mean 1580 ms, median 1390 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R1_a2/ext__sweep/2026
+1209-114234_s1_tev1-0.8b-bf16
+[rosbot] Benchmark finished.

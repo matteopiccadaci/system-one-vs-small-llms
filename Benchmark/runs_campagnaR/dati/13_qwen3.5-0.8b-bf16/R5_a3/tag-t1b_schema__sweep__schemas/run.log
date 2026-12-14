@@ -1,0 +1,145 @@
+# 2026-12-10T22:36:45 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --schema-variants server enum --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/13_qwen3.5-0.8b-bf16/R5_a3/tag-t1b_schema__sweep__schemas --note batch=R5_a3 run=tag-t1b_schema__sweep__schemas --query-tags t1b_schema --tool-set L1 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1125 MiB available with 'qwen3.5:0.8b-bf16' already loaded (file 1684 
+MiB = 1.8 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/13_qwen3.5-0.8b-bf16/R5_a3/tag-t1b_sche
+ma__sweep__schemas/20261210-223649_llm_qwen3.5-0.8b-bf16
+tegrastats: recording
+80 request(s): 4 tool set(s) x 4 query(ies) x 5; at least 7 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/80] goto_suitcase_en #1    FAIL  get_topic_details            10122 ms
+[  2/80] hard         #1    FAIL  -                            11241 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[  3/80] hard         #2    FAIL  look_around                  42732 ms
+[  4/80] goto_backpack_en #1    PASS  go_to_detected_object        17890 ms
+[  5/80] hard         #1   [L1~enum:5] PASS  go_to_detected_object        15126 
+ms
+[  6/80] goto_backpack_en #1   [L1~enum:5] FAIL  look_around                  
+14311 ms
+[  7/80] goto_person_en #1    PASS  go_to_detected_object        10077 ms
+[  8/80] goto_backpack_en #1   [L1~server:5] FAIL  look_around                  
+20482 ms
+[  9/80] goto_person_en #2    PASS  go_to_detected_object        10086 ms
+[ 10/80] hard         #3    FAIL  look_around                   9636 ms
+[ 11/80] goto_suitcase_en #1    PASS  go_to_detected_object        14562 ms
+[ 12/80] goto_person_en #1   [L1~server:5] PASS  go_to_detected_object        
+18776 ms
+[ 13/80] goto_suitcase_en #1   [L1~enum:5] PASS  go_to_detected_object        
+14870 ms
+[ 14/80] goto_person_en #1   [L1~enum:5] PASS  go_to_detected_object        
+15056 ms
+[ 15/80] hard         #1   [L1~server:5] PASS  go_to_detected_object        
+24552 ms
+[ 16/80] goto_backpack_en #2   [L1~server:5] FAIL  look_around                  
+17163 ms
+[ 17/80] goto_backpack_en #2    PASS  go_to_detected_object        14772 ms
+[ 18/80] goto_suitcase_en #2    FAIL  go_to_detected_object        10999 ms
+[ 19/80] hard         #1    PASS  go_to_detected_object        21204 ms
+[ 20/80] goto_suitcase_en #1   [L1~server:5] FAIL  -                            
+10899 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 21/80] goto_person_en #1    PASS  go_to_detected_object        42205 ms
+[ 22/80] hard         #2   [L1~server:5] PASS  go_to_detected_object        
+11646 ms
+[ 23/80] goto_suitcase_en #2    PASS  go_to_detected_object        16085 ms
+[ 24/80] goto_backpack_en #1    FAIL  look_around                   9461 ms
+[ 25/80] hard         #2   [L1~enum:5] PASS  go_to_detected_object        16337 
+ms
+[ 26/80] goto_person_en #2   [L1~server:5] PASS  go_to_detected_object        
+16140 ms
+[ 27/80] goto_backpack_en #3   [L1~server:5] PASS  go_to_detected_object        
+11509 ms
+[ 28/80] hard         #2    PASS  go_to_detected_object         6946 ms
+[ 29/80] goto_person_en #2   [L1~enum:5] FAIL  move_robot                   
+23325 ms
+[ 30/80] goto_suitcase_en #2   [L1~server:5] PASS  go_to_detected_object        
+6517 ms
+[ 31/80] goto_suitcase_en #3    PASS  go_to_detected_object        12290 ms
+[ 32/80] goto_backpack_en #2    PASS  go_to_detected_object         9289 ms
+[ 33/80] goto_person_en #3   [L1~enum:5] PASS  go_to_detected_object        
+13507 ms
+[ 34/80] goto_suitcase_en #3    FAIL  go_to_detected_object        15839 ms
+[ 35/80] hard         #3   [L1~server:5] PASS  go_to_detected_object        
+17879 ms
+[ 36/80] hard         #4   [L1~server:5] PASS  go_to_detected_object        
+12772 ms
+[ 37/80] goto_suitcase_en #3   [L1~server:5] PASS  go_to_detected_object        
+32223 ms
+[ 38/80] goto_suitcase_en #4    PASS  go_to_detected_object         8610 ms
+[ 39/80] goto_person_en #4   [L1~enum:5] PASS  go_to_detected_object        
+18114 ms
+[ 40/80] goto_suitcase_en #5    PASS  go_to_detected_object        15619 ms
+[ 41/80] goto_person_en #2    PASS  go_to_detected_object        13323 ms
+[ 42/80] goto_backpack_en #4   [L1~server:5] FAIL  -                            
+10900 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 43/80] hard         #4    FAIL  get_verified_robots_list     46167 ms
+[ 44/80] goto_suitcase_en #2   [L1~enum:5] PASS  go_to_detected_object         
+9982 ms
+[ 45/80] hard         #3   [L1~enum:5] PASS  go_to_detected_object         7790 
+ms
+[ 46/80] goto_person_en #3    PASS  go_to_detected_object        11634 ms
+[ 47/80] hard         #4   [L1~enum:5] PASS  go_to_detected_object        10099 
+ms
+[ 48/80] goto_backpack_en #3    PASS  go_to_detected_object         9905 ms
+[ 49/80] goto_suitcase_en #3   [L1~enum:5] FAIL  look_around                   
+9267 ms
+[ 50/80] goto_backpack_en #2   [L1~enum:5] PASS  go_to_detected_object        
+17675 ms
+[ 51/80] hard         #5   [L1~enum:5] PASS  go_to_detected_object        15812 
+ms
+[ 52/80] hard         #5    PASS  go_to_detected_object        17287 ms
+[ 53/80] hard         #5   [L1~server:5] PASS  go_to_detected_object        
+15900 ms
+[ 54/80] goto_person_en #3    FAIL  look_around                  17168 ms
+[ 55/80] goto_person_en #3   [L1~server:5] PASS  go_to_detected_object        
+17255 ms
+[ 56/80] goto_suitcase_en #4   [L1~server:5] PASS  go_to_detected_object        
+28204 ms
+[ 57/80] goto_person_en #4   [L1~server:5] PASS  go_to_detected_object        
+14646 ms
+[ 58/80] goto_suitcase_en #4    PASS  go_to_detected_object        27295 ms
+[ 59/80] goto_backpack_en #3    PASS  go_to_detected_object        14003 ms
+[ 60/80] goto_backpack_en #4    FAIL  look_around                  12954 ms
+[ 61/80] goto_backpack_en #5    FAIL  get_verified_robots_list     23954 ms
+[ 62/80] goto_backpack_en #3   [L1~enum:5] FAIL  look_around                  
+17888 ms
+[ 63/80] goto_suitcase_en #5    FAIL  -                            10717 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 64/80] goto_backpack_en #4   [L1~enum:5] PASS  go_to_detected_object        
+50367 ms
+[ 65/80] goto_backpack_en #5   [L1~server:5] FAIL  look_around                  
+36126 ms
+[ 66/80] goto_person_en #4    FAIL  get_topics                    8286 ms
+[ 67/80] goto_suitcase_en #4   [L1~enum:5] PASS  go_to_detected_object         
+8542 ms
+[ 68/80] goto_suitcase_en #5   [L1~server:5] PASS  go_to_detected_object        
+13434 ms
+[ 69/80] hard         #3    FAIL  look_around                  13793 ms
+[ 70/80] goto_person_en #5   [L1~enum:5] PASS  go_to_detected_object        
+10230 ms
+[ 71/80] goto_person_en #4    FAIL  get_topic_type               11105 ms
+[ 72/80] hard         #4    PASS  go_to_detected_object        17796 ms
+[ 73/80] goto_suitcase_en #5   [L1~enum:5] PASS  go_to_detected_object        
+10757 ms
+[ 74/80] goto_backpack_en #4    FAIL  look_around                  11164 ms
+[ 75/80] hard         #5    PASS  go_to_detected_object        22129 ms
+[ 76/80] goto_person_en #5    PASS  go_to_detected_object        19867 ms
+[ 77/80] goto_backpack_en #5   [L1~enum:5] FAIL  look_around                  
+21312 ms
+[ 78/80] goto_person_en #5   [L1~server:5] PASS  go_to_detected_object        
+10964 ms
+[ 79/80] goto_backpack_en #5    PASS  go_to_detected_object         9064 ms
+[ 80/80] goto_person_en #5    FAIL  get_nodes                     9641 ms
+all~server:36 pass 9/20 (45%)  latency mean 17736 ms, median 12290 ms
+L1~enum:5    pass 15/20 (75%)  latency mean 16018 ms, median 15056 ms
+all~enum:36  pass 14/20 (70%)  latency mean 14110 ms, median 14003 ms
+L1~server:5  pass 15/20 (75%)  latency mean 17399 ms, median 16140 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/13_qwen3.5-0.8b-bf16/R5_a3/tag-t1b_sche
+ma__sweep__schemas/20261210-223649_llm_qwen3.5-0.8b-bf16
+[rosbot] Benchmark finished.

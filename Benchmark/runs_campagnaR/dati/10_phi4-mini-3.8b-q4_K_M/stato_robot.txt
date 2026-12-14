@@ -1,0 +1,117 @@
+== 2026-12-03 23:47:10 boot 2055b4a69d8d47b9a3564d74cfea7cf2 uptime 81 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         575        5958           2        1083        6947
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2039 92532 dockerd
+   2967 46940 python3
+   1587 44072 snapd
+   1692 41656 containerd
+   2448 40104 caddy
+   2925 39536 python3
+   2651 39520 python3
+   2101 36052 ollama
+   2104 28736 ros2
+   3083 26648 foxglove_bridge
+    523 25676 multipathd
+cpu-thermal 53687
+gpu-thermal 53937
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53406
+soc1-thermal 53656
+soc2-thermal 51468
+tj-thermal 53843
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-04 00:09:47 boot 66794b01940c443d931edd2279945b46 uptime 81 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         558        5987           1        1071        6965
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2066 90988 dockerd
+   3067 45796 python3
+   1594 43128 snapd
+   1700 42760 containerd
+   2473 39848 caddy
+   2976 39532 python3
+   2738 39524 python3
+   2129 35772 ollama
+   3105 27140 foxglove_bridge
+   2131 26460 ros2
+    523 25676 multipathd
+cpu-thermal 53656
+gpu-thermal 53687
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53281
+soc1-thermal 53593
+soc2-thermal 51437
+tj-thermal 53781
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-04 00:29:57 boot 420c4a07b4814ef1a7946c14956c7794 uptime 76 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         573        5972           1        1071        6949
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2197 91912 dockerd
+   3107 46876 python3
+   1735 44764 snapd
+   1833 42344 containerd
+   2576 39800 caddy
+   2724 39556 python3
+   3079 39524 python3
+   2266 36176 ollama
+   2269 28740 ros2
+   3219 27048 foxglove_bridge
+    524 25676 multipathd
+cpu-thermal 53656
+gpu-thermal 53375
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53156
+soc1-thermal 53187
+soc2-thermal 51218
+tj-thermal 53625
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-10 15:36:39 boot fd5c1455f113466896963e3ba6749e44 uptime 55711 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617        4537        2353           1         727        2979
+Swap:            255         248           7
+    PID   RSS COMMAND
+1298866 1113288 llama-server
+    487 74908 systemd-journal
+   4207 28244 python3
+    524 25676 multipathd
+   1549 21312 tailscaled
+   4461 19664 python3
+   2057 19552 ollama
+   4210 16772 python3
+   2001 15076 dockerd
+   1447 13428 snapd
+   2044 13148 nvargus-daemon
+cpu-thermal 63375
+gpu-thermal 63656
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 63093
+soc1-thermal 63406
+soc2-thermal 61593
+tj-thermal 63843
+NAME                         ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               
+lfm2.5-thinking:1.2b-bf16    7a6bd9bb72a7    2.6 GB    100% GPU     8192       llamacpp    29 minutes from now    

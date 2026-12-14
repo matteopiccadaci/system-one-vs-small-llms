@@ -1,0 +1,24 @@
+Dec 10 18:43:02 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:43:03 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:43:04 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 9 using tegra-xusb
+Dec 10 18:43:04 husarion kernel: hid-generic 0003:2B03:F781.0004: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 10 18:47:43 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:47:44 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:47:44 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 9 using tegra-xusb
+Dec 10 18:47:44 husarion kernel: hid-generic 0003:2B03:F781.0005: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 10 18:52:55 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:52:55 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:52:56 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 9 using tegra-xusb
+Dec 10 18:52:56 husarion kernel: hid-generic 0003:2B03:F781.0006: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 10 18:57:57 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:57:57 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 18:57:58 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 9 using tegra-xusb
+Dec 10 18:57:58 husarion kernel: hid-generic 0003:2B03:F781.0007: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 10 19:03:02 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 19:03:03 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 19:03:03 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 9 using tegra-xusb
+Dec 10 19:03:04 husarion kernel: hid-generic 0003:2B03:F781.0008: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 10 19:08:11 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 19:08:11 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 10 19:08:12 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 9 using tegra-xusb
+Dec 10 19:08:12 husarion kernel: hid-generic 0003:2B03:F781.0009: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0

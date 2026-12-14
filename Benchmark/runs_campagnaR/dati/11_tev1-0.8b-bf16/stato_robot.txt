@@ -1,0 +1,58 @@
+== 2026-12-04 00:53:38 boot dc5d0b7dee104312876e2d48da70eb3a uptime 80 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         561        5985           1        1070        6962
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2030 92240 dockerd
+   2938 46944 python3
+   3692 46944 python3
+   1554 44340 snapd
+   1657 41372 containerd
+   2419 40152 caddy
+   2910 39528 python3
+   2555 39516 python3
+   2090 36224 ollama
+   3053 27144 foxglove_bridge
+   2096 26460 ros2
+cpu-thermal 53156
+gpu-thermal 53937
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53281
+soc1-thermal 53500
+soc2-thermal 51375
+tj-thermal 53750
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-10 18:21:59 boot 046803c7e3e649db87d25d11447eba84 uptime 79 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         657        5828           2        1131        6865
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2030 90220 dockerd
+   1627 46944 tailscaled
+   3047 46928 python3
+   1532 44248 snapd
+   1636 41916 containerd
+   2089 40480 ros2
+   3019 39524 python3
+   2906 39504 python3
+   2537 38420 caddy
+   2088 36508 ollama
+   3614 33548 python3
+cpu-thermal 57218
+gpu-thermal 57031
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 56468
+soc1-thermal 56656
+soc2-thermal 54656
+tj-thermal 57218
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 

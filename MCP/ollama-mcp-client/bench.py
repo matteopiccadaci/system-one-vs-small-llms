@@ -159,6 +159,7 @@ MODEL_FORMAT_ERRORS = ("XML syntax error",)
 def is_model_format_error(error: str) -> bool:
     return any(marker in (error or "") for marker in MODEL_FORMAT_ERRORS)
 
+
 # ctx_fill above this suggests that the prompt was cut to the context size
 CTX_WARNING = 0.9
 
@@ -418,7 +419,9 @@ def make_row(
         "args_via_alias": "" if ev.args_ok is None else _flag(ev.args_alias),
         "error_class": "model_format_error"
         if reply is None and is_model_format_error(error)
-        else classify_error(spec, reply, exposed=exposed, known=known_tools, config=config, strict_args=strict_args),
+        else classify_error(
+            spec, reply, exposed=exposed, known=known_tools, config=config, strict_args=strict_args
+        ),
         "executed": _flag(reply.executed) if reply is not None else "",
         "objects_seen": objects,
         "confidence": _num(reply.confidence, 4) if reply is not None else "",
@@ -554,6 +557,8 @@ async def run_requests(
     config: ToolSetConfig | None = None,
     num_ctx: int | None = None,
     strict_args: bool = False,
+    max_consecutive_failures: int = 0,
+    stopped: dict[str, Any] | None = None,
 ) -> list[dict[str, str]]:
     """Run the schedule.
 
@@ -561,10 +566,14 @@ async def run_requests(
     every job). `warmup` is awaited, unmeasured, when the tool set changes from one request to the next (for
     runs in blocks: the first request with a new set pays for a prompt the model has not seen). `order_seed`
     gives the seed of the tool order of a request, so that it does not depend on the requests before it.
+    `max_consecutive_failures` (0 = never): after that many failed requests in a row (the model does not answer:
+    killed for lack of memory, not loaded, timed out) the run stops early; the rows measured are kept and
+    `stopped`, if given, says why and where.
     """
     queries = queries or LEGACY_QUERIES
     rows = []
     previous_label: str | None = None
+    failures_in_a_row = 0
     for position, item in enumerate(schedule, start=1):
         job = as_job(item)
         if before_request is not None:
@@ -613,6 +622,16 @@ async def run_requests(
         rows.append(row)
         if on_row is not None:
             on_row(position, len(schedule), row)
+        failures_in_a_row = failures_in_a_row + 1 if row.get("error_class") == "request_failed" else 0
+        if max_consecutive_failures > 0 and failures_in_a_row >= max_consecutive_failures:
+            if stopped is not None:
+                stopped.update(
+                    reason="consecutive_failures",
+                    failures=failures_in_a_row,
+                    after_request=position,
+                    of=len(schedule),
+                )
+            break
         if position < len(schedule):
             await sleep(delay_s)
     return rows
@@ -890,7 +909,11 @@ class InterfaceVariant:
         return shown
 
     def as_dict(self) -> dict[str, Any]:
-        return {"label": self.label, "rename": list(self.rename) if self.rename else None, "schema": self.schema}
+        return {
+            "label": self.label,
+            "rename": list(self.rename) if self.rename else None,
+            "schema": self.schema,
+        }
 
 
 def parse_name_variant(text: str) -> tuple[str, str]:
@@ -1158,6 +1181,15 @@ def parse_args(backend: str, argv: list[str] | None = None) -> argparse.Namespac
         default=None,
         help="Wait before a request while tj is above this temperature (C)",
     )
+    parser.add_argument(
+        "--max-consecutive-failures",
+        type=int,
+        default=0,
+        metavar="N",
+        help="Stop the run early after N failed requests in a row (the model does not answer: killed for lack of "
+        "memory, not loaded, timed out). The rows measured are kept and run.json says so (stopped_early); the run "
+        "counts as complete, so it is not resumed. 0 (default) = never",
+    )
     if backend == "llm":
         options = parser.add_argument_group("Ollama options (LLM backend; not set = the model's defaults)")
         options.add_argument("--num-ctx", type=int, help="Context size in tokens: set it, and record it")
@@ -1311,6 +1343,7 @@ async def collect_metadata(
         "tool_order": args.tool_order,
         "selection_only": args.selection_only,
         "strict_args": args.strict_args,
+        "max_consecutive_failures": getattr(args, "max_consecutive_failures", 0),
         **schema_variant_metadata(args),
         "dry_run": True,
         "warmup": not args.no_warmup,
@@ -1614,6 +1647,7 @@ async def run(args: argparse.Namespace, backend: str) -> int:
 
                     meta["measurement_start"] = datetime.now().isoformat(timespec="seconds")
                     save_meta()
+                    stopped: dict[str, Any] = {}
                     rows = await run_requests(
                         None,
                         todo,
@@ -1632,7 +1666,16 @@ async def run(args: argparse.Namespace, backend: str) -> int:
                         config=config,
                         num_ctx=num_ctx,
                         strict_args=args.strict_args,
+                        max_consecutive_failures=getattr(args, "max_consecutive_failures", 0),
+                        stopped=stopped,
                     )
+                    if stopped:
+                        meta["stopped_early"] = stopped
+                        console.print(
+                            f"[bold yellow]Stopped early: {stopped['failures']} failed requests in a row "
+                            f"(after request {stopped['after_request']} of {stopped['of']}). The rows measured "
+                            "are kept; the run counts as complete.[/bold yellow]"
+                        )
                     meta["zed_at_end"] = await zed_state(mcp, known)
                     meta["completed"] = True
         finally:

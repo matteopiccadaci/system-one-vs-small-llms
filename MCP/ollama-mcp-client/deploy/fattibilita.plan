@@ -1,0 +1,29 @@
+# Feasibility of the candidate models for the extension (Benchmark/MODELLI_ESTENSIONE.md, section 5).
+# Run by fattibilita_run.sh (it checks Ollama >= 0.40.9 first, which d3 needs, and records `ollama ps` / `ollama show`);
+# by hand: bench_models.sh fattibilita.plan --name fattib --detach
+# ZED on for every model (bench_matrix.sh starts it). No determinism check (DETERMINISM=0): it is not what is measured.
+# Nothing here goes into the paper: these runs say whether a model downloads, loads, answers and lets the ZED live.
+#
+# 1. Anchors on the new Ollama: the runs of 16/11 (tev1:0.8b-bf16) and 17/11 (granite4:3b) in
+#    Benchmark/runs_look_around2, with the same arguments (REPS 10, every tool level, seed 0). System One must give the
+#    same choices cell by cell; the LLM failures and times must stay close to those of 17/11.
+tev1:0.8b-bf16               medium,id:see_en  DETERMINISM=0
+granite4:3b                  medium,id:see_en  DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300
+#
+# 2. Candidates: the 18 ext queries on the tool levels L1 L3 L4 all (up to 36 tools + no_tool = 37 options), twice
+#    (144 requests, 15-30 min per model). System One as in October (the read-only tools run); LLMs as in T1
+#    (SELECTION_ONLY, NUM_CTX 8192 = bench_matrix's default, the same timeout for all).
+#    d1:3b is the memory control: it failed 168/168 with the ZED on in T1-B (Ollama 0.40.6); it runs next to d3:2b.
+kev:0.8b-bf16                ext  REPS=2 DETERMINISM=0
+d3:2b-q8_0                   ext  REPS=2 DETERMINISM=0
+d1:3b                        ext  REPS=2 DETERMINISM=0
+llama3.2:3b-instruct-q6_K    ext  REPS=2 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300
+phi4-mini:3.8b-q4_K_M        ext  REPS=2 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300
+#    lfm3 (added on 01/12 next to lfm2.5-thinking, not in its place): bf16 (3.5 GB, above the LLM limit seen so far) and
+#    Q8_0 (1.8 GB); the paper takes the most precise of the two that passes (MODELLI_ESTENSIONE.md, 5.4).
+lfm3:1.7b-bf16               ext  REPS=2 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300
+lfm3:1.7b-q8_0               ext  REPS=2 DETERMINISM=0 SELECTION_ONLY=1 REQUEST_TIMEOUT=300
+#
+# 3. Probe, last: strands-decider is published for MLX (Apple). If Ollama serves the Jetson a package it can run, the
+#    model is measured like the others; otherwise the download or the first request fails, and that is the answer.
+strands-decider:2b           ext  REPS=2 DETERMINISM=0

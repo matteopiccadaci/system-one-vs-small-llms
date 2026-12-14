@@ -1,0 +1,74 @@
+# 2026-12-10T18:33:14 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/11_tev1-0.8b-bf16/anchor_a3/id-see_en__sweep --note batch=anchor_a3 run=id-see_en__sweep --queries see_en --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 2656 MiB available with 'tev1:0.8b-bf16' already loaded (file 1486 MiB =
+1.6 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/11_tev1-0.8b-bf16/anchor_a3/id-see_en__
+sweep/20261210-183319_s1_tev1-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] see_en       #1    PASS  look_around                   3364 ms
+[  2/50] see_en       #1   [L1:5] PASS  look_around                   2443 ms
+[  3/50] see_en       #1   [L3:18] PASS  look_around                   2695 ms
+[  4/50] see_en       #1   [L2:10] PASS  look_around                   2546 ms
+[  5/50] see_en       #1   [L4:25] PASS  look_around                   3073 ms
+[  6/50] see_en       #2   [L2:10] PASS  look_around                   2545 ms
+[  7/50] see_en       #2   [L1:5] PASS  look_around                   2429 ms
+[  8/50] see_en       #2   [L3:18] PASS  look_around                   2707 ms
+[  9/50] see_en       #2    PASS  look_around                   3340 ms
+[ 10/50] see_en       #3   [L1:5] PASS  look_around                   2442 ms
+[ 11/50] see_en       #2   [L4:25] PASS  look_around                   3104 ms
+[ 12/50] see_en       #3   [L4:25] PASS  look_around                   3097 ms
+[ 13/50] see_en       #3   [L3:18] PASS  look_around                   2705 ms
+[ 14/50] see_en       #3    PASS  look_around                   3379 ms
+[ 15/50] see_en       #4   [L1:5] PASS  look_around                   2435 ms
+[ 16/50] see_en       #4   [L4:25] PASS  look_around                   3042 ms
+[ 17/50] see_en       #3   [L2:10] PASS  look_around                   2535 ms
+[ 18/50] see_en       #4   [L3:18] PASS  look_around                   2707 ms
+[ 19/50] see_en       #4    PASS  look_around                   3336 ms
+[ 20/50] see_en       #4   [L2:10] PASS  look_around                   2546 ms
+[ 21/50] see_en       #5   [L2:10] PASS  look_around                   2528 ms
+[ 22/50] see_en       #5   [L3:18] PASS  look_around                   2686 ms
+[ 23/50] see_en       #5    FAIL  get_action_status             1328 ms
+[ 24/50] see_en       #5   [L1:5] PASS  look_around                   2414 ms
+[ 25/50] see_en       #6   [L1:5] PASS  look_around                   2439 ms
+[ 26/50] see_en       #7   [L1:5] PASS  look_around                   2439 ms
+[ 27/50] see_en       #6    PASS  look_around                   3373 ms
+[ 28/50] see_en       #7    PASS  look_around                   3337 ms
+[ 29/50] see_en       #5   [L4:25] PASS  look_around                   3075 ms
+[ 30/50] see_en       #6   [L2:10] PASS  look_around                   2534 ms
+[ 31/50] see_en       #6   [L3:18] PASS  look_around                   2680 ms
+[ 32/50] see_en       #8    PASS  look_around                   3337 ms
+[ 33/50] see_en       #8   [L1:5] PASS  look_around                   2413 ms
+[ 34/50] see_en       #6   [L4:25] PASS  look_around                   3098 ms
+[ 35/50] see_en       #7   [L2:10] PASS  look_around                   2541 ms
+[ 36/50] see_en       #9   [L1:5] PASS  look_around                   2441 ms
+[ 37/50] see_en       #9    PASS  look_around                   3376 ms
+[ 38/50] see_en       #8   [L2:10] PASS  look_around                   2539 ms
+[ 39/50] see_en       #7   [L4:25] PASS  look_around                   3107 ms
+[ 40/50] see_en       #7   [L3:18] PASS  look_around                   2676 ms
+[ 41/50] see_en       #8   [L4:25] PASS  look_around                   3135 ms
+[ 42/50] see_en       #9   [L2:10] PASS  look_around                   2545 ms
+[ 43/50] see_en       #8   [L3:18] PASS  look_around                   2700 ms
+[ 44/50] see_en       #9   [L4:25] PASS  look_around                   3108 ms
+[ 45/50] see_en       #10  [L4:25] PASS  look_around                   3196 ms
+[ 46/50] see_en       #10  [L2:10] PASS  look_around                   2552 ms
+[ 47/50] see_en       #10  [L1:5] PASS  look_around                   2441 ms
+[ 48/50] see_en       #9   [L3:18] PASS  look_around                   2665 ms
+[ 49/50] see_en       #10   FAIL  publish_for_durations         1305 ms
+[ 50/50] see_en       #10  [L3:18] PASS  look_around                   2777 ms
+all:36       pass 8/10 (80%)  latency mean 2947 ms, median 3340 ms
+L1:5         pass 10/10 (100%)  latency mean 2434 ms, median 2439 ms
+L3:18        pass 10/10 (100%)  latency mean 2700 ms, median 2700 ms
+L2:10        pass 10/10 (100%)  latency mean 2541 ms, median 2545 ms
+L4:25        pass 10/10 (100%)  latency mean 3103 ms, median 3104 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/11_tev1-0.8b-bf16/anchor_a3/id-see_en__
+sweep/20261210-183319_s1_tev1-0.8b-bf16
+[rosbot] Benchmark finished.

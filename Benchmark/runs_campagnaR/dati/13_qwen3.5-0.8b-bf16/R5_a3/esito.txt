@@ -1,0 +1,8 @@
+runs=1
+incomplete=0
+stopped_early=0
+zed_lost=0
+requests=80
+failed=4
+fail_share=0.05
+status=ok

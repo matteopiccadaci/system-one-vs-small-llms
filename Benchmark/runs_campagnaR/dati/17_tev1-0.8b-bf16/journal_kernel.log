@@ -1,0 +1,100 @@
+Dec 09 11:42:21 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 11:42:21 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 11:42:22 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 11:42:22 husarion kernel: hid-generic 0003:2B03:F781.0005: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 09 11:58:16 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 11:58:17 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 11:58:17 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 11:58:17 husarion kernel: hid-generic 0003:2B03:F781.0006: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 09 12:17:15 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 12:17:16 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 12:17:16 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 12:17:16 husarion kernel: hid-generic 0003:2B03:F781.0007: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 09 12:19:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:19:04 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:19:37 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:19:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:19:57 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:19:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:19:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:19:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:20:13 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:20:14 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:20:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:20:22 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:20:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:20:29 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:20:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:20:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:20:45 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:20:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:20:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:20:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:21:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:10 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:21:12 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:17 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:21:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:21:27 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:29 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:21:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:36 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:21:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:21:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:21:56 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:06 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:11 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:17 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:22 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:24 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:36 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:44 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:44 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:22:57 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:22:57 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:11 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:12 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:14 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:14 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:19 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:30 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:30 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:23:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:23:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:24:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:24:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:24:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:25:18 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:25:18 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:25:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:25:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:28:27 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:28:27 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:29:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:29:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:35:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:35:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:35:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 09 12:35:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 09 12:35:03 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0

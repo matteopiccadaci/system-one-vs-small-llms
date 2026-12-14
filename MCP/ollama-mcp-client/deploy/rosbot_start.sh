@@ -17,14 +17,20 @@
 #                   On exit it stops whatever it started itself.
 #   --keep          do not stop the ZED and the action server on exit (faster next start)
 #   --no-chat       start only the ZED and the action server and leave them running (implies --keep)
-#   --stop          stop the ZED and the action server started with --keep / --no-chat
-#   --status        show the state of the components
+#   --stop          stop the ZED and the action server started with --keep / --no-chat, and any ZED or action
+#                   server process of this user still running (also one left hung or orphaned by an earlier
+#                   session): SIGINT, then SIGTERM, then SIGKILL, and it checks that none is left (exit 1 if so)
+#   --status        show the state of the components (the ZED counts as running only if it publishes detections)
 #   --skip-checks   skip the preflight checks (GPU, services, model)
 #   -h, --help      this help
 #
 # Any other option is passed to the client, e.g.:  rosbot-start-S1 -v     rosbot-start-LLM -c "what do you see?"
 #
-# Variables: ZED_MODEL (default zed2), ZED_TIMEOUT (default 240 s),
+# A ZED is reused only if it really publishes detections (one message on the objects topic); a ZED that is present
+# but silent (hung, or stopped by the memory killer) is stopped and started again. The log of every start of the ZED
+# is kept (ROSBOT_STATE_DIR/zed.<date-time>.log, the last KEEP_LOGS), so that a ZED that died can be explained.
+# Variables: ZED_MODEL (default zed2), ZED_TIMEOUT (default 240 s), ZED_OD_TIMEOUT (120 s: first detection message
+#            after the pose), ZED_PATTERN / ACTION_PATTERN (how their processes are recognised), KEEP_LOGS (30),
 #            ROSBOT_STATE_DIR (default ~/.cache/rosbot: pid files and logs of the ZED and action server).
 # The model is the only one installed in Ollama: it is not selectable, and the preflight checks that
 # its kind (System One or LLM) matches the chosen backend before anything is started.
@@ -34,6 +40,12 @@ export MCP_DIR="${MCP_DIR:-$(cd "$HERE/../.." && pwd)}"
 STATE_DIR="${ROSBOT_STATE_DIR:-$HOME/.cache/rosbot}"
 ZED_TIMEOUT="${ZED_TIMEOUT:-240}"
 ACTION_TIMEOUT="${ACTION_TIMEOUT:-40}"
+ZED_OD_TIMEOUT="${ZED_OD_TIMEOUT:-120}"
+KEEP_LOGS="${KEEP_LOGS:-30}"
+# The processes of a ZED started with rosbot-zed (ros2 launch, its component container, its state publisher) and of
+# the action server, recognised by their command line (pgrep -f), for --stop and --status.
+ZED_PATTERN="${ZED_PATTERN:-zed_camera[.]launch|component_container.*__ns:=/zed|zed_state_publisher}"
+ACTION_PATTERN="${ACTION_PATTERN:-go_to_detected_object_server}"
 POSE_TOPIC="/zed/zed_node/pose"
 OBJECTS_TOPIC="/zed/zed_node/obj_det/objects"
 ACTION_NAME="/go_to_detected_object"
@@ -105,10 +117,16 @@ saved_pid() {
 }
 
 start_bg() { # name command...
-  local name="$1" pid
+  local name="$1" pid log
   shift
-  : >"$(logfile "$name")"
-  "$@" >"$(logfile "$name")" 2>&1 </dev/null &
+  log="$(logfile "$name")"
+  if [ -s "$log" ]; then # keep the log of the previous start: it may tell why that one stopped
+    mv -f "$log" "$STATE_DIR/$name.$(date +%Y%m%d-%H%M%S).log"
+    ls -1t "$STATE_DIR/$name".*.log 2>/dev/null | tail -n +$((KEEP_LOGS + 1)) | while IFS= read -r old; do
+      rm -f "$old"
+    done
+  fi
+  "$@" >"$log" 2>&1 </dev/null &
   pid=$!
   disown "$pid" 2>/dev/null
   echo "$pid" >"$(pidfile "$name")"
@@ -131,10 +149,40 @@ stop_group() { # name
   rm -f "$(pidfile "$1")"
 }
 
+procs_of() { pgrep -u "$(id -u)" -f "$1" 2>/dev/null; } # pattern -> pids, one per line
+
+kill_leftovers() { # name pattern: processes of a component still running (hung, orphaned, not in a pid file)
+  local name="$1" pattern="$2" pids step sig secs
+  pids="$(procs_of "$pattern")"
+  [ -n "$pids" ] || return 0
+  say "Stopping the $name processes still running: $(printf '%s' "$pids" | tr '\n' ' ')"
+  for step in "INT 10" "TERM 5" "KILL 3"; do
+    sig="${step% *}"
+    secs="${step#* }"
+    pids="$(procs_of "$pattern")"
+    [ -n "$pids" ] || break
+    # shellcheck disable=SC2086 # one pid per word
+    kill -"$sig" $pids 2>/dev/null
+    for _ in $(seq 1 $((secs * 10))); do
+      [ -n "$(procs_of "$pattern")" ] || break
+      sleep 0.1
+    done
+  done
+  pids="$(procs_of "$pattern")"
+  if [ -n "$pids" ]; then
+    warn "$name: processes still alive after SIGKILL: $(printf '%s' "$pids" | tr '\n' ' ')"
+    return 1
+  fi
+}
+
 # --------------------------------------------------------------------------------------
 # State checks
 # --------------------------------------------------------------------------------------
-zed_running() { ros2 node list 2>/dev/null | grep -qx '/zed/zed_node'; }
+# present: a ZED process, or the node in the graph (which can also be a ZED that has just died); publishing: one real
+# detection message. Only a publishing ZED is reused.
+zed_present() { [ -n "$(procs_of "$ZED_PATTERN")" ] || ros2 node list 2>/dev/null | grep -qx '/zed/zed_node'; }
+zed_publishing() { topic_ready "$OBJECTS_TOPIC"; }
+zed_running() { zed_present && zed_publishing; }
 action_running() { ros2 action list 2>/dev/null | grep -qx "$ACTION_NAME"; }
 topic_ready() { timeout 6 ros2 topic echo --once "$1" >/dev/null 2>&1; }
 action_ready() { action_running; }
@@ -199,12 +247,25 @@ preflight() {
 if [ "$MODE" = stop ]; then
   stop_group action
   stop_group zed
-  say "Done. (Components not started by this script, or already closed, are left alone.)"
-  exit 0
+  rc=0
+  kill_leftovers "action server" "$ACTION_PATTERN" || rc=1
+  kill_leftovers ZED "$ZED_PATTERN" || rc=1
+  if [ "$rc" = 0 ]; then
+    say "Done: no ZED or action server process is left."
+  else
+    warn "some processes could not be stopped (see above)."
+  fi
+  exit "$rc"
 fi
 
 if [ "$MODE" = status ]; then
-  zed_running && say "ZED:            running" || say "ZED:            stopped"
+  if zed_publishing; then
+    say "ZED:            running (publishes detections)"
+  elif zed_present; then
+    say "ZED:            present but NOT publishing (hung, or stopping)"
+  else
+    say "ZED:            stopped"
+  fi
   action_running && say "action server:  running" || say "action server:  stopped"
   for svc in rosbridge ollama; do
     systemctl is-active --quiet "$svc" 2>/dev/null && say "$svc:       active" || say "$svc:       NOT active"
@@ -242,18 +303,22 @@ trap 'echo; cleanup; exit 130' INT TERM
 
 if [ "$NO_ZED" = 1 ]; then
   say "ZED not started (--no-zed)."
-elif zed_running; then
-  say "ZED already running: reusing it."
+elif zed_publishing; then
+  say "ZED already running and publishing detections: reusing it."
 else
+  if zed_present; then # hung, stopped by the memory killer, or still closing: it would hold the camera
+    warn "a ZED is present but does not publish detections: stopping it before starting a new one."
+    stop_group zed
+    kill_leftovers ZED "$ZED_PATTERN" || die "the old ZED cannot be stopped: the camera stays busy."
+  fi
   say "Starting the ZED (camera_model: ${ZED_MODEL:-zed2}); right after power-on this can take 1-2 minutes..."
   zed_pid="$(start_bg zed rosbot-zed)"
   STARTED_ZED=1
   printf '[rosbot] waiting for the pose on %s ' "$POSE_TOPIC"
   wait_ready zed "$zed_pid" "$ZED_TIMEOUT" topic_ready "$POSE_TOPIC" || exit 1
+  printf '[rosbot] waiting for the first detection message on %s ' "$OBJECTS_TOPIC"
+  wait_ready zed "$zed_pid" "$ZED_OD_TIMEOUT" topic_ready "$OBJECTS_TOPIC" || exit 1
 fi
-[ "$NO_ZED" = 1 ] ||
-  ros2 topic list 2>/dev/null | grep -qx "$OBJECTS_TOPIC" ||
-  warn "the topic $OBJECTS_TOPIC does not exist: ZED object detection is disabled (od_enabled)."
 
 if [ "$BENCH" = 1 ]; then
   say "Benchmark: the action server is not needed (tools that move the robot are not executed)."

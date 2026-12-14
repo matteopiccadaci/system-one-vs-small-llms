@@ -1,0 +1,174 @@
+Dec 09 12:43:06 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 12:43:06 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 12:43:06 husarion kernel: hid-generic 0003:2B03:F781.0005: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 09 13:05:16 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 13:05:17 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 13:05:17 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 13:05:17 husarion kernel: hid-generic 0003:2B03:F781.0006: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 09 13:12:52 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 13:12:52 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 13:12:53 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 13:12:53 husarion kernel: hid-generic 0003:2B03:F781.0007: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 09 13:20:11 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 13:20:12 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 13:20:13 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 13:20:13 husarion kernel: hid-generic 0003:2B03:F781.0008: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 09 13:23:01 husarion kernel: oom_reaper: reaped process 85531 (llama-server), now anon-rss:0kB, file-rss:501456kB, shmem-rss:0kB
+Dec 09 13:23:04 husarion kernel: earlyoom invoked oom-killer: gfp_mask=0x40cd0(GFP_KERNEL|__GFP_COMP|__GFP_RECLAIMABLE), order=0, oom_score_adj=0
+Dec 09 13:23:05 husarion kernel: CPU: 5 PID: 1841 Comm: earlyoom Tainted: G           O      5.15.0-1022-nvidia-tegra-igx #22-Ubuntu
+Dec 09 13:23:05 husarion kernel: Hardware name: NVIDIA NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super/Jetson, BIOS 36.4.3-gcid-38968081 01/08/2025
+Dec 09 13:23:05 husarion kernel: Call trace:
+Dec 09 13:23:05 husarion kernel:  dump_backtrace+0x0/0x204
+Dec 09 13:23:05 husarion kernel:  show_stack+0x20/0x2c
+Dec 09 13:23:05 husarion kernel:  dump_stack_lvl+0x68/0x84
+Dec 09 13:23:05 husarion kernel:  dump_stack+0x18/0x34
+Dec 09 13:23:05 husarion kernel:  dump_header+0x50/0x1f8
+Dec 09 13:23:05 husarion kernel:  oom_kill_process+0x25c/0x260
+Dec 09 13:23:05 husarion kernel:  out_of_memory+0xdc/0x340
+Dec 09 13:23:05 husarion kernel:  __alloc_pages_may_oom+0x118/0x194
+Dec 09 13:23:05 husarion kernel:  __alloc_pages_slowpath.constprop.0+0x3f8/0x864
+Dec 09 13:23:05 husarion kernel:  __alloc_pages+0x2a4/0x30c
+Dec 09 13:23:05 husarion kernel:  alloc_pages+0x9c/0x180
+Dec 09 13:23:05 husarion kernel:  allocate_slab+0x31c/0x484
+Dec 09 13:23:05 husarion kernel:  new_slab+0x4c/0x7c
+Dec 09 13:23:05 husarion kernel:  ___slab_alloc+0x478/0x560
+Dec 09 13:23:05 husarion kernel:  kmem_cache_alloc+0x2ec/0x320
+Dec 09 13:23:05 husarion kernel:  proc_alloc_inode+0x24/0x50
+Dec 09 13:23:05 husarion kernel:  alloc_inode+0x30/0xe4
+Dec 09 13:23:05 husarion kernel:  new_inode+0x24/0x150
+Dec 09 13:23:05 husarion kernel:  proc_pid_make_inode+0x28/0xd0
+Dec 09 13:23:06 husarion kernel:  proc_pident_instantiate+0x34/0xf0
+Dec 09 13:23:06 husarion kernel:  proc_pident_lookup+0x11c/0x170
+Dec 09 13:23:06 husarion kernel:  proc_tgid_base_lookup+0x28/0x34
+Dec 09 13:23:06 husarion kernel:  lookup_open.isra.0+0x2d8/0x4e0
+Dec 09 13:23:06 husarion kernel:  open_last_lookups+0x17c/0x390
+Dec 09 13:23:06 husarion kernel:  path_openat+0x8c/0x284
+Dec 09 13:23:06 husarion kernel:  do_filp_open+0x88/0x134
+Dec 09 13:23:06 husarion kernel:  do_sys_openat2+0xbc/0x180
+Dec 09 13:23:06 husarion kernel:  __arm64_sys_openat+0x68/0xb0
+Dec 09 13:23:06 husarion kernel:  invoke_syscall+0x78/0x100
+Dec 09 13:23:06 husarion kernel:  el0_svc_common.constprop.0+0x180/0x184
+Dec 09 13:23:06 husarion kernel:  do_el0_svc+0x30/0xac
+Dec 09 13:23:06 husarion kernel:  el0_svc+0x30/0x100
+Dec 09 13:23:06 husarion kernel:  el0t_64_sync_handler+0xa4/0x12c
+Dec 09 13:23:06 husarion kernel:  el0t_64_sync+0x1a4/0x1a8
+Dec 09 13:23:06 husarion kernel: Mem-Info:
+Dec 09 13:23:06 husarion kernel: active_anon:33055 inactive_anon:294891 isolated_anon:0
+                                  active_file:0 inactive_file:1248 isolated_file:2
+                                  unevictable:6637 dirty:0 writeback:0
+                                  slab_reclaimable:16060 slab_unreclaimable:34485
+                                  mapped:2371 shmem:495 pagetables:3887 bounce:0
+                                  kernel_misc_reclaimable:0
+                                  free:56856 free_pcp:0 free_cma:50109
+Dec 09 13:23:06 husarion kernel: Node 0 active_anon:132220kB inactive_anon:1179564kB active_file:0kB inactive_file:4992kB unevictable:26548kB isolated(anon):0kB isolated(file):8kB mapped:9484kB dirty:0kB writeback:0kB shmem:1980kB writeback_tmp:0kB kernel_stack:10048kB pagetables:15548kB all_unreclaimable? no
+Dec 09 13:23:06 husarion kernel: Node 0 DMA free:23744kB min:2768kB low:4688kB high:6608kB reserved_highatomic:0KB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB writepending:0kB present:2031616kB managed:1929364kB mlocked:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+Dec 09 13:23:06 husarion kernel: lowmem_reserve[]: 0 0 5637 5637 5637
+Dec 09 13:23:06 husarion kernel: Node 0 Normal free:203680kB min:8320kB low:14092kB high:19864kB reserved_highatomic:0KB active_anon:132220kB inactive_anon:1179564kB active_file:0kB inactive_file:4748kB unevictable:26548kB writepending:0kB present:6101632kB managed:5870780kB mlocked:26548kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:200436kB
+Dec 09 13:23:06 husarion kernel: lowmem_reserve[]: 0 0 0 0 0
+Dec 09 13:23:06 husarion kernel: Node 0 DMA: 2*4kB (UM) 3*8kB (UM) 0*16kB 1*32kB (U) 2*64kB (M) 2*128kB (M) 1*256kB (M) 1*512kB (M) 4*1024kB (UM) 5*2048kB (UM) 2*4096kB (M) 0*8192kB 0*16384kB = 23744kB
+Dec 09 13:23:06 husarion kernel: Node 0 Normal: 1082*4kB (UMEC) 2094*8kB (UMC) 1519*16kB (UMC) 889*32kB (C) 567*64kB (C) 219*128kB (C) 107*256kB (C) 59*512kB (C) 4*1024kB (C) 2*2048kB (C) 0*4096kB 0*8192kB 0*16384kB = 203944kB
+Dec 09 13:23:06 husarion kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+Dec 09 13:23:06 husarion kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=32768kB
+Dec 09 13:23:06 husarion kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+Dec 09 13:23:06 husarion kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=64kB
+Dec 09 13:23:06 husarion kernel: 3970 total pagecache pages
+Dec 09 13:23:06 husarion kernel: 208 pages in swap cache
+Dec 09 13:23:06 husarion kernel: Swap cache stats: add 79318, delete 79086, find 11035/14116
+Dec 09 13:23:06 husarion kernel: Free swap  = 0kB
+Dec 09 13:23:06 husarion kernel: Total swap = 262140kB
+Dec 09 13:23:06 husarion kernel: 2033312 pages RAM
+Dec 09 13:23:06 husarion kernel: 0 pages HighMem/MovableOnly
+Dec 09 13:23:06 husarion kernel: 83276 pages reserved
+Dec 09 13:23:06 husarion kernel: 65536 pages cma reserved
+Dec 09 13:23:06 husarion kernel: 0 pages hwpoisoned
+Dec 09 13:23:06 husarion kernel: Tasks state (memory values in pages):
+Dec 09 13:23:06 husarion kernel: [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+Dec 09 13:23:06 husarion kernel: [    488]     0   488    22356      521   167936      140          -250 systemd-journal
+Dec 09 13:23:06 husarion kernel: [    524]     0   524    72418     6419   114688        0         -1000 multipathd
+Dec 09 13:23:06 husarion kernel: [    545]     0   545     7235      874    77824      571         -1000 systemd-udevd
+Dec 09 13:23:06 husarion kernel: [    798]   117   798     3751      340    65536       63          -900 systemd-oomd
+Dec 09 13:23:06 husarion kernel: [    799]   102   799     6539      871    98304      891             0 systemd-resolve
+Dec 09 13:23:06 husarion kernel: [   1835]   122  1835     2013      200    53248       38             0 avahi-daemon
+Dec 09 13:23:07 husarion kernel: [   1836]     0  1836     2456      552    53248       55             0 bluetoothd
+Dec 09 13:23:07 husarion kernel: [   1837]   103  1837     2400      908    57344       55          -900 dbus-daemon
+Dec 09 13:23:07 husarion kernel: [   1838]     0  1838   101353     1009   159744      428             0 NetworkManager
+Dec 09 13:23:07 husarion kernel: [   1841] 61876  1841      584      423    45056        0             0 earlyoom
+Dec 09 13:23:07 husarion kernel: [   1844]     0  1844    20551      573    61440       43             0 irqbalance
+Dec 09 13:23:07 husarion kernel: [   1845]     0  1845     9134     1186   114688     1788             0 networkd-dispat
+Dec 09 13:23:07 husarion kernel: [   1846]     0  1846     5513      900    77824     1336             0 python3
+Dec 09 13:23:07 husarion kernel: [   1847]     0  1847    59220      999   102400      328             0 polkitd
+Dec 09 13:23:07 husarion kernel: [   1848]   107  1848    55553      640    86016      260             0 rsyslogd
+Dec 09 13:23:07 husarion kernel: [   1850]     0  1850   518850     2801   286720     1021          -900 snapd
+Dec 09 13:23:07 husarion kernel: [   1852]     0  1852    12197      409    86016       98             0 systemd-logind
+Dec 09 13:23:07 husarion kernel: [   1853]     0  1853     3812      379    69632      265             0 wpa_supplicant
+Dec 09 13:23:07 husarion kernel: [   1857]   122  1857     1945       30    53248       59             0 avahi-daemon
+Dec 09 13:23:07 husarion kernel: [   1904]     0  1904    17695      822   126976      396             0 cupsd
+Dec 09 13:23:07 husarion kernel: [   1906]     0  1906     1140        2    53248      140             0 launcher.sh
+Dec 09 13:23:07 husarion kernel: [   1907]     0  1907     1168        3    53248      152             0 caddy_launcher.
+Dec 09 13:23:07 husarion kernel: [   1908]     0  1908     1074        1    53248       70             0 bridge_launcher
+Dec 09 13:23:07 husarion kernel: [   1910]     0  1910     1140       12    45056      129             0 daemon_start.sh
+Dec 09 13:23:07 husarion kernel: [   1911]     0  1911     1140       62    45056       75             0 db_server_launc
+Dec 09 13:23:07 husarion kernel: [   1953]     0  1953   322242     3718   221184      832             0 tailscaled
+Dec 09 13:23:07 husarion kernel: [   1961]     0  1961   510190     2334   294912      762          -999 containerd
+Dec 09 13:23:07 husarion kernel: [   1962]     0  1962    61758      822   122880      262             0 ModemManager
+Dec 09 13:23:07 husarion kernel: [   1971]   113  1971     4657      317    61440       70             0 chronyd
+Dec 09 13:23:07 husarion kernel: [   1982]   113  1982     2580      420    61440       77             0 chronyd
+Dec 09 13:23:07 husarion kernel: [   2403]     0  2403    43198      733   106496      198             0 cups-browsed
+Dec 09 13:23:07 husarion kernel: [   2406]     0  2406   560928     3771   421888     2261          -500 dockerd
+Dec 09 13:23:07 husarion kernel: [   2409]     0  2409    27319       55    94208        8             0 husarnet-daemon
+Dec 09 13:23:07 husarion kernel: [   2453]   133  2453    26086      537    90112      862             0 dhcpd
+Dec 09 13:23:07 husarion kernel: [   2456]     0  2456    79432     2836   180224      420             0 nvargus-daemon
+Dec 09 13:23:07 husarion kernel: [   2464]   998  2464   787215     2854   495616      487             0 ollama
+Dec 09 13:23:07 husarion kernel: [   2469]  1000  2469    51855     1855   176128     4029             0 ros2
+Dec 09 13:23:07 husarion kernel: [   2482]     0  2482      632        9    40960       33             0 husarnet-daemon
+Dec 09 13:23:07 husarion kernel: [   2484]     0  2484      982      466    45056       40             0 cron
+Dec 09 13:23:07 husarion kernel: [   2494]     0  2494      663      132    40960        6             0 agetty
+Dec 09 13:23:07 husarion kernel: [   2495]     0  2495      663      143    49152        0             0 agetty
+Dec 09 13:23:07 husarion kernel: [   2505]   116  2505     3190      192    61440       74             0 kerneloops
+Dec 09 13:23:07 husarion kernel: [   2507]     0  2507      652      153    40960        0             0 agetty
+Dec 09 13:23:07 husarion kernel: [   2508]   116  2508     3190      144    65536       76             0 kerneloops
+Dec 09 13:23:07 husarion kernel: [   2565]     0  2565     3787      701    65536      337         -1000 sshd
+Dec 09 13:23:07 husarion kernel: [   2796]     0  2796   316773     2052   163840       87             0 caddy
+Dec 09 13:23:07 husarion kernel: [   2882]     0  2882      664       17    40960        3             0 cat
+Dec 09 13:23:07 husarion kernel: [   2883]     0  2883      786       28    45056        0             0 nc
+Dec 09 13:23:07 husarion kernel: [   2884]     0  2884     1140       75    45056       61             0 db_server_launc
+Dec 09 13:23:07 husarion kernel: [   3254]     0  3254    33228      451   159744     5198             0 python3
+Dec 09 13:23:07 husarion kernel: [   3351]     0  3351    33173     2076   159744     3577             0 python3
+Dec 09 13:23:07 husarion kernel: [   3411]     0  3411   201089     2583   253952     4834             0 python3
+Dec 09 13:23:07 husarion kernel: [   3437]     0  3437   145144     1522   196608      439             0 rplidar_node
+Dec 09 13:23:07 husarion kernel: [   3456]     0  3456   261578     2112   278528      970             0 foxglove_bridge
+Dec 09 13:23:07 husarion kernel: [   3484]     0  3484   107050     1118   176128      920             0 robot_state_pub
+Dec 09 13:23:07 husarion kernel: [   3486]     0  3486   536948     3157   397312     1071             0 ros2_control_no
+Dec 09 13:23:07 husarion kernel: [   3488]     0  3488   330462     1838   266240     1041             0 micro_ros_agent
+Dec 09 13:23:07 husarion kernel: [   3490]     0  3490   126422     1513   188416      938             0 ekf_node
+Dec 09 13:23:07 husarion kernel: [   3492]     0  3492   126526     1714   188416     1073             0 scan_to_scan_fi
+Dec 09 13:23:07 husarion kernel: [   3494]     0  3494   128341     1304   200704      874             0 joy_node
+Dec 09 13:23:07 husarion kernel: [   3496]     0  3496   106210      881   159744      969             0 teleop_node
+Dec 09 13:23:07 husarion kernel: [   3513]  1000  3513     1426      201    49152      243             0 bash
+Dec 09 13:23:07 husarion kernel: [   3708]  1000  3708   235434     7346   356352     3663             0 python3
+Dec 09 13:23:07 husarion kernel: [   3715]  1000  3715   176632     4590   299008     4870             0 python3
+Dec 09 13:23:07 husarion kernel: [   4721]     0  4721     4734      882    73728      205             0 sshd
+Dec 09 13:23:07 husarion kernel: [   4724]  1000  4724     4404      894    77824      148             0 systemd
+Dec 09 13:23:07 husarion kernel: [   4725]  1000  4725    43034      543   106496      537             0 (sd-pam)
+Dec 09 13:23:07 husarion kernel: [   4731]  1000  4731     8775      805    73728      152             0 pipewire
+Dec 09 13:23:07 husarion kernel: [   4732]  1000  4732     4631      755    65536      120             0 pipewire-media-
+Dec 09 13:23:07 husarion kernel: [   4733]  1000  4733   130993     1675   225280     1345             0 pulseaudio
+Dec 09 13:23:07 husarion kernel: [   4736]  1000  4736     4768      381    73728      297             0 sshd
+Dec 09 13:23:07 husarion kernel: [   4737]  1000  4737     1463      704    49152      172             0 bash
+Dec 09 13:23:07 husarion kernel: [   4741]   114  4741    38368      268    69632       10             0 rtkit-daemon
+Dec 09 13:23:07 husarion kernel: [   4772]  1000  4772     2200      631    57344       30             0 dbus-daemon
+Dec 09 13:23:07 husarion kernel: [   4885]  1000  4885   175049     3052   290816     5293             0 python3
+Dec 09 13:23:07 husarion kernel: [  54762]  1000 54762      665      141    40960        0             0 tail
+Dec 09 13:23:07 husarion kernel: [  80614]  1000 80614     1133      161    40960      138             0 bash
+Dec 09 13:23:07 husarion kernel: [  80615]  1000 80615   188329     2904   249856     4367             0 ros2
+Dec 09 13:23:07 husarion kernel: [  80636]  1000 80636   107057      465   176128     1672             0 robot_state_pub
+Dec 09 13:23:07 husarion kernel: [  80638]  1000 80638  2938026   244341  3481600     1279             0 component_conta
+Dec 09 13:23:07 husarion kernel: [  80944]  1000 80944    40131    13883   221184        0             0 python
+Dec 09 13:23:07 husarion kernel: [  81105]  1000 81105      731      407    45056        0             0 tegrastats
+Dec 09 13:23:07 husarion kernel: [  85531]   998 85531 11482456   125364  2469888        0             0 llama-server
+Dec 09 13:23:07 husarion kernel: oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=earlyoom.service,mems_allowed=0,global_oom,task_memcg=/system.slice/cron.service,task=component_conta,pid=80638,uid=1000
+Dec 09 13:23:07 husarion kernel: Out of memory: Killed process 80638 (component_conta) total-vm:11752104kB, anon-rss:961324kB, file-rss:16040kB, shmem-rss:0kB, UID:1000 pgtables:3400kB oom_score_adj:0
+Dec 09 14:36:12 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 14:36:13 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 09 14:36:14 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 09 14:36:14 husarion kernel: hid-generic 0003:2B03:F781.0009: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0

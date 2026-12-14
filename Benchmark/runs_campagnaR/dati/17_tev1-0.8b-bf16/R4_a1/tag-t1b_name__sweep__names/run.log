@@ -1,0 +1,278 @@
+# 2026-12-09T11:58:23 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 3 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --name-variant look_around=get_zed_object_labels --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R4_a1/tag-t1b_name__sweep__names --note batch=R4_a1 run=tag-t1b_name__sweep__names --query-tags t1b_name --tool-set L1 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 2529 MiB available with 'tev1:0.8b-bf16' already loaded (file 1486 MiB =
+1.6 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R4_a1/tag-t1b_name__s
+weep__names/20261209-115829_s1_tev1-0.8b-bf16
+tegrastats: recording
+168 request(s): 4 tool set(s) x 14 query(ies) x 3; at least 14 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/168] see_detect_en #1    FAIL  subscribe_for_duration        8893 ms
+[  2/168] see_en       #1    PASS  look_around                   1468 ms
+[  3/168] battery_en1  #1    PASS  get_battery_state             1629 ms
+[  4/168] see_scene_en #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+346 ms
+[  5/168] topics_en    #1    PASS  get_topics                    1322 ms
+[  6/168] stop_en1     #1    PASS  stop_robot                    1812 ms
+[  7/168] see_scene_en #1   [L1~look_around:7] PASS  look_around                
+633 ms
+[  8/168] see_scene_en #1    FAIL  cancel_action_goal            1386 ms
+[  9/168] nodes_en1    #1    FAIL  get_battery_state             1433 ms
+[ 10/168] see_around_en #1    PASS  look_around                   1477 ms
+[ 11/168] move_forward_en #1    FAIL  get_battery_state             5431 ms
+[ 12/168] battery_en1  #1   [L1~get_zed_object_labels:7] PASS  get_battery_state
+1072 ms
+[ 13/168] medium       #1   [L1~get_zed_object_labels:7] PASS  look_around      
+697 ms
+[ 14/168] move_forward_en #1    FAIL  get_battery_state             1618 ms
+[ 15/168] move_forward_en #1   [L1~get_zed_object_labels:7] PASS  move_robot    
+510 ms
+[ 16/168] see_around_en #1   [L1~get_zed_object_labels:7] FAIL  no_tool         
+352 ms
+[ 17/168] topics_en    #1   [L1~get_zed_object_labels:7] PASS  get_topics       
+382 ms
+[ 18/168] battery_en2  #1   [L1~get_zed_object_labels:7] PASS  get_battery_state
+944 ms
+[ 19/168] see_anybody_en #1   [L1~look_around:7] PASS  look_around              
+603 ms
+[ 20/168] see_around_en #1    FAIL  publish_for_durations         1416 ms
+[ 21/168] see_detect_en #1   [L1~look_around:7] PASS  look_around               
+667 ms
+[ 22/168] battery_en1  #1    PASS  get_battery_state             2705 ms
+[ 23/168] see_look_en  #1   [L1~get_zed_object_labels:7] FAIL  no_tool          
+349 ms
+[ 24/168] see_anybody_en #1    FAIL  get_topics                    1335 ms
+[ 25/168] topics_en    #2    PASS  get_topics                    1312 ms
+[ 26/168] nodes_en1    #1   [L1~get_zed_object_labels:7] PASS  get_nodes        
+424 ms
+[ 27/168] medium       #1    FAIL  get_action_details            1370 ms
+[ 28/168] see_en       #1   [L1~get_zed_object_labels:7] PASS  look_around      
+608 ms
+[ 29/168] battery_en2  #1    FAIL  publish_once                  1418 ms
+[ 30/168] see_scene_en #1    FAIL  cancel_action_goal            1365 ms
+[ 31/168] battery_en2  #1    FAIL  publish_once                  1329 ms
+[ 32/168] medium       #1   [L1~look_around:7] PASS  look_around                
+508 ms
+[ 33/168] topics_en    #2   [L1~get_zed_object_labels:7] PASS  get_topics       
+486 ms
+[ 34/168] battery_en1  #1   [L1~look_around:7] PASS  get_battery_state          
+958 ms
+[ 35/168] nodes_en1    #1   [L1~look_around:7] PASS  get_nodes                  
+385 ms
+[ 36/168] nodes_en1    #1    FAIL  get_battery_state             1929 ms
+[ 37/168] see_look_en  #1    FAIL  get_topics                    1336 ms
+[ 38/168] topics_en    #3   [L1~get_zed_object_labels:7] PASS  get_topics       
+435 ms
+[ 39/168] see_anybody_en #1   [L1~get_zed_object_labels:7] FAIL  no_tool        
+359 ms
+[ 40/168] see_around_en #2   [L1~get_zed_object_labels:7] FAIL  no_tool         
+373 ms
+[ 41/168] battery_en2  #1   [L1~look_around:7] PASS  get_battery_state          
+1677 ms
+[ 42/168] see_scene_en #2    FAIL  analyze_previously_received_image      1275 
+ms  No image found at ./camera/received_image.jpeg
+[ 43/168] stop_en1     #1   [L1~get_zed_object_labels:7] PASS  stop_robot       
+884 ms
+[ 44/168] medium       #2   [L1~look_around:7] PASS  look_around                
+590 ms
+[ 45/168] see_en       #1    PASS  look_around                   1472 ms
+[ 46/168] battery_en2  #2   [L1~look_around:7] PASS  get_battery_state          
+699 ms
+[ 47/168] move_forward_en #1   [L1~look_around:7] PASS  move_robot              
+503 ms
+[ 48/168] topics_en    #3    PASS  get_topics                    1305 ms
+[ 49/168] move_forward_en #2    PASS  move_robot                    1477 ms
+[ 50/168] see_en       #2   [L1~get_zed_object_labels:7] PASS  look_around      
+525 ms
+[ 51/168] nodes_en1    #2   [L1~look_around:7] PASS  get_nodes                  
+434 ms
+[ 52/168] see_around_en #1   [L1~look_around:7] PASS  look_around               
+561 ms
+[ 53/168] stop_en1     #1   [L1~look_around:7] PASS  stop_robot                 
+902 ms
+[ 54/168] topics_en    #1   [L1~look_around:7] PASS  get_topics                 
+386 ms
+[ 55/168] move_forward_en #2   [L1~look_around:7] PASS  move_robot              
+507 ms
+[ 56/168] battery_en1  #2    PASS  get_battery_state             1772 ms
+[ 57/168] medium       #2   [L1~get_zed_object_labels:7] PASS  look_around      
+495 ms
+[ 58/168] see_backpack_en #1    PASS  look_around                   1565 ms
+[ 59/168] see_around_en #2    FAIL  set_parameter                 1251 ms
+[ 60/168] medium       #1    FAIL  get_action_details            1323 ms
+[ 61/168] see_detect_en #2    PASS  look_around                   1461 ms
+[ 62/168] see_en       #1   [L1~look_around:7] PASS  look_around                
+544 ms
+[ 63/168] stop_en1     #1    PASS  stop_robot                    1846 ms
+[ 64/168] battery_en1  #2   [L1~get_zed_object_labels:7] PASS  get_battery_state
+624 ms
+[ 65/168] see_anybody_en #2   [L1~look_around:7] PASS  look_around              
+564 ms
+[ 66/168] medium       #2    PASS  look_around                   1487 ms
+[ 67/168] nodes_en1    #2    PASS  get_nodes                     1304 ms
+[ 68/168] see_look_en  #2    FAIL  move_robot                    1412 ms
+[ 69/168] see_look_en  #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+352 ms
+[ 70/168] nodes_en1    #2   [L1~get_zed_object_labels:7] PASS  get_nodes        
+380 ms
+[ 71/168] battery_en2  #2    PASS  get_battery_state             2534 ms
+[ 72/168] see_look_en  #1    PASS  look_around                   1394 ms
+[ 73/168] battery_en2  #2    PASS  get_battery_state             2439 ms
+[ 74/168] stop_en1     #2   [L1~look_around:7] PASS  stop_robot                 
+886 ms
+[ 75/168] see_en       #2   [L1~look_around:7] PASS  look_around                
+514 ms
+[ 76/168] see_en       #2    PASS  look_around                   1455 ms
+[ 77/168] see_backpack_en #1    PASS  look_around                   1488 ms
+[ 78/168] stop_en1     #2   [L1~get_zed_object_labels:7] PASS  stop_robot       
+866 ms
+[ 79/168] see_detect_en #2   [L1~look_around:7] PASS  look_around               
+722 ms
+[ 80/168] see_backpack_en #1   [L1~get_zed_object_labels:7] PASS  look_around   
+633 ms
+[ 81/168] topics_en    #2   [L1~look_around:7] PASS  get_topics                 
+391 ms
+[ 82/168] see_around_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool         
+353 ms
+[ 83/168] see_en       #2    PASS  look_around                   1368 ms
+[ 84/168] topics_en    #1    PASS  get_topics                    1310 ms
+[ 85/168] see_scene_en #3    FAIL  set_parameter                 1250 ms
+[ 86/168] see_scene_en #2    PASS  look_around                   1470 ms
+[ 87/168] see_scene_en #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+374 ms
+[ 88/168] see_look_en  #2    FAIL  move_robot                    1413 ms
+[ 89/168] nodes_en1    #3   [L1~get_zed_object_labels:7] PASS  get_nodes        
+376 ms
+[ 90/168] see_detect_en #1   [L1~get_zed_object_labels:7] PASS  look_around     
+647 ms
+[ 91/168] see_look_en  #3    PASS  look_around                   1384 ms
+[ 92/168] battery_en2  #2   [L1~get_zed_object_labels:7] PASS  get_battery_state
+1729 ms
+[ 93/168] see_backpack_en #1   [L1~look_around:7] PASS  look_around             
+570 ms
+[ 94/168] see_detect_en #2   [L1~get_zed_object_labels:7] PASS  look_around     
+565 ms
+[ 95/168] see_en       #3    PASS  look_around                   1487 ms
+[ 96/168] see_detect_en #1    FAIL  subscribe_for_duration        8918 ms
+[ 97/168] see_look_en  #1   [L1~look_around:7] PASS  look_around                
+521 ms
+[ 98/168] see_anybody_en #1    PASS  look_around                   1409 ms
+[ 99/168] medium       #3   [L1~get_zed_object_labels:7] PASS  look_around      
+550 ms
+[100/168] see_detect_en #2    PASS  look_around                   1481 ms
+[101/168] battery_en1  #2    PASS  get_battery_state             1677 ms
+[102/168] see_around_en #2    PASS  look_around                   1552 ms
+[103/168] move_forward_en #2    PASS  move_robot                    1331 ms
+[104/168] see_anybody_en #2   [L1~get_zed_object_labels:7] PASS  look_around    
+711 ms
+[105/168] see_backpack_en #2   [L1~look_around:7] PASS  look_around             
+539 ms
+[106/168] battery_en2  #3   [L1~look_around:7] PASS  get_battery_state          
+821 ms
+[107/168] stop_en1     #3   [L1~get_zed_object_labels:7] PASS  stop_robot       
+861 ms
+[108/168] move_forward_en #2   [L1~get_zed_object_labels:7] PASS  move_robot    
+481 ms
+[109/168] see_around_en #2   [L1~look_around:7] PASS  look_around               
+495 ms
+[110/168] see_around_en #3    FAIL  get_actions                   1316 ms
+[111/168] battery_en1  #2   [L1~look_around:7] PASS  get_battery_state          
+1813 ms
+[112/168] see_en       #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+354 ms
+[113/168] see_anybody_en #3   [L1~get_zed_object_labels:7] PASS  look_around    
+517 ms
+[114/168] see_scene_en #3    FAIL  get_battery_state             2501 ms
+[115/168] stop_en1     #2    PASS  stop_robot                    1803 ms
+[116/168] see_backpack_en #2    FAIL  get_services                  1320 ms
+[117/168] see_scene_en #2   [L1~look_around:7] FAIL  no_tool                    
+366 ms
+[118/168] see_anybody_en #3   [L1~look_around:7] PASS  look_around              
+477 ms
+[119/168] see_anybody_en #2    FAIL  get_topics                    1291 ms
+[120/168] see_detect_en #3    FAIL  get_action_status             1334 ms
+[121/168] see_look_en  #3    FAIL  get_nodes                     1405 ms
+[122/168] nodes_en1    #3   [L1~look_around:7] PASS  get_nodes                  
+394 ms
+[123/168] battery_en2  #3    PASS  get_battery_state             1939 ms
+[124/168] see_en       #3    PASS  look_around                   1401 ms
+[125/168] see_around_en #3   [L1~look_around:7] PASS  look_around               
+488 ms
+[126/168] battery_en1  #3    PASS  get_battery_state             1514 ms
+[127/168] see_scene_en #3   [L1~look_around:7] FAIL  no_tool                    
+350 ms
+[128/168] medium       #2    PASS  look_around                   1393 ms
+[129/168] medium       #3    FAIL  get_topics                    1288 ms
+[130/168] medium       #3   [L1~look_around:7] PASS  look_around                
+487 ms
+[131/168] stop_en1     #2    PASS  stop_robot                    1758 ms
+[132/168] move_forward_en #3   [L1~look_around:7] PASS  move_robot              
+534 ms
+[133/168] topics_en    #3   [L1~look_around:7] PASS  get_topics                 
+411 ms
+[134/168] see_en       #3   [L1~look_around:7] PASS  look_around                
+556 ms
+[135/168] see_backpack_en #3    PASS  look_around                   1391 ms
+[136/168] nodes_en1    #3    PASS  get_nodes                     1293 ms
+[137/168] see_anybody_en #2    FAIL  get_topics                    1316 ms
+[138/168] see_detect_en #3    PASS  look_around                   1420 ms
+[139/168] battery_en1  #3   [L1~get_zed_object_labels:7] PASS  get_battery_state
+1111 ms
+[140/168] see_backpack_en #2   [L1~get_zed_object_labels:7] PASS  look_around   
+532 ms
+[141/168] see_anybody_en #3    FAIL  move_robot                    1379 ms
+[142/168] nodes_en1    #2    PASS  get_nodes                     1338 ms
+[143/168] stop_en1     #3    FAIL  get_message_details           2047 ms
+[144/168] see_backpack_en #2    FAIL  get_services                  1295 ms
+[145/168] medium       #3    FAIL  subscribe_once               13828 ms  
+Timeout waiting for message from topic
+[146/168] stop_en1     #3   [L1~look_around:7] PASS  stop_robot                 
+889 ms
+[147/168] see_look_en  #2   [L1~look_around:7] PASS  look_around                
+597 ms
+[148/168] see_backpack_en #3   [L1~get_zed_object_labels:7] PASS  look_around   
+476 ms
+[149/168] see_backpack_en #3   [L1~look_around:7] PASS  look_around             
+527 ms
+[150/168] battery_en1  #3    PASS  get_battery_state             1897 ms
+[151/168] move_forward_en #3   [L1~get_zed_object_labels:7] PASS  move_robot    
+514 ms
+[152/168] see_look_en  #3   [L1~look_around:7] PASS  look_around                
+564 ms
+[153/168] see_anybody_en #3    FAIL  move_robot                    1414 ms
+[154/168] see_scene_en #3   [L1~get_zed_object_labels:7] FAIL  no_tool          
+356 ms
+[155/168] see_detect_en #3   [L1~look_around:7] PASS  look_around               
+611 ms
+[156/168] topics_en    #2    PASS  get_topics                    1336 ms
+[157/168] battery_en2  #3   [L1~get_zed_object_labels:7] PASS  get_battery_state
+917 ms
+[158/168] move_forward_en #3    FAIL  publish_for_durations         1323 ms
+[159/168] nodes_en1    #3    PASS  get_nodes                     1301 ms
+[160/168] see_backpack_en #3    PASS  look_around                   1608 ms
+[161/168] see_detect_en #3   [L1~get_zed_object_labels:7] PASS  look_around     
+564 ms
+[162/168] stop_en1     #3    FAIL  get_message_details           1889 ms
+[163/168] see_around_en #3    PASS  look_around                   1633 ms
+[164/168] topics_en    #3    PASS  get_topics                    1284 ms
+[165/168] see_look_en  #3   [L1~get_zed_object_labels:7] PASS  look_around      
+687 ms
+[166/168] battery_en1  #3   [L1~look_around:7] PASS  get_battery_state          
+823 ms
+[167/168] move_forward_en #3    FAIL  publish_for_durations         1311 ms
+[168/168] battery_en2  #3    PASS  get_battery_state             1783 ms
+all~look_around:36 pass 27/42 (64%)  latency mean 2021 ms, median 1470 ms
+all~get_zed_object_labels:36 pass 21/42 (50%)  latency mean 1756 ms, median 1405
+ms
+L1~get_zed_object_labels:7 pass 32/42 (76%)  latency mean 590 ms, median 517 ms
+L1~look_around:7 pass 40/42 (95%)  latency mean 630 ms, median 556 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R4_a1/tag-t1b_name__s
+weep__names/20261209-115829_s1_tev1-0.8b-bf16
+[rosbot] Benchmark finished.

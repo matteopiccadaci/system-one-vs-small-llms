@@ -1,0 +1,27 @@
+  Model
+    architecture        nemotron_h         
+    parameters          4.0B               
+    context length      262144             
+    embedding length    3136               
+    quantization        Q4_K_M             
+    requires            0.17.1             
+    renderer            nemotron-3-nano    
+    parser              nemotron-3-nano    
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Parameters
+    temperature    1    
+    top_p          1    
+
+  License
+    NVIDIA Open Model License Agreement    
+    Last Modified: October 24, 2025        
+    ...                                    
+

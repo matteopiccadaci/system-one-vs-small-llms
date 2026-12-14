@@ -1,0 +1,585 @@
+time,boot,step,event,detail
+2026-12-03T09:31:30,e6b6c02d5d264cf49531de28325a54e5,campaign,process,pid 43975
+2026-12-03T09:31:32,e6b6c02d5d264cf49531de28325a54e5,01,reboot-for,clean state before tev1:0.8b-bf16
+2026-12-03T09:35:03,be7dc63ec03644d1b0f78778e689648e,campaign,process,pid 3122
+2026-12-03T09:35:04,be7dc63ec03644d1b0f78778e689648e,01,booted-for,tev1:0.8b-bf16
+2026-12-03T09:35:04,be7dc63ec03644d1b0f78778e689648e,01_tev1-0.8b-bf16/prepare,start,
+2026-12-03T09:37:46,be7dc63ec03644d1b0f78778e689648e,01_tev1-0.8b-bf16/prepare,end:done,
+2026-12-03T09:37:48,be7dc63ec03644d1b0f78778e689648e,01_tev1-0.8b-bf16/anchor,start,attempt 1
+2026-12-03T09:51:42,be7dc63ec03644d1b0f78778e689648e,01_tev1-0.8b-bf16/anchor,end:done,fail_share=0.0
+2026-12-03T09:51:48,be7dc63ec03644d1b0f78778e689648e,02,reboot-for,clean state before lfm3:1.7b-bf16
+2026-12-03T09:55:28,287cdf95391a4a958a7d7783d872bbbf,campaign,process,pid 3061
+2026-12-03T09:55:30,287cdf95391a4a958a7d7783d872bbbf,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T09:55:31,287cdf95391a4a958a7d7783d872bbbf,02_lfm3-1.7b-bf16/prepare,start,
+2026-12-03T10:28:38,287cdf95391a4a958a7d7783d872bbbf,02_lfm3-1.7b-bf16/prepare,end:deferred:download,
+2026-12-03T10:28:39,287cdf95391a4a958a7d7783d872bbbf,03,reboot-for,clean state before llama3.2:3b-instruct-q6_K
+2026-12-03T10:30:47,3a5d9f7bdf9b42adb5ab63b1681dee98,campaign,process,pid 3066
+2026-12-03T10:30:49,3a5d9f7bdf9b42adb5ab63b1681dee98,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T10:30:49,3a5d9f7bdf9b42adb5ab63b1681dee98,03,booted-for,llama3.2:3b-instruct-q6_K
+2026-12-03T10:30:49,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q6_K/prepare,start,
+2026-12-03T10:35:29,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q6_K/prepare,end:done,
+2026-12-03T10:35:34,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q6_K/R2,start,attempt 1
+2026-12-03T11:18:30,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q6_K/R2,end:breaker,fail_share=0.6667
+2026-12-03T11:18:30,3a5d9f7bdf9b42adb5ab63b1681dee98,03,fallback,llama3.2:3b-instruct-q4_K_M
+2026-12-03T11:18:30,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/prepare,start,
+2026-12-03T11:22:15,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/prepare,end:done,
+2026-12-03T11:22:18,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R2,start,attempt 1
+2026-12-03T12:36:05,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R2,end:done,fail_share=0.2267
+2026-12-03T12:36:10,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R1,start,attempt 1
+2026-12-03T13:24:45,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R1,end:breaker,fail_share=0.3033
+2026-12-03T13:24:50,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R4,start,attempt 1
+2026-12-03T14:40:17,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R4,end:breaker,fail_share=0.3333
+2026-12-03T14:40:24,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R5,start,attempt 1
+2026-12-03T15:07:56,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R5,end:done,fail_share=0.2375
+2026-12-03T15:08:01,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R3,start,attempt 1
+2026-12-03T16:03:39,3a5d9f7bdf9b42adb5ab63b1681dee98,03_llama3.2-3b-instruct-q4_K_M/R3,end:breaker,fail_share=0.4216
+2026-12-03T16:03:47,3a5d9f7bdf9b42adb5ab63b1681dee98,04,reboot-for,clean state before tev1:4b-q4_K_M
+2026-12-03T16:07:31,1f8e41d33d1145a1a6709ac6262333df,campaign,process,pid 3348
+2026-12-03T16:07:32,1f8e41d33d1145a1a6709ac6262333df,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T16:07:33,1f8e41d33d1145a1a6709ac6262333df,04,booted-for,tev1:4b-q4_K_M
+2026-12-03T16:07:33,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/prepare,start,
+2026-12-03T16:12:05,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/prepare,end:done,
+2026-12-03T16:12:09,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R2,start,attempt 1
+2026-12-03T16:45:37,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R2,end:breaker,fail_share=1.0
+2026-12-03T16:45:43,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R1,start,attempt 1
+2026-12-03T16:57:04,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R1,end:breaker,fail_share=1.0
+2026-12-03T16:57:11,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R4,start,attempt 1
+2026-12-03T17:08:12,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R4,end:breaker,fail_share=1.0
+2026-12-03T17:08:18,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R3,start,attempt 1
+2026-12-03T17:18:57,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R3,end:retry:zed,
+2026-12-03T17:19:02,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R3,start,attempt 2
+2026-12-03T17:29:35,1f8e41d33d1145a1a6709ac6262333df,04_tev1-4b-q4_K_M/R3,end:breaker,fail_share=1.0
+2026-12-03T17:29:41,1f8e41d33d1145a1a6709ac6262333df,05,reboot-for,clean state before granite4:350m
+2026-12-03T17:33:25,4afdc1ac9981496ead534202c1829574,campaign,process,pid 3104
+2026-12-03T17:33:26,4afdc1ac9981496ead534202c1829574,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T17:33:27,4afdc1ac9981496ead534202c1829574,05,booted-for,granite4:350m
+2026-12-03T17:33:27,4afdc1ac9981496ead534202c1829574,05_granite4-350m/prepare,start,
+2026-12-03T17:34:37,4afdc1ac9981496ead534202c1829574,05_granite4-350m/prepare,end:done,
+2026-12-03T17:34:40,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R2,start,attempt 1
+2026-12-03T17:55:12,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R2,end:done,fail_share=0.0133
+2026-12-03T17:55:17,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R1,start,attempt 1
+2026-12-03T18:13:49,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R1,end:done,fail_share=0.0208
+2026-12-03T18:13:53,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R4,start,attempt 1
+2026-12-03T19:02:09,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R4,end:done,fail_share=0.025
+2026-12-03T19:02:12,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R5,start,attempt 1
+2026-12-03T19:12:44,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R5,end:done,fail_share=0.0125
+2026-12-03T19:12:47,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R3,start,attempt 1
+2026-12-03T19:31:40,4afdc1ac9981496ead534202c1829574,05_granite4-350m/R3,end:done,fail_share=0.0167
+2026-12-03T19:31:48,4afdc1ac9981496ead534202c1829574,06,reboot-for,clean state before tev1:0.8b-bf16
+2026-12-03T19:35:33,4d0299b3f51347829c052066ef4b2957,campaign,process,pid 3126
+2026-12-03T19:35:35,4d0299b3f51347829c052066ef4b2957,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T19:35:35,4d0299b3f51347829c052066ef4b2957,06,booted-for,tev1:0.8b-bf16
+2026-12-03T19:35:35,4d0299b3f51347829c052066ef4b2957,06_tev1-0.8b-bf16/prepare,start,
+2026-12-03T19:38:03,4d0299b3f51347829c052066ef4b2957,06_tev1-0.8b-bf16/prepare,end:done,
+2026-12-03T19:38:07,4d0299b3f51347829c052066ef4b2957,06_tev1-0.8b-bf16/anchor,start,attempt 1
+2026-12-03T19:54:40,4d0299b3f51347829c052066ef4b2957,06_tev1-0.8b-bf16/anchor,end:done,fail_share=0.0
+2026-12-03T19:54:45,4d0299b3f51347829c052066ef4b2957,07,reboot-for,clean state before granite4:3b
+2026-12-03T19:58:23,d7f1a8a864364988909d3d11d0620bc1,campaign,process,pid 3278
+2026-12-03T19:58:25,d7f1a8a864364988909d3d11d0620bc1,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T19:58:25,d7f1a8a864364988909d3d11d0620bc1,07,booted-for,granite4:3b
+2026-12-03T19:58:25,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/prepare,start,
+2026-12-03T20:01:38,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/prepare,end:done,
+2026-12-03T20:01:40,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R2,start,attempt 1
+2026-12-03T20:39:57,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R2,end:retry:incomplete,
+2026-12-03T20:40:02,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R2,start,attempt 2
+2026-12-03T20:44:12,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R2,end:deferred:no-run,
+2026-12-03T20:45:01,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R1,start,attempt 1
+2026-12-03T20:49:11,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R1,end:retry:no-run,
+2026-12-03T20:50:00,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R1,start,attempt 2
+2026-12-03T20:54:11,d7f1a8a864364988909d3d11d0620bc1,07_granite4-3b/R1,end:deferred:no-run,
+2026-12-03T20:54:56,d7f1a8a864364988909d3d11d0620bc1,07,reboot-for,stack not starting
+2026-12-03T20:58:49,8a1594cddf594de5b755f5c0e971d585,campaign,process,pid 3038
+2026-12-03T20:58:51,8a1594cddf594de5b755f5c0e971d585,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T20:58:52,8a1594cddf594de5b755f5c0e971d585,07,booted-for,granite4:3b
+2026-12-03T20:58:58,8a1594cddf594de5b755f5c0e971d585,07_granite4-3b/R4,start,attempt 1
+2026-12-03T21:03:08,8a1594cddf594de5b755f5c0e971d585,07_granite4-3b/R4,end:retry:no-run,
+2026-12-03T21:03:56,8a1594cddf594de5b755f5c0e971d585,07_granite4-3b/R4,start,attempt 2
+2026-12-03T21:08:07,8a1594cddf594de5b755f5c0e971d585,07_granite4-3b/R4,end:deferred:no-run,
+2026-12-03T21:08:54,8a1594cddf594de5b755f5c0e971d585,07_granite4-3b/R5,start,attempt 1
+2026-12-03T21:13:05,8a1594cddf594de5b755f5c0e971d585,07_granite4-3b/R5,end:retry:no-run,
+2026-12-03T21:13:50,8a1594cddf594de5b755f5c0e971d585,07,reboot-for,stack not starting
+2026-12-03T21:17:26,0cfbbd3df6ab4b46b3340ee0b6fad817,campaign,process,pid 3311
+2026-12-03T21:17:30,0cfbbd3df6ab4b46b3340ee0b6fad817,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T21:17:31,0cfbbd3df6ab4b46b3340ee0b6fad817,07,booted-for,granite4:3b
+2026-12-03T21:17:37,0cfbbd3df6ab4b46b3340ee0b6fad817,07_granite4-3b/R5,start,attempt 2
+2026-12-03T21:21:48,0cfbbd3df6ab4b46b3340ee0b6fad817,07_granite4-3b/R5,end:deferred:no-run,
+2026-12-03T21:22:36,0cfbbd3df6ab4b46b3340ee0b6fad817,07_granite4-3b/R3,start,attempt 1
+2026-12-03T21:26:52,0cfbbd3df6ab4b46b3340ee0b6fad817,07_granite4-3b/R3,end:retry:no-run,
+2026-12-03T21:27:26,0cfbbd3df6ab4b46b3340ee0b6fad817,07_granite4-3b/R3,start,attempt 2
+2026-12-03T21:31:43,0cfbbd3df6ab4b46b3340ee0b6fad817,07_granite4-3b/R3,end:deferred:no-run,
+2026-12-03T21:32:19,0cfbbd3df6ab4b46b3340ee0b6fad817,08,reboot-for,clean state before qwen3.5:4b-q4_K_M
+2026-12-03T21:36:02,a17702d10b2641a9afe6938d48da0d85,campaign,process,pid 2934
+2026-12-03T21:36:07,a17702d10b2641a9afe6938d48da0d85,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T21:36:07,a17702d10b2641a9afe6938d48da0d85,08,booted-for,qwen3.5:4b-q4_K_M
+2026-12-03T21:36:07,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/prepare,start,
+2026-12-03T21:41:14,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/prepare,end:done,
+2026-12-03T21:41:17,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/R2,start,attempt 1
+2026-12-03T21:45:27,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/R2,end:retry:no-run,
+2026-12-03T21:46:17,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/R2,start,attempt 2
+2026-12-03T21:50:28,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/R2,end:deferred:no-run,
+2026-12-03T21:51:16,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/R1,start,attempt 1
+2026-12-03T21:55:27,a17702d10b2641a9afe6938d48da0d85,08_qwen3.5-4b-q4_K_M/R1,end:retry:no-run,
+2026-12-03T21:56:12,a17702d10b2641a9afe6938d48da0d85,08,reboot-for,stack not starting
+2026-12-03T21:59:54,4485fed8099245a9969447601f58cdd2,campaign,process,pid 2908
+2026-12-03T21:59:59,4485fed8099245a9969447601f58cdd2,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T22:00:00,4485fed8099245a9969447601f58cdd2,08,booted-for,qwen3.5:4b-q4_K_M
+2026-12-03T22:00:05,4485fed8099245a9969447601f58cdd2,08_qwen3.5-4b-q4_K_M/R1,start,attempt 2
+2026-12-03T22:04:26,4485fed8099245a9969447601f58cdd2,08_qwen3.5-4b-q4_K_M/R1,end:deferred:no-run,
+2026-12-03T22:05:13,4485fed8099245a9969447601f58cdd2,08_qwen3.5-4b-q4_K_M/R4,start,attempt 1
+2026-12-03T22:09:24,4485fed8099245a9969447601f58cdd2,08_qwen3.5-4b-q4_K_M/R4,end:retry:no-run,
+2026-12-03T22:10:12,4485fed8099245a9969447601f58cdd2,08_qwen3.5-4b-q4_K_M/R4,start,attempt 2
+2026-12-03T22:14:23,4485fed8099245a9969447601f58cdd2,08_qwen3.5-4b-q4_K_M/R4,end:deferred:no-run,
+2026-12-03T22:15:08,4485fed8099245a9969447601f58cdd2,08,reboot-for,stack not starting
+2026-12-03T22:18:49,7bbb7bafa01d4e03afcf355854652fed,campaign,process,pid 2950
+2026-12-03T22:18:53,7bbb7bafa01d4e03afcf355854652fed,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T22:18:53,7bbb7bafa01d4e03afcf355854652fed,08,booted-for,qwen3.5:4b-q4_K_M
+2026-12-03T22:18:59,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R5,start,attempt 1
+2026-12-03T22:23:10,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R5,end:retry:no-run,
+2026-12-03T22:23:58,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R5,start,attempt 2
+2026-12-03T22:28:09,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R5,end:deferred:no-run,
+2026-12-03T22:28:56,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R3,start,attempt 1
+2026-12-03T22:33:13,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R3,end:retry:no-run,
+2026-12-03T22:33:48,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R3,start,attempt 2
+2026-12-03T22:38:04,7bbb7bafa01d4e03afcf355854652fed,08_qwen3.5-4b-q4_K_M/R3,end:deferred:no-run,
+2026-12-03T22:38:40,7bbb7bafa01d4e03afcf355854652fed,09,reboot-for,clean state before lfm2.5-thinking:1.2b-bf16
+2026-12-03T22:42:19,6f316d5305444113920565122d6d593d,campaign,process,pid 3098
+2026-12-03T22:42:22,6f316d5305444113920565122d6d593d,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T22:42:23,6f316d5305444113920565122d6d593d,09,booted-for,lfm2.5-thinking:1.2b-bf16
+2026-12-03T22:42:23,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/prepare,start,
+2026-12-03T22:46:00,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/prepare,end:done,
+2026-12-03T22:46:04,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/R2,start,attempt 1
+2026-12-03T22:50:14,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/R2,end:retry:no-run,
+2026-12-03T22:51:03,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/R2,start,attempt 2
+2026-12-03T22:55:13,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/R2,end:deferred:no-run,
+2026-12-03T22:56:01,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/R1,start,attempt 1
+2026-12-03T23:00:12,6f316d5305444113920565122d6d593d,09_lfm2.5-thinking-1.2b-bf16/R1,end:retry:no-run,
+2026-12-03T23:00:56,6f316d5305444113920565122d6d593d,09,reboot-for,stack not starting
+2026-12-03T23:04:37,f0c87d29a1004cd18b0dc9cfdf4e0f5f,campaign,process,pid 2962
+2026-12-03T23:04:40,f0c87d29a1004cd18b0dc9cfdf4e0f5f,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T23:04:40,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09,booted-for,lfm2.5-thinking:1.2b-bf16
+2026-12-03T23:04:46,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09_lfm2.5-thinking-1.2b-bf16/R1,start,attempt 2
+2026-12-03T23:08:57,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09_lfm2.5-thinking-1.2b-bf16/R1,end:deferred:no-run,
+2026-12-03T23:09:45,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09_lfm2.5-thinking-1.2b-bf16/R4,start,attempt 1
+2026-12-03T23:13:56,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09_lfm2.5-thinking-1.2b-bf16/R4,end:retry:no-run,
+2026-12-03T23:14:55,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09_lfm2.5-thinking-1.2b-bf16/R4,start,attempt 2
+2026-12-03T23:19:06,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09_lfm2.5-thinking-1.2b-bf16/R4,end:deferred:no-run,
+2026-12-03T23:19:50,f0c87d29a1004cd18b0dc9cfdf4e0f5f,09,reboot-for,stack not starting
+2026-12-03T23:23:31,69ded368e85246b5975c40af7652cd97,campaign,process,pid 3012
+2026-12-03T23:23:34,69ded368e85246b5975c40af7652cd97,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T23:23:35,69ded368e85246b5975c40af7652cd97,09,booted-for,lfm2.5-thinking:1.2b-bf16
+2026-12-03T23:23:40,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R5,start,attempt 1
+2026-12-03T23:27:51,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R5,end:retry:no-run,
+2026-12-03T23:28:39,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R5,start,attempt 2
+2026-12-03T23:32:49,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R5,end:deferred:no-run,
+2026-12-03T23:33:36,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R3,start,attempt 1
+2026-12-03T23:37:54,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R3,end:retry:no-run,
+2026-12-03T23:38:31,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R3,start,attempt 2
+2026-12-03T23:42:48,69ded368e85246b5975c40af7652cd97,09_lfm2.5-thinking-1.2b-bf16/R3,end:deferred:no-run,
+2026-12-03T23:43:24,69ded368e85246b5975c40af7652cd97,10,reboot-for,clean state before phi4-mini:3.8b-q4_K_M
+2026-12-03T23:47:05,2055b4a69d8d47b9a3564d74cfea7cf2,campaign,process,pid 3002
+2026-12-03T23:47:09,2055b4a69d8d47b9a3564d74cfea7cf2,02,booted-for,lfm3:1.7b-bf16
+2026-12-03T23:47:10,2055b4a69d8d47b9a3564d74cfea7cf2,10,booted-for,phi4-mini:3.8b-q4_K_M
+2026-12-03T23:47:10,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/prepare,start,
+2026-12-03T23:51:00,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/prepare,end:done,
+2026-12-03T23:51:04,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/R2,start,attempt 1
+2026-12-03T23:55:14,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/R2,end:retry:no-run,
+2026-12-03T23:56:07,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/R2,start,attempt 2
+2026-12-04T00:00:18,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/R2,end:deferred:no-run,
+2026-12-04T00:01:06,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/R1,start,attempt 1
+2026-12-04T00:05:16,2055b4a69d8d47b9a3564d74cfea7cf2,10_phi4-mini-3.8b-q4_K_M/R1,end:retry:no-run,
+2026-12-04T00:06:01,2055b4a69d8d47b9a3564d74cfea7cf2,10,reboot-for,stack not starting
+2026-12-04T00:09:42,66794b01940c443d931edd2279945b46,campaign,process,pid 2970
+2026-12-04T00:09:46,66794b01940c443d931edd2279945b46,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T00:09:47,66794b01940c443d931edd2279945b46,10,booted-for,phi4-mini:3.8b-q4_K_M
+2026-12-04T00:09:52,66794b01940c443d931edd2279945b46,10_phi4-mini-3.8b-q4_K_M/R1,start,attempt 2
+2026-12-04T00:14:03,66794b01940c443d931edd2279945b46,10_phi4-mini-3.8b-q4_K_M/R1,end:deferred:no-run,
+2026-12-04T00:14:53,66794b01940c443d931edd2279945b46,10_phi4-mini-3.8b-q4_K_M/R4,start,attempt 1
+2026-12-04T00:19:04,66794b01940c443d931edd2279945b46,10_phi4-mini-3.8b-q4_K_M/R4,end:retry:no-run,
+2026-12-04T00:19:53,66794b01940c443d931edd2279945b46,10_phi4-mini-3.8b-q4_K_M/R4,start,attempt 2
+2026-12-04T00:24:04,66794b01940c443d931edd2279945b46,10_phi4-mini-3.8b-q4_K_M/R4,end:deferred:no-run,
+2026-12-04T00:24:48,66794b01940c443d931edd2279945b46,10,reboot-for,stack not starting
+2026-12-04T00:29:53,420c4a07b4814ef1a7946c14956c7794,campaign,process,pid 3142
+2026-12-04T00:29:56,420c4a07b4814ef1a7946c14956c7794,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T00:29:57,420c4a07b4814ef1a7946c14956c7794,10,booted-for,phi4-mini:3.8b-q4_K_M
+2026-12-04T00:30:03,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R5,start,attempt 1
+2026-12-04T00:34:23,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R5,end:retry:no-run,
+2026-12-04T00:35:13,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R5,start,attempt 2
+2026-12-04T00:39:23,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R5,end:deferred:no-run,
+2026-12-04T00:40:11,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R3,start,attempt 1
+2026-12-04T00:44:27,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R3,end:retry:no-run,
+2026-12-04T00:45:01,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R3,start,attempt 2
+2026-12-04T00:49:17,420c4a07b4814ef1a7946c14956c7794,10_phi4-mini-3.8b-q4_K_M/R3,end:deferred:no-run,
+2026-12-04T00:49:52,420c4a07b4814ef1a7946c14956c7794,11,reboot-for,clean state before tev1:0.8b-bf16
+2026-12-04T00:53:34,dc5d0b7dee104312876e2d48da70eb3a,campaign,process,pid 2973
+2026-12-04T00:53:37,dc5d0b7dee104312876e2d48da70eb3a,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T00:53:38,dc5d0b7dee104312876e2d48da70eb3a,11,booted-for,tev1:0.8b-bf16
+2026-12-04T00:53:38,dc5d0b7dee104312876e2d48da70eb3a,11_tev1-0.8b-bf16/prepare,start,
+2026-12-04T00:56:05,dc5d0b7dee104312876e2d48da70eb3a,11_tev1-0.8b-bf16/prepare,end:done,
+2026-12-04T00:56:08,dc5d0b7dee104312876e2d48da70eb3a,11_tev1-0.8b-bf16/anchor,start,attempt 1
+2026-12-04T01:00:19,dc5d0b7dee104312876e2d48da70eb3a,11_tev1-0.8b-bf16/anchor,end:retry:no-run,
+2026-12-04T01:01:05,dc5d0b7dee104312876e2d48da70eb3a,11_tev1-0.8b-bf16/anchor,start,attempt 2
+2026-12-04T01:05:16,dc5d0b7dee104312876e2d48da70eb3a,11_tev1-0.8b-bf16/anchor,end:deferred:no-run,
+2026-12-04T01:06:05,dc5d0b7dee104312876e2d48da70eb3a,12,reboot-for,clean state before d1-omni:600m-bf16
+2026-12-04T01:09:45,7be03b1fde42469db06071422ad27f43,campaign,process,pid 3008
+2026-12-04T01:09:48,7be03b1fde42469db06071422ad27f43,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T01:09:49,7be03b1fde42469db06071422ad27f43,12,booted-for,d1-omni:600m-bf16
+2026-12-04T01:09:49,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/prepare,start,
+2026-12-04T01:11:45,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/prepare,end:done,
+2026-12-04T01:11:48,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/R2,start,attempt 1
+2026-12-04T01:15:59,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/R2,end:retry:no-run,
+2026-12-04T01:16:46,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/R2,start,attempt 2
+2026-12-04T01:20:57,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/R2,end:deferred:no-run,
+2026-12-04T01:21:44,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/R1,start,attempt 1
+2026-12-04T01:25:55,7be03b1fde42469db06071422ad27f43,12_d1-omni-600m-bf16/R1,end:retry:no-run,
+2026-12-04T01:26:39,7be03b1fde42469db06071422ad27f43,12,reboot-for,stack not starting
+2026-12-04T01:30:23,f6b68d370ed04375b6068b7de4f9916c,campaign,process,pid 2995
+2026-12-04T01:30:27,f6b68d370ed04375b6068b7de4f9916c,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T01:30:28,f6b68d370ed04375b6068b7de4f9916c,12,booted-for,d1-omni:600m-bf16
+2026-12-04T01:30:33,f6b68d370ed04375b6068b7de4f9916c,12_d1-omni-600m-bf16/R1,start,attempt 2
+2026-12-04T01:34:44,f6b68d370ed04375b6068b7de4f9916c,12_d1-omni-600m-bf16/R1,end:deferred:no-run,
+2026-12-04T01:35:32,f6b68d370ed04375b6068b7de4f9916c,12_d1-omni-600m-bf16/R4,start,attempt 1
+2026-12-04T01:39:43,f6b68d370ed04375b6068b7de4f9916c,12_d1-omni-600m-bf16/R4,end:retry:no-run,
+2026-12-04T01:40:31,f6b68d370ed04375b6068b7de4f9916c,12_d1-omni-600m-bf16/R4,start,attempt 2
+2026-12-04T01:44:41,f6b68d370ed04375b6068b7de4f9916c,12_d1-omni-600m-bf16/R4,end:deferred:no-run,
+2026-12-04T01:45:26,f6b68d370ed04375b6068b7de4f9916c,12,reboot-for,stack not starting
+2026-12-04T01:49:07,08f86c38870c4897a8d99f32c22f6489,campaign,process,pid 2945
+2026-12-04T01:49:12,08f86c38870c4897a8d99f32c22f6489,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T01:49:13,08f86c38870c4897a8d99f32c22f6489,12,booted-for,d1-omni:600m-bf16
+2026-12-04T01:49:18,08f86c38870c4897a8d99f32c22f6489,12_d1-omni-600m-bf16/R3,start,attempt 1
+2026-12-04T01:53:35,08f86c38870c4897a8d99f32c22f6489,12_d1-omni-600m-bf16/R3,end:retry:no-run,
+2026-12-04T01:54:09,08f86c38870c4897a8d99f32c22f6489,12_d1-omni-600m-bf16/R3,start,attempt 2
+2026-12-04T01:58:25,08f86c38870c4897a8d99f32c22f6489,12_d1-omni-600m-bf16/R3,end:deferred:no-run,
+2026-12-04T01:59:00,08f86c38870c4897a8d99f32c22f6489,13,reboot-for,clean state before qwen3.5:0.8b-bf16
+2026-12-04T02:02:40,98bf483a57594bc28ba35d5824b97dfa,campaign,process,pid 3023
+2026-12-04T02:02:44,98bf483a57594bc28ba35d5824b97dfa,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T02:02:45,98bf483a57594bc28ba35d5824b97dfa,13,booted-for,qwen3.5:0.8b-bf16
+2026-12-04T02:02:45,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/prepare,start,
+2026-12-04T02:05:30,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/prepare,end:done,
+2026-12-04T02:05:33,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/R2,start,attempt 1
+2026-12-04T02:09:55,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/R2,end:retry:no-run,
+2026-12-04T02:10:43,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/R2,start,attempt 2
+2026-12-04T02:14:54,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/R2,end:deferred:no-run,
+2026-12-04T02:15:41,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/R1,start,attempt 1
+2026-12-04T02:19:52,98bf483a57594bc28ba35d5824b97dfa,13_qwen3.5-0.8b-bf16/R1,end:retry:no-run,
+2026-12-04T02:20:36,98bf483a57594bc28ba35d5824b97dfa,13,reboot-for,stack not starting
+2026-12-04T02:24:18,0910d17e7b054b11bf52b7ca58ae0855,campaign,process,pid 2982
+2026-12-04T02:24:21,0910d17e7b054b11bf52b7ca58ae0855,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T02:24:22,0910d17e7b054b11bf52b7ca58ae0855,13,booted-for,qwen3.5:0.8b-bf16
+2026-12-04T02:24:27,0910d17e7b054b11bf52b7ca58ae0855,13_qwen3.5-0.8b-bf16/R1,start,attempt 2
+2026-12-04T02:28:38,0910d17e7b054b11bf52b7ca58ae0855,13_qwen3.5-0.8b-bf16/R1,end:deferred:no-run,
+2026-12-04T02:29:28,0910d17e7b054b11bf52b7ca58ae0855,13_qwen3.5-0.8b-bf16/R4,start,attempt 1
+2026-12-04T02:33:39,0910d17e7b054b11bf52b7ca58ae0855,13_qwen3.5-0.8b-bf16/R4,end:retry:no-run,
+2026-12-04T02:34:26,0910d17e7b054b11bf52b7ca58ae0855,13_qwen3.5-0.8b-bf16/R4,start,attempt 2
+2026-12-04T02:38:37,0910d17e7b054b11bf52b7ca58ae0855,13_qwen3.5-0.8b-bf16/R4,end:deferred:no-run,
+2026-12-04T02:39:22,0910d17e7b054b11bf52b7ca58ae0855,13,reboot-for,stack not starting
+2026-12-04T02:43:03,a9ebc8ac109a4153b1d1023755261aca,campaign,process,pid 3013
+2026-12-04T02:43:05,a9ebc8ac109a4153b1d1023755261aca,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T02:43:06,a9ebc8ac109a4153b1d1023755261aca,13,booted-for,qwen3.5:0.8b-bf16
+2026-12-04T02:43:12,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R5,start,attempt 1
+2026-12-04T02:47:22,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R5,end:retry:no-run,
+2026-12-04T02:48:11,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R5,start,attempt 2
+2026-12-04T02:52:22,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R5,end:deferred:no-run,
+2026-12-04T02:53:13,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R3,start,attempt 1
+2026-12-04T02:57:30,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R3,end:retry:no-run,
+2026-12-04T02:58:06,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R3,start,attempt 2
+2026-12-04T03:02:22,a9ebc8ac109a4153b1d1023755261aca,13_qwen3.5-0.8b-bf16/R3,end:deferred:no-run,
+2026-12-04T03:02:56,a9ebc8ac109a4153b1d1023755261aca,14,reboot-for,clean state before d1:3b
+2026-12-04T03:06:36,ba34a2969ec948b28c76164f5600a57b,campaign,process,pid 2971
+2026-12-04T03:06:39,ba34a2969ec948b28c76164f5600a57b,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T03:06:40,ba34a2969ec948b28c76164f5600a57b,14,booted-for,d1:3b
+2026-12-04T03:06:40,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/prepare,start,
+2026-12-04T03:12:21,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/prepare,end:done,
+2026-12-04T03:12:26,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/R2,start,attempt 1
+2026-12-04T03:16:47,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/R2,end:retry:no-run,
+2026-12-04T03:17:34,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/R2,start,attempt 2
+2026-12-04T03:21:44,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/R2,end:deferred:no-run,
+2026-12-04T03:22:32,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/R1,start,attempt 1
+2026-12-04T03:26:43,ba34a2969ec948b28c76164f5600a57b,14_d1-3b/R1,end:retry:no-run,
+2026-12-04T03:27:27,ba34a2969ec948b28c76164f5600a57b,14,reboot-for,stack not starting
+2026-12-04T03:31:07,1669d03253604a85a1d2ad2e67093cb5,campaign,process,pid 3010
+2026-12-04T03:31:10,1669d03253604a85a1d2ad2e67093cb5,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T03:31:11,1669d03253604a85a1d2ad2e67093cb5,14,booted-for,d1:3b
+2026-12-04T03:31:17,1669d03253604a85a1d2ad2e67093cb5,14_d1-3b/R1,start,attempt 2
+2026-12-04T03:35:27,1669d03253604a85a1d2ad2e67093cb5,14_d1-3b/R1,end:deferred:no-run,
+2026-12-04T03:36:16,1669d03253604a85a1d2ad2e67093cb5,14_d1-3b/R4,start,attempt 1
+2026-12-04T03:40:27,1669d03253604a85a1d2ad2e67093cb5,14_d1-3b/R4,end:retry:no-run,
+2026-12-04T03:41:15,1669d03253604a85a1d2ad2e67093cb5,14_d1-3b/R4,start,attempt 2
+2026-12-04T03:45:25,1669d03253604a85a1d2ad2e67093cb5,14_d1-3b/R4,end:deferred:no-run,
+2026-12-04T03:46:10,1669d03253604a85a1d2ad2e67093cb5,14,reboot-for,stack not starting
+2026-12-04T03:49:52,ebae6d475c5f4fb3bd8ee8d6dfb9670e,campaign,process,pid 3023
+2026-12-04T03:49:54,ebae6d475c5f4fb3bd8ee8d6dfb9670e,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T03:49:55,ebae6d475c5f4fb3bd8ee8d6dfb9670e,14,booted-for,d1:3b
+2026-12-04T03:50:00,ebae6d475c5f4fb3bd8ee8d6dfb9670e,14_d1-3b/R3,start,attempt 1
+2026-12-04T03:54:18,ebae6d475c5f4fb3bd8ee8d6dfb9670e,14_d1-3b/R3,end:retry:no-run,
+2026-12-04T03:54:52,ebae6d475c5f4fb3bd8ee8d6dfb9670e,14_d1-3b/R3,start,attempt 2
+2026-12-04T03:59:08,ebae6d475c5f4fb3bd8ee8d6dfb9670e,14_d1-3b/R3,end:deferred:no-run,
+2026-12-04T03:59:42,ebae6d475c5f4fb3bd8ee8d6dfb9670e,15,reboot-for,clean state before nemotron-3-nano:4b-q4_K_M
+2026-12-04T04:03:24,9bc698f941ac4b5eb2eaf6da6e39da2d,campaign,process,pid 2905
+2026-12-04T04:03:27,9bc698f941ac4b5eb2eaf6da6e39da2d,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T04:03:28,9bc698f941ac4b5eb2eaf6da6e39da2d,15,booted-for,nemotron-3-nano:4b-q4_K_M
+2026-12-04T04:03:28,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/prepare,start,
+2026-12-04T04:07:51,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/prepare,end:done,
+2026-12-04T04:07:54,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/R2,start,attempt 1
+2026-12-04T04:12:05,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/R2,end:retry:no-run,
+2026-12-04T04:12:54,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/R2,start,attempt 2
+2026-12-04T04:17:04,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/R2,end:deferred:no-run,
+2026-12-04T04:17:58,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/R1,start,attempt 1
+2026-12-04T04:22:08,9bc698f941ac4b5eb2eaf6da6e39da2d,15_nemotron-3-nano-4b-q4_K_M/R1,end:retry:no-run,
+2026-12-04T04:22:53,9bc698f941ac4b5eb2eaf6da6e39da2d,15,reboot-for,stack not starting
+2026-12-04T04:26:32,6a5778a266a047b5b1f77818f4a91dc6,campaign,process,pid 3027
+2026-12-04T04:26:34,6a5778a266a047b5b1f77818f4a91dc6,02,booted-for,lfm3:1.7b-bf16
+2026-12-04T04:26:35,6a5778a266a047b5b1f77818f4a91dc6,15,booted-for,nemotron-3-nano:4b-q4_K_M
+2026-12-04T04:26:40,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R1,start,attempt 2
+2026-12-04T04:30:51,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R1,end:deferred:no-run,
+2026-12-04T04:31:40,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R4,start,attempt 1
+2026-12-04T04:35:50,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R4,end:retry:no-run,
+2026-12-04T04:36:40,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R4,start,attempt 2
+2026-12-04T04:40:50,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R4,end:deferred:no-run,
+2026-12-04T04:41:37,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R5,start,attempt 1
+2026-12-04T04:45:48,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R5,end:retry:no-run,
+2026-12-04T04:46:36,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R5,start,attempt 2
+2026-12-04T04:50:46,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R5,end:deferred:no-run,
+2026-12-04T04:51:34,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R3,start,attempt 1
+2026-12-04T04:55:51,6a5778a266a047b5b1f77818f4a91dc6,15_nemotron-3-nano-4b-q4_K_M/R3,end:retry:no-run,
+2026-12-04T04:56:21,6a5778a266a047b5b1f77818f4a91dc6,campaign,stopped,lo stack (ZED) non parte: 6 blocchi di fila
+2026-12-09T08:56:49,a551ec6c66a2422b9d16759b598249ab,campaign,manual-start,resume
+2026-12-09T08:56:50,a551ec6c66a2422b9d16759b598249ab,campaign,process,pid 3598
+2026-12-09T08:56:51,a551ec6c66a2422b9d16759b598249ab,02,reboot-for,clean state before lfm3:1.7b-bf16
+2026-12-09T09:00:40,90639f2c09864335905ca9ed9b1689a1,campaign,process,pid 2777
+2026-12-09T09:00:47,90639f2c09864335905ca9ed9b1689a1,02,booted-for,lfm3:1.7b-bf16
+2026-12-09T09:00:48,90639f2c09864335905ca9ed9b1689a1,15,booted-for,nemotron-3-nano:4b-q4_K_M
+2026-12-09T09:00:54,90639f2c09864335905ca9ed9b1689a1,15_nemotron-3-nano-4b-q4_K_M/R3,start,attempt 2
+2026-12-09T10:37:11,90639f2c09864335905ca9ed9b1689a1,15_nemotron-3-nano-4b-q4_K_M/R3,end:zed,zed lost twice
+2026-12-09T10:37:16,90639f2c09864335905ca9ed9b1689a1,16,reboot-for,clean state before tev1:0.8b-bf16
+2026-12-09T10:41:03,58eb5fd16933494199f7a6c296e970da,campaign,process,pid 2928
+2026-12-09T10:41:04,58eb5fd16933494199f7a6c296e970da,02,booted-for,lfm3:1.7b-bf16
+2026-12-09T10:41:06,58eb5fd16933494199f7a6c296e970da,16,booted-for,tev1:0.8b-bf16
+2026-12-09T10:41:06,58eb5fd16933494199f7a6c296e970da,16_tev1-0.8b-bf16/prepare,start,
+2026-12-09T10:44:01,58eb5fd16933494199f7a6c296e970da,16_tev1-0.8b-bf16/prepare,end:done,
+2026-12-09T10:44:04,58eb5fd16933494199f7a6c296e970da,16_tev1-0.8b-bf16/anchor,start,attempt 1
+2026-12-09T10:57:38,58eb5fd16933494199f7a6c296e970da,16_tev1-0.8b-bf16/anchor,end:done,fail_share=0.0
+2026-12-09T10:57:41,58eb5fd16933494199f7a6c296e970da,17,reboot-for,clean state before tev1:0.8b-bf16
+2026-12-09T11:01:17,3b21e01ad666411a8b9b26680fb370d8,campaign,process,pid 3113
+2026-12-09T11:01:19,3b21e01ad666411a8b9b26680fb370d8,02,booted-for,lfm3:1.7b-bf16
+2026-12-09T11:01:20,3b21e01ad666411a8b9b26680fb370d8,17,booted-for,tev1:0.8b-bf16
+2026-12-09T11:01:20,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/prepare,start,
+2026-12-09T11:01:21,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/prepare,end:done,
+2026-12-09T11:01:25,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R2,start,attempt 1
+2026-12-09T11:20:07,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R2,end:done,fail_share=0.0
+2026-12-09T11:20:11,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R1,start,attempt 1
+2026-12-09T11:42:08,3b21e01ad666411a8b9b26680fb370d8,campaign,manual-start,resume
+2026-12-09T11:42:08,3b21e01ad666411a8b9b26680fb370d8,campaign,process,pid 53434
+2026-12-09T11:42:14,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R1,start,attempt 2
+2026-12-09T11:58:06,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R1,end:done,fail_share=0.0
+2026-12-09T11:58:09,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R4,start,attempt 1
+2026-12-09T12:17:01,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R4,end:done,fail_share=0.0
+2026-12-09T12:17:05,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R3,start,attempt 1
+2026-12-09T12:35:03,3b21e01ad666411a8b9b26680fb370d8,17_tev1-0.8b-bf16/R3,end:done,fail_share=0.0
+2026-12-09T12:35:07,3b21e01ad666411a8b9b26680fb370d8,18,reboot-for,clean state before kev-b2048-c8k:0.8b-bf16
+2026-12-09T12:40:08,6d78b90693f74bd58de2783ddf402bef,campaign,process,pid 3513
+2026-12-09T12:40:09,6d78b90693f74bd58de2783ddf402bef,02,booted-for,lfm3:1.7b-bf16
+2026-12-09T12:40:10,6d78b90693f74bd58de2783ddf402bef,18,booted-for,kev-b2048-c8k:0.8b-bf16
+2026-12-09T12:40:10,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/prepare,start,
+2026-12-09T12:42:45,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/prepare,end:done,
+2026-12-09T12:42:48,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R2,start,attempt 1
+2026-12-09T13:04:53,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R2,end:breaker,fail_share=1.0
+2026-12-09T13:04:57,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R1,start,attempt 1
+2026-12-09T13:12:38,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R1,end:breaker,fail_share=1.0
+2026-12-09T13:12:42,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R4,start,attempt 1
+2026-12-09T13:20:03,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R4,end:breaker,fail_share=1.0
+2026-12-09T13:20:06,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R3,start,attempt 1
+2026-12-09T14:35:51,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R3,end:retry:zed,
+2026-12-09T14:35:58,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R3,start,attempt 2
+2026-12-09T14:46:02,6d78b90693f74bd58de2783ddf402bef,18_kev-b2048-c8k-0.8b-bf16/R3,end:zed,zed lost twice
+2026-12-09T14:46:09,6d78b90693f74bd58de2783ddf402bef,19,reboot-for,clean state before qwen3.5:2b-q8_0
+2026-12-09T14:50:01,ae8738516efe4b30b336ba9f2a3fab4f,campaign,process,pid 3242
+2026-12-09T14:50:05,ae8738516efe4b30b336ba9f2a3fab4f,02,booted-for,lfm3:1.7b-bf16
+2026-12-09T14:50:06,ae8738516efe4b30b336ba9f2a3fab4f,19,booted-for,qwen3.5:2b-q8_0
+2026-12-09T14:50:06,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/prepare,start,
+2026-12-09T14:54:43,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/prepare,end:done,
+2026-12-09T14:54:48,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R2,start,attempt 1
+2026-12-09T15:13:40,ae8738516efe4b30b336ba9f2a3fab4f,campaign,manual-start,resume
+2026-12-09T15:13:40,ae8738516efe4b30b336ba9f2a3fab4f,campaign,process,pid 7407
+2026-12-09T15:13:51,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R2,start,attempt 2
+2026-12-09T16:14:58,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R2,end:done,fail_share=0.1333
+2026-12-09T16:15:04,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R1,start,attempt 1
+2026-12-09T17:09:00,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R1,end:done,fail_share=0.1458
+2026-12-09T17:09:06,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R4,start,attempt 1
+2026-12-09T19:07:48,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R4,end:done,fail_share=0.175
+2026-12-09T19:07:55,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R5,start,attempt 1
+2026-12-09T19:50:20,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R5,end:done,fail_share=0.1125
+2026-12-09T19:50:27,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R3,start,attempt 1
+2026-12-09T21:04:35,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R3,end:retry:zed,
+2026-12-09T21:04:39,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R3,start,attempt 2
+2026-12-09T22:22:35,ae8738516efe4b30b336ba9f2a3fab4f,19_qwen3.5-2b-q8_0/R3,end:zed,zed lost twice
+2026-12-09T22:22:43,ae8738516efe4b30b336ba9f2a3fab4f,20,reboot-for,clean state before d3:2b-q8_0
+2026-12-09T22:27:50,6ffec70682ac423394cc15d9730cf3ef,campaign,process,pid 3199
+2026-12-09T22:27:51,6ffec70682ac423394cc15d9730cf3ef,02,booted-for,lfm3:1.7b-bf16
+2026-12-09T22:27:53,6ffec70682ac423394cc15d9730cf3ef,20,booted-for,d3:2b-q8_0
+2026-12-09T22:27:53,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/prepare,start,
+2026-12-09T22:33:49,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/prepare,end:done,
+2026-12-09T22:33:51,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R2,start,attempt 1
+2026-12-09T23:06:06,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R2,end:done,fail_share=0.02
+2026-12-09T23:06:13,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R1,start,attempt 1
+2026-12-09T23:24:56,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R1,end:done,fail_share=0.0
+2026-12-09T23:25:04,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R4,start,attempt 1
+2026-12-09T23:47:17,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R4,end:done,fail_share=0.0
+2026-12-09T23:47:22,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R3,start,attempt 1
+2026-12-10T00:05:30,6ffec70682ac423394cc15d9730cf3ef,20_d3-2b-q8_0/R3,end:done,fail_share=0.0
+2026-12-10T00:05:35,6ffec70682ac423394cc15d9730cf3ef,21,reboot-for,clean state before tev1:0.8b-bf16
+2026-12-10T00:09:22,fd5c1455f113466896963e3ba6749e44,campaign,process,pid 3051
+2026-12-10T00:09:24,fd5c1455f113466896963e3ba6749e44,02,booted-for,lfm3:1.7b-bf16
+2026-12-10T00:09:26,fd5c1455f113466896963e3ba6749e44,21,booted-for,tev1:0.8b-bf16
+2026-12-10T00:09:26,fd5c1455f113466896963e3ba6749e44,21_tev1-0.8b-bf16/prepare,start,
+2026-12-10T00:12:27,fd5c1455f113466896963e3ba6749e44,21_tev1-0.8b-bf16/prepare,end:done,
+2026-12-10T00:12:30,fd5c1455f113466896963e3ba6749e44,21_tev1-0.8b-bf16/anchor,start,attempt 1
+2026-12-10T00:29:14,fd5c1455f113466896963e3ba6749e44,21_tev1-0.8b-bf16/anchor,end:done,fail_share=0.0
+2026-12-10T00:29:19,fd5c1455f113466896963e3ba6749e44,campaign,pass2,final round: steps skipped for external reasons
+2026-12-10T00:29:19,fd5c1455f113466896963e3ba6749e44,02_lfm3-1.7b-bf16/prepare,start,
+2026-12-10T01:02:26,fd5c1455f113466896963e3ba6749e44,02_lfm3-1.7b-bf16/prepare,end:failed:download,
+2026-12-10T01:02:27,fd5c1455f113466896963e3ba6749e44,07,note,too many reboots for this item: it goes on without a clean boot
+2026-12-10T01:02:27,fd5c1455f113466896963e3ba6749e44,07,booted-for,no reboot (limit)
+2026-12-10T01:05:53,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/prepare,note,prepared again: done
+2026-12-10T01:05:53,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R2,retried-in-pass2,yes
+2026-12-10T01:05:56,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R2,start,attempt 3
+2026-12-10T01:58:52,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R2,end:done,fail_share=0.1133
+2026-12-10T01:58:52,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R1,retried-in-pass2,yes
+2026-12-10T01:58:55,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R1,start,attempt 3
+2026-12-10T02:45:20,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R1,end:done,fail_share=0.1458
+2026-12-10T02:45:21,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R4,retried-in-pass2,yes
+2026-12-10T02:45:27,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R4,start,attempt 3
+2026-12-10T04:13:26,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R4,end:done,fail_share=0.15
+2026-12-10T04:13:26,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R5,retried-in-pass2,yes
+2026-12-10T04:13:34,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R5,start,attempt 3
+2026-12-10T04:47:58,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R5,end:done,fail_share=0.1375
+2026-12-10T04:47:58,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R3,retried-in-pass2,yes
+2026-12-10T04:48:04,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R3,start,attempt 3
+2026-12-10T05:31:46,fd5c1455f113466896963e3ba6749e44,07_granite4-3b/R3,end:done,fail_share=0.125
+2026-12-10T05:31:53,fd5c1455f113466896963e3ba6749e44,08,note,too many reboots for this item: it goes on without a clean boot
+2026-12-10T05:31:53,fd5c1455f113466896963e3ba6749e44,08,booted-for,no reboot (limit)
+2026-12-10T05:37:01,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/prepare,note,prepared again: done
+2026-12-10T05:37:01,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R2,retried-in-pass2,yes
+2026-12-10T05:37:10,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R2,start,attempt 3
+2026-12-10T07:07:23,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R2,end:breaker,fail_share=0.6782
+2026-12-10T07:07:23,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R1,retried-in-pass2,yes
+2026-12-10T07:07:31,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R1,start,attempt 3
+2026-12-10T07:22:23,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R1,end:breaker,fail_share=1.0
+2026-12-10T07:22:23,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R4,retried-in-pass2,yes
+2026-12-10T07:22:31,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R4,start,attempt 3
+2026-12-10T07:41:54,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R4,end:breaker,fail_share=0.8571
+2026-12-10T07:41:54,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R5,retried-in-pass2,yes
+2026-12-10T07:42:02,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R5,start,attempt 3
+2026-12-10T08:03:44,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R5,end:breaker,fail_share=0.8667
+2026-12-10T08:03:44,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R3,retried-in-pass2,yes
+2026-12-10T08:03:53,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R3,start,attempt 3
+2026-12-10T08:22:50,fd5c1455f113466896963e3ba6749e44,08_qwen3.5-4b-q4_K_M/R3,end:breaker,fail_share=1.0
+2026-12-10T08:22:58,fd5c1455f113466896963e3ba6749e44,09,note,too many reboots for this item: it goes on without a clean boot
+2026-12-10T08:22:58,fd5c1455f113466896963e3ba6749e44,09,booted-for,no reboot (limit)
+2026-12-10T08:26:40,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/prepare,note,prepared again: done
+2026-12-10T08:26:40,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R2,retried-in-pass2,yes
+2026-12-10T08:26:44,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R2,start,attempt 3
+2026-12-10T10:03:32,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R2,end:done,fail_share=0.0733
+2026-12-10T10:03:32,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R1,retried-in-pass2,yes
+2026-12-10T10:03:39,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R1,start,attempt 3
+2026-12-10T10:54:13,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R1,end:done,fail_share=0.0347
+2026-12-10T10:54:13,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R4,retried-in-pass2,yes
+2026-12-10T10:54:21,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R4,start,attempt 3
+2026-12-10T12:39:31,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R4,end:done,fail_share=0.0393
+2026-12-10T12:39:31,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R5,retried-in-pass2,yes
+2026-12-10T12:39:38,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R5,start,attempt 3
+2026-12-10T13:35:02,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R5,end:done,fail_share=0.075
+2026-12-10T13:35:02,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R3,retried-in-pass2,yes
+2026-12-10T13:35:11,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R3,start,attempt 3
+2026-12-10T15:36:30,fd5c1455f113466896963e3ba6749e44,09_lfm2.5-thinking-1.2b-bf16/R3,end:done,fail_share=0.05
+2026-12-10T15:36:39,fd5c1455f113466896963e3ba6749e44,10,note,too many reboots for this item: it goes on without a clean boot
+2026-12-10T15:36:39,fd5c1455f113466896963e3ba6749e44,10,booted-for,no reboot (limit)
+2026-12-10T15:40:33,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/prepare,note,prepared again: done
+2026-12-10T15:40:33,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R2,retried-in-pass2,yes
+2026-12-10T15:40:37,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R2,start,attempt 3
+2026-12-10T16:38:14,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R2,end:breaker,fail_share=0.6
+2026-12-10T16:38:15,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R1,retried-in-pass2,yes
+2026-12-10T16:38:17,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R1,start,attempt 3
+2026-12-10T17:11:11,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R1,end:breaker,fail_share=0.4815
+2026-12-10T17:11:11,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R4,retried-in-pass2,yes
+2026-12-10T17:11:18,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R4,start,attempt 3
+2026-12-10T17:39:01,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R4,end:breaker,fail_share=0.5526
+2026-12-10T17:39:01,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R5,retried-in-pass2,yes
+2026-12-10T17:39:08,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R5,start,attempt 3
+2026-12-10T18:08:21,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R5,end:breaker,fail_share=0.5641
+2026-12-10T18:08:21,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R3,retried-in-pass2,yes
+2026-12-10T18:08:27,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R3,start,attempt 3
+2026-12-10T18:18:00,fd5c1455f113466896963e3ba6749e44,10_phi4-mini-3.8b-q4_K_M/R3,end:breaker,fail_share=1.0
+2026-12-10T18:18:07,fd5c1455f113466896963e3ba6749e44,11,reboot-for,clean state before tev1:0.8b-bf16
+2026-12-10T18:21:56,046803c7e3e649db87d25d11447eba84,campaign,process,pid 3147
+2026-12-10T18:21:58,046803c7e3e649db87d25d11447eba84,02,booted-for,lfm3:1.7b-bf16
+2026-12-10T18:21:59,046803c7e3e649db87d25d11447eba84,11,booted-for,tev1:0.8b-bf16
+2026-12-10T18:24:25,046803c7e3e649db87d25d11447eba84,11_tev1-0.8b-bf16/prepare,note,prepared again: done
+2026-12-10T18:24:25,046803c7e3e649db87d25d11447eba84,11_tev1-0.8b-bf16/anchor,retried-in-pass2,yes
+2026-12-10T18:24:27,046803c7e3e649db87d25d11447eba84,11_tev1-0.8b-bf16/anchor,start,attempt 3
+2026-12-10T18:40:50,046803c7e3e649db87d25d11447eba84,11_tev1-0.8b-bf16/anchor,end:done,fail_share=0.0
+2026-12-10T18:40:55,046803c7e3e649db87d25d11447eba84,12,note,too many reboots for this item: it goes on without a clean boot
+2026-12-10T18:40:55,046803c7e3e649db87d25d11447eba84,12,booted-for,no reboot (limit)
+2026-12-10T18:42:51,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/prepare,note,prepared again: done
+2026-12-10T18:42:51,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R2,retried-in-pass2,yes
+2026-12-10T18:42:54,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R2,start,attempt 3
+2026-12-10T18:57:37,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R2,end:failed:incomplete,
+2026-12-10T18:57:37,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R1,retried-in-pass2,yes
+2026-12-10T18:57:48,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R1,start,attempt 3
+2026-12-10T19:02:49,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R1,end:breaker,fail_share=1.0
+2026-12-10T19:02:49,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R4,retried-in-pass2,yes
+2026-12-10T19:02:53,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R4,start,attempt 3
+2026-12-10T19:07:54,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R4,end:breaker,fail_share=1.0
+2026-12-10T19:07:54,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R3,retried-in-pass2,yes
+2026-12-10T19:08:00,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R3,start,attempt 3
+2026-12-10T19:13:40,046803c7e3e649db87d25d11447eba84,12_d1-omni-600m-bf16/R3,end:zed,zed lost twice
+2026-12-10T19:13:47,046803c7e3e649db87d25d11447eba84,13,note,too many reboots for this item: it goes on without a clean boot
+2026-12-10T19:13:47,046803c7e3e649db87d25d11447eba84,13,booted-for,no reboot (limit)
+2026-12-10T19:16:36,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/prepare,note,prepared again: done
+2026-12-10T19:16:36,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R2,retried-in-pass2,yes
+2026-12-10T19:16:45,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R2,start,attempt 3
+2026-12-10T20:09:12,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R2,end:done,fail_share=0.0533
+2026-12-10T20:09:12,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R1,retried-in-pass2,yes
+2026-12-10T20:09:15,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R1,start,attempt 3
+2026-12-10T20:48:50,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R1,end:done,fail_share=0.0556
+2026-12-10T20:48:50,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R4,retried-in-pass2,yes
+2026-12-10T20:48:56,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R4,start,attempt 3
+2026-12-10T22:36:07,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R4,end:done,fail_share=0.0536
+2026-12-10T22:36:07,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R5,retried-in-pass2,yes
+2026-12-10T22:36:12,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R5,start,attempt 3
+2026-12-10T23:06:46,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R5,end:done,fail_share=0.05
+2026-12-10T23:06:46,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R3,retried-in-pass2,yes
+2026-12-10T23:06:52,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R3,start,attempt 3
+2026-12-11T00:33:45,046803c7e3e649db87d25d11447eba84,13_qwen3.5-0.8b-bf16/R3,end:zed,zed lost twice
+2026-12-11T00:33:54,046803c7e3e649db87d25d11447eba84,14,note,too many reboots for this item: it goes on without a clean boot
+2026-12-11T00:33:54,046803c7e3e649db87d25d11447eba84,14,booted-for,no reboot (limit)
+2026-12-11T00:39:44,046803c7e3e649db87d25d11447eba84,14_d1-3b/prepare,note,prepared again: done
+2026-12-11T00:39:44,046803c7e3e649db87d25d11447eba84,14_d1-3b/R2,retried-in-pass2,yes
+2026-12-11T00:39:48,046803c7e3e649db87d25d11447eba84,14_d1-3b/R2,start,attempt 3
+2026-12-11T01:03:52,046803c7e3e649db87d25d11447eba84,14_d1-3b/R2,end:done,fail_share=0.0
+2026-12-11T01:03:52,046803c7e3e649db87d25d11447eba84,14_d1-3b/R1,retried-in-pass2,yes
+2026-12-11T01:03:58,046803c7e3e649db87d25d11447eba84,14_d1-3b/R1,start,attempt 3
+2026-12-11T01:22:40,046803c7e3e649db87d25d11447eba84,14_d1-3b/R1,end:done,fail_share=0.0
+2026-12-11T01:22:40,046803c7e3e649db87d25d11447eba84,14_d1-3b/R4,retried-in-pass2,yes
+2026-12-11T01:22:46,046803c7e3e649db87d25d11447eba84,14_d1-3b/R4,start,attempt 3
+2026-12-11T01:46:39,046803c7e3e649db87d25d11447eba84,14_d1-3b/R4,end:done,fail_share=0.0
+2026-12-11T01:46:39,046803c7e3e649db87d25d11447eba84,14_d1-3b/R3,retried-in-pass2,yes
+2026-12-11T01:46:43,046803c7e3e649db87d25d11447eba84,14_d1-3b/R3,start,attempt 3
+2026-12-11T02:07:51,046803c7e3e649db87d25d11447eba84,14_d1-3b/R3,end:done,fail_share=0.0
+2026-12-11T02:07:56,046803c7e3e649db87d25d11447eba84,15,reboot-for,clean state before nemotron-3-nano:4b-q4_K_M
+2026-12-11T02:11:48,2067ee8a90944c2392aadff7c8e5f7ad,campaign,process,pid 3183
+2026-12-11T02:11:50,2067ee8a90944c2392aadff7c8e5f7ad,02,booted-for,lfm3:1.7b-bf16
+2026-12-11T02:11:51,2067ee8a90944c2392aadff7c8e5f7ad,15,booted-for,nemotron-3-nano:4b-q4_K_M
+2026-12-11T02:16:10,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/prepare,note,prepared again: done
+2026-12-11T02:16:10,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R2,retried-in-pass2,yes
+2026-12-11T02:16:13,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R2,start,attempt 3
+2026-12-11T04:01:40,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R2,end:done,fail_share=0.2933
+2026-12-11T04:01:40,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R1,retried-in-pass2,yes
+2026-12-11T04:01:45,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R1,start,attempt 3
+2026-12-11T05:12:13,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R1,end:breaker,fail_share=0.3793
+2026-12-11T05:12:13,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R4,retried-in-pass2,yes
+2026-12-11T05:12:19,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R4,start,attempt 3
+2026-12-11T06:03:54,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R4,end:breaker,fail_share=0.4308
+2026-12-11T06:03:54,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R5,retried-in-pass2,yes
+2026-12-11T06:04:02,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R5,start,attempt 3
+2026-12-11T07:00:27,2067ee8a90944c2392aadff7c8e5f7ad,15_nemotron-3-nano-4b-q4_K_M/R5,end:done,fail_share=0.425
+2026-12-11T07:00:54,2067ee8a90944c2392aadff7c8e5f7ad,campaign,finished,

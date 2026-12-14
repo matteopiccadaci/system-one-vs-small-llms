@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_name__sweep__names,done,0,2026-12-10T10:55:00,2026-12-10T12:39:03,/home/husarion/benchmarks/campagnaR/dati/09_lfm2.5-thinking-1.2b-bf16/R4_a3/tag-t1b_name__sweep__names/20261210-105505_llm_lfm2.5-thinking-1.2b-bf16

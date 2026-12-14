@@ -1,0 +1,59 @@
+== 2026-12-09 14:50:06 boot ae8738516efe4b30b336ba9f2a3fab4f uptime 82 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         593        5927           1        1096        6930
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2216 91948 dockerd
+   1763 48540 tailscaled
+   3261 46936 python3
+   1773 43436 containerd
+   1670 42684 snapd
+   2623 40700 caddy
+   3183 39540 python3
+   2832 39512 python3
+   2281 35948 ollama
+   2283 29292 ros2
+   3349 27020 foxglove_bridge
+cpu-thermal 54843
+gpu-thermal 55156
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 54750
+soc1-thermal 54968
+soc2-thermal 52843
+tj-thermal 55281
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-09 15:13:44 boot ae8738516efe4b30b336ba9f2a3fab4f uptime 1499 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617        5302        1261           2        1053        2211
+Swap:            255           3         252
+    PID   RSS COMMAND
+   6275 1243252 llama-server
+   4406 54364 python3
+   4408 46900 python3
+   4649 42084 python3
+   3261 37756 python3
+   2216 33384 dockerd
+   2283 29248 ros2
+   2832 29088 python3
+   3183 28828 python3
+    522 25676 multipathd
+   3999 25068 ros2_control_no
+cpu-thermal 64375
+gpu-thermal 65343
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 64750
+soc1-thermal 64750
+soc2-thermal 63031
+tj-thermal 65093
+NAME               ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               
+qwen3.5:2b-q8_0    0689d44085e0    2.5 GB    100% GPU     8192       llamacpp    29 minutes from now    

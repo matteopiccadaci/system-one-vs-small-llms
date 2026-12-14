@@ -1,0 +1,4 @@
+label,status,exit_code,started_at,ended_at,run_folder
+simple__sweep,failed,143,2026-12-10T18:43:10,2026-12-10T18:47:02,/home/husarion/benchmarks/campagnaR/dati/12_d1-omni-600m-bf16/R2_a3/simple__sweep/20261210-184315_s1_d1-omni-600m-bf16
+medium__sweep,done,0,2026-12-10T18:47:02,2026-12-10T18:52:30,/home/husarion/benchmarks/campagnaR/dati/12_d1-omni-600m-bf16/R2_a3/medium__sweep/20261210-184807_s1_d1-omni-600m-bf16
+hard__sweep,done,0,2026-12-10T18:52:30,2026-12-10T18:57:18,/home/husarion/benchmarks/campagnaR/dati/12_d1-omni-600m-bf16/R2_a3/hard__sweep/20261210-185313_s1_d1-omni-600m-bf16

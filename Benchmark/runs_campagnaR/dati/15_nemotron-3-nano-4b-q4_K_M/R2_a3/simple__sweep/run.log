@@ -1,0 +1,92 @@
+# 2026-12-11T02:17:13 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R2_a3/simple__sweep --note batch=R2_a3 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5544 MiB available; 'nemotron-3-nano:4b-q4_K_M' needs about 3377 MiB 
+(file 2706 MiB = 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R2_a3/simp
+le__sweep/20261211-021718_llm_nemotron-3-nano-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] simple       #1    FAIL  get_routes                   18752 ms  Unknown
+tool: get_routes
+[  2/50] simple       #1   [L1:6] PASS  get_topics                    5356 ms
+[  3/50] simple       #1   [L3:18] FAIL  -                            10597 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  4/50] simple       #1   [L2:10] PASS  get_topics                   44327 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                   14016 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                    7159 ms
+[  7/50] simple       #2   [L1:6] FAIL  -                           300315 ms  
+Chat request timed out: no answer after 300 s (ReadTimeout).
+[  8/50] simple       #2   [L3:18] FAIL  -                            45943 ms  
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+[  9/50] simple       #2    FAIL  -                            19347 ms  Ollama 
+chat HTTP 500: XML syntax error on line 5: element <f
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                    6045 ms
+[ 11/50] simple       #2   [L4:25] FAIL  -                            10633 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                   51180 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    8910 ms
+[ 14/50] simple       #3    PASS  get_topics                   18428 ms
+[ 15/50] simple       #4   [L1:6] FAIL  -                            10500 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                   50259 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                    6551 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                    8364 ms
+[ 19/50] simple       #4    FAIL  -                            10620 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                   42889 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                    5712 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                    8734 ms
+[ 23/50] simple       #5    FAIL  -                            10671 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                   41934 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                    6121 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                    7489 ms
+[ 27/50] simple       #6    FAIL  -                            10572 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 28/50] simple       #7    PASS  get_topics                   55589 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                   13387 ms
+[ 30/50] simple       #6   [L2:10] FAIL  -                            10543 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                   44296 ms
+[ 32/50] simple       #8    PASS  get_topics                   18739 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                    6810 ms
+[ 34/50] simple       #6   [L4:25] FAIL  -                            21815 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                   45087 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                    5137 ms
+[ 37/50] simple       #9    FAIL  get_terms                    20838 ms  Unknown
+tool: get_terms
+[ 38/50] simple       #8   [L2:10] FAIL  -                            10521 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                   51583 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                    8565 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                   14015 ms
+[ 42/50] simple       #9   [L2:10] FAIL  -                            10385 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                   45016 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                   13776 ms
+[ 45/50] simple       #10  [L4:25] FAIL  -                            21040 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                   42524 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                    5381 ms
+[ 48/50] simple       #9   [L3:18] FAIL  -                             6151 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 49/50] simple       #10   PASS  get_topics                   54571 ms
+[ 50/50] simple       #10  [L3:18] FAIL  -                             8604 ms  
+Ollama chat HTTP 500: XML syntax error on line 5: element <f
+all:36       pass 4/10 (40%)  latency mean 23813 ms, median 18752 ms
+L1:6         pass 8/10 (80%)  latency mean 39509 ms, median 6810 ms
+L3:18        pass 6/10 (60%)  latency mean 19518 ms, median 8910 ms
+L2:10        pass 7/10 (70%)  latency mean 22570 ms, median 10543 ms
+L4:25        pass 7/10 (70%)  latency mean 26170 ms, median 21040 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R2_a3/simp
+le__sweep/20261211-021718_llm_nemotron-3-nano-4b-q4_K_M
+[rosbot] Benchmark finished.

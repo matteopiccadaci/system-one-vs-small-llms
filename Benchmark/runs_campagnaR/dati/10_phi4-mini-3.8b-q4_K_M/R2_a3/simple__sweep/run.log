@@ -1,0 +1,66 @@
+# 2026-12-10T15:41:32 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R2_a3/simple__sweep --note batch=R2_a3 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5033 MiB available; 'phi4-mini:3.8b-q4_K_M' needs about 3014 MiB (file 
+2376 MiB = 2.5 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R2_a3/simple__
+sweep/20261210-154137_llm_phi4-mini-3.8b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] simple       #1    FAIL  no_tool                      12034 ms
+[  2/50] simple       #1   [L1:6] FAIL  -                              452 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  3/50] simple       #1   [L3:18] FAIL  no_tool                      46495 ms
+[  4/50] simple       #1   [L2:10] FAIL  no_tool                       4267 ms
+[  5/50] simple       #1   [L4:25] FAIL  no_tool                       7486 ms
+[  6/50] simple       #2   [L2:10] FAIL  -                            11292 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  7/50] simple       #2   [L1:6] FAIL  no_tool                      47153 ms
+[  8/50] simple       #2   [L3:18] FAIL  no_tool                       5856 ms
+[  9/50] simple       #2    FAIL  -                            10470 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 10/50] simple       #3   [L1:6] FAIL  no_tool                      49203 ms
+[ 11/50] simple       #2   [L4:25] FAIL  no_tool                      10436 ms
+[ 12/50] simple       #3   [L4:25] FAIL  -                              434 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/50] simple       #3   [L3:18] FAIL  no_tool                      56125 ms
+[ 14/50] simple       #3    FAIL  -                            10429 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 15/50] simple       #4   [L1:6] FAIL  no_tool                      44738 ms
+[ 16/50] simple       #4   [L4:25] FAIL  -                            10344 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 17/50] simple       #3   [L2:10] FAIL  -                            41280 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 18/50] simple       #4   [L3:18] FAIL  -                            41294 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 19/50] simple       #4    FAIL  -                            41773 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 20/50] simple       #4   [L2:10] FAIL  -                            41225 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 21/50] simple       #5   [L2:10] FAIL  -                            42026 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 22/50] simple       #5   [L3:18] FAIL  -                            41269 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 23/50] simple       #5    FAIL  -                            41195 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 24/50] simple       #5   [L1:6] FAIL  -                            41211 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 25/50] simple       #6   [L1:6] FAIL  -                            41459 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+Stopped early: 10 failed requests in a row (after request 25 of 50). The rows 
+measured are kept; the run counts as complete.
+all:36       pass 0/5 (0%)  latency mean 23180 ms, median 12034 ms
+L1:6         pass 0/6 (0%)  latency mean 37369 ms, median 44738 ms
+L3:18        pass 0/5 (0%)  latency mean 38208 ms, median 41294 ms
+L2:10        pass 0/5 (0%)  latency mean 28018 ms, median 41225 ms
+L4:25        pass 0/4 (0%)  latency mean 7175 ms, median 10344 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R2_a3/simple__
+sweep/20261210-154137_llm_phi4-mini-3.8b-q4_K_M
+[rosbot] Benchmark finished.

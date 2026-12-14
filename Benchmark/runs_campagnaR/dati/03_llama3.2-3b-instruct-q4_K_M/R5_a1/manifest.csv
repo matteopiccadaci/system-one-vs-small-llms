@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_schema__sweep__schemas,done,0,2026-12-03T14:41:06,2026-12-03T15:07:13,/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q4_K_M/R5_a1/tag-t1b_schema__sweep__schemas/20261203-144112_llm_llama3.2-3b-instruct-q4_K_M

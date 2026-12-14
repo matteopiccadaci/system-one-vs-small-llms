@@ -1,0 +1,4 @@
+label,status,exit_code,started_at,ended_at,run_folder
+simple__sweep,done,0,2026-12-03T10:36:17,2026-12-03T11:00:12,/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q6_K/R2_a1/simple__sweep/20261203-103622_llm_llama3.2-3b-instruct-q6_K
+medium__sweep,done,0,2026-12-03T11:00:12,2026-12-03T11:09:15,/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q6_K/R2_a1/medium__sweep/20261203-110021_llm_llama3.2-3b-instruct-q6_K
+hard__sweep,done,0,2026-12-03T11:09:15,2026-12-03T11:18:08,/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q6_K/R2_a1/hard__sweep/20261203-110919_llm_llama3.2-3b-instruct-q6_K

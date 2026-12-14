@@ -1,0 +1,47 @@
+# 2026-12-03T16:46:12 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 2 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/04_tev1-4b-q4_K_M/R1_a1/ext__sweep --note batch=R1_a1 run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4829 MiB available; 'tev1:4b-q4_K_M' needs about 3320 MiB (file 2655 MiB
+= 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/04_tev1-4b-q4_K_M/R1_a1/ext__sweep/2026
+1203-164616_s1_tev1-4b-q4_K_M
+tegrastats: recording
+144 request(s): 4 tool set(s) x 18 query(ies) x 2; at least 12 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: llama-server process has terminated: 
+signal: terminated
+[  1/144] battery_en1  #1   [L3:18] FAIL  -                            47119 ms 
+System One HTTP 500: llama-server process has terminated: si
+[  2/144] goto_person_en #1   [L3:18] FAIL  -                            47227 
+ms  System One HTTP 500: llama-server process has terminated: si
+[  3/144] version_en   #1   [L1:10] FAIL  -                            46661 ms 
+System One HTTP 500: llama-server process has terminated: si
+[  4/144] none_joke    #1   [L1:10] FAIL  -                            46591 ms 
+System One HTTP 500: llama-server process has terminated: si
+[  5/144] battery_en1  #2   [L3:18] FAIL  -                            46440 ms 
+System One HTTP 500: llama-server process has terminated: si
+[  6/144] move_forward_en #1   [L4:25] FAIL  -                            46926 
+ms  System One HTTP 500: llama-server process has terminated: si
+[  7/144] move_forward_en #1    FAIL  -                            47602 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  8/144] battery_en1  #1   [L4:25] FAIL  -                            46580 ms 
+System One HTTP 500: llama-server process has terminated: si
+[  9/144] stop_en2     #1   [L3:18] FAIL  -                            46819 ms 
+System One HTTP 500: llama-server process has terminated: si
+[ 10/144] battery_en2  #1   [L3:18] FAIL  -                            46368 ms 
+System One HTTP 500: llama-server process has terminated: si
+Stopped early: 10 failed requests in a row (after request 10 of 144). The rows 
+measured are kept; the run counts as complete.
+L3:18        pass 0/5 (0%)  latency mean 46795 ms, median 46819 ms
+L1:10        pass 0/2 (0%)  latency mean 46626 ms, median 46661 ms
+L4:25        pass 0/2 (0%)  latency mean 46753 ms, median 46926 ms
+all:36       pass 0/1 (0%)  latency mean 47602 ms, median 47602 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/04_tev1-4b-q4_K_M/R1_a1/ext__sweep/2026
+1203-164616_s1_tev1-4b-q4_K_M
+[rosbot] Benchmark finished.

@@ -1,0 +1,76 @@
+# 2026-12-10T19:17:49 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/13_qwen3.5-0.8b-bf16/R2_a3/simple__sweep --note batch=R2_a3 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4942 MiB available; 'qwen3.5:0.8b-bf16' needs about 2253 MiB (file 1684 
+MiB = 1.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/13_qwen3.5-0.8b-bf16/R2_a3/simple__swee
+p/20261210-191753_llm_qwen3.5-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] simple       #1    PASS  get_topics                    5870 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                    5298 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                    4984 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                    4223 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    5794 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                    5702 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                    4731 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                    4107 ms
+[  9/50] simple       #2    PASS  get_topics                    7927 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                    5508 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    8507 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    5224 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    4887 ms
+[ 14/50] simple       #3    PASS  get_topics                    5264 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                    4408 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                    4774 ms
+[ 17/50] simple       #3   [L2:10] FAIL  -                            10582 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                   32356 ms
+[ 19/50] simple       #4    PASS  get_topics                    8418 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                    4141 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                    3732 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                    5019 ms
+[ 23/50] simple       #5    PASS  get_topics                    6095 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                    4415 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                    5867 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                    3351 ms
+[ 27/50] simple       #6    PASS  get_topics                    6294 ms
+[ 28/50] simple       #7    PASS  get_topics                    7279 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    4796 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                    4264 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                    7478 ms
+[ 32/50] simple       #8    PASS  get_topics                   10706 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                    4076 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    5118 ms
+[ 35/50] simple       #7   [L2:10] FAIL  -                            11253 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                   36754 ms
+[ 37/50] simple       #9    PASS  get_topics                    6308 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                    4440 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                    8710 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                    4912 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    5411 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                    4295 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                    4897 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    6520 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    6522 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                    4730 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                    4588 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                    4669 ms
+[ 49/50] simple       #10   PASS  get_topics                    5994 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                    5211 ms
+all:36       pass 10/10 (100%)  latency mean 7016 ms, median 6308 ms
+L1:6         pass 10/10 (100%)  latency mean 7900 ms, median 4731 ms
+L3:18        pass 10/10 (100%)  latency mean 7852 ms, median 4984 ms
+L2:10        pass 8/10 (80%)  latency mean 5736 ms, median 4440 ms
+L4:25        pass 10/10 (100%)  latency mean 6138 ms, median 5794 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/13_qwen3.5-0.8b-bf16/R2_a3/simple__swee
+p/20261210-191753_llm_qwen3.5-0.8b-bf16
+[rosbot] Benchmark finished.

@@ -1,0 +1,89 @@
+# 2026-12-09T11:02:07 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R2_a1/simple__sweep --note batch=R2_a1 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5590 MiB available; 'tev1:0.8b-bf16' needs about 2034 MiB (file 1486 MiB
+= 1.6 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R2_a1/simple__sweep/2
+0261209-110212_s1_tev1-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+    1/10    0.4 s  about 0.1 min in all
+    2/10    0.3 s
+    3/10    0.3 s
+    4/10    0.3 s
+    5/10    0.3 s
+    6/10    0.2 s
+    7/10    0.2 s
+    8/10    0.2 s
+    9/10    0.2 s
+   10/10    0.2 s
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {'get_topics': 10}, 'identical_choice': True, 'max_probability_diff':
+0.0, 'tool_set': 'L1'}
+[  1/50] simple       #1    PASS  get_topics                    1046 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                     379 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                     601 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                     523 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                     994 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                     479 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                     377 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                     629 ms
+[  9/50] simple       #2    FAIL  get_parameter_details         1245 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                     395 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    1105 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    1070 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                     683 ms
+[ 14/50] simple       #3    PASS  get_topics                    1338 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                     378 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                    1079 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                     483 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                     667 ms
+[ 19/50] simple       #4    PASS  get_topics                    1458 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                     498 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                     537 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                     647 ms
+[ 23/50] simple       #5    PASS  get_topics                    1328 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                     417 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                     413 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                     409 ms
+[ 27/50] simple       #6    FAIL  get_verified_robots_list      1306 ms
+[ 28/50] simple       #7    PASS  get_topics                    1331 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    1020 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                     490 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                     658 ms
+[ 32/50] simple       #8    PASS  get_topics                    1400 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                     403 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    1066 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                     481 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                     388 ms
+[ 37/50] simple       #9    PASS  get_topics                    1319 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                     479 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                    1053 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                     736 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    1072 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                     486 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                     664 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    1034 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    1047 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                     501 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                     385 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                     714 ms
+[ 49/50] simple       #10   PASS  get_topics                    1336 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                     643 ms
+all:36       pass 8/10 (80%)  latency mean 1311 ms, median 1331 ms
+L1:6         pass 10/10 (100%)  latency mean 394 ms, median 395 ms
+L3:18        pass 10/10 (100%)  latency mean 664 ms, median 664 ms
+L2:10        pass 10/10 (100%)  latency mean 496 ms, median 490 ms
+L4:25        pass 10/10 (100%)  latency mean 1054 ms, median 1066 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R2_a1/simple__sweep/2
+0261209-110212_s1_tev1-0.8b-bf16
+[rosbot] Benchmark finished.

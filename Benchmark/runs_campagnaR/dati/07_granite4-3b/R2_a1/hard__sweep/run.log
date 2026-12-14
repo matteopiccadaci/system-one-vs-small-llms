@@ -1,0 +1,25 @@
+# 2026-12-03T20:35:09 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R2_a1/hard__sweep --note batch=R2_a1 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] WARNING: a ZED is present but does not publish detections: stopping it before starting a new one.
+[rosbot] Stopping zed...
+[rosbot] Stopping the ZED processes still running: 4304 4325 4327
+[rosbot] Starting the ZED (camera_model: zed2); right after power-on this can take 1-2 minutes...
+[rosbot] waiting for the pose on /zed/zed_node/pose .........................................................................................................................................
+[rosbot] WARNING: zed is not ready after 240 s.
+[rosbot] WARNING: last lines of /home/husarion/.cache/rosbot/zed.log:
+[component_container_isolated-2] [0m[INFO] [1796330157.179583286] [zed.zed_node]: Please verify the camera connection[0m
+[component_container_isolated-2] [2026-12-03 20:36:02 UTC][ZED][INFO] Logging level INFO
+[component_container_isolated-2] [2026-12-03 20:36:02 UTC][ZED][ERROR] [ZED] sl::Camera::Open has not been called, no Camera instance running.
+[component_container_isolated-2] [2026-12-03 20:36:02 UTC][ZED][ERROR] [ZED] sl::Camera::Open has not been called, no Camera instance running.
+[component_container_isolated-2] [33m[WARN] [1796330166.299764940] [zed.zed_node]: Error opening camera: CAMERA NOT DETECTED[0m
+[component_container_isolated-2] [0m[INFO] [1796330166.299888050] [zed.zed_node]: Please verify the camera connection[0m
+[component_container_isolated-2] [2026-12-03 20:36:06 UTC][ZED][WARNING] CAMERA NOT DETECTED in sl::ERROR_CODE sl::Camera::open(sl::InitParameters)
+[component_container_isolated-2] [2026-12-03 20:36:11 UTC][ZED][INFO] Logging level INFO
+[component_container_isolated-2] [2026-12-03 20:36:11 UTC][ZED][ERROR] [ZED] sl::Camera::Open has not been called, no Camera instance running.
+[component_container_isolated-2] [2026-12-03 20:36:11 UTC][ZED][ERROR] [ZED] sl::Camera::Open has not been called, no Camera instance running.
+[component_container_isolated-2] [33m[WARN] [1796330175.454886381] [zed.zed_node]: Error opening camera: CAMERA NOT DETECTED[0m
+[component_container_isolated-2] [2026-12-03 20:36:15 UTC][ZED][WARNING] CAMERA NOT DETECTED in sl::ERROR_CODE sl::Camera::open(sl::InitParameters)
+[component_container_isolated-2] [0m[INFO] [1796330175.455321984] [zed.zed_node]: Please verify the camera connection[0m
+[component_container_isolated-2] [31m[ERROR] [1796330175.455434821] [zed.zed_node]: Camera detection timeout[0m
+[ERROR] [component_container_isolated-2]: process has died [pid 112271, exit code 1, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_isolated --use_multi_threaded_executor --ros-args --log-level info --ros-args -r __node:=zed_container -r __ns:=/zed'].
+[rosbot] WARNING: camera not detected: check the USB cable and try again.
+[rosbot] Stopping zed...

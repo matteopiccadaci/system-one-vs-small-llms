@@ -1,0 +1,1538 @@
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 22
+Dec 03 11:20:54 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:20:54 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 23 using tegra-xusb
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:20:54 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:20:54 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:22:30 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 11:22:30 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 11:22:31 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 11:22:31 husarion kernel: hid-generic 0003:2B03:F781.0004: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 11:25:23 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 23
+Dec 03 11:25:23 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:25:23 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:25:23 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 24 using tegra-xusb
+Dec 03 11:25:24 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:25:24 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:25:24 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:25:24 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:25:24 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:25:24 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:25:24 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:25:24 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:27:06 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 24
+Dec 03 11:27:06 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:27:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:27:06 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 25 using tegra-xusb
+Dec 03 11:27:06 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:27:07 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:27:07 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:27:07 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:27:07 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:27:07 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:27:07 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:27:07 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 25
+Dec 03 11:33:11 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:33:11 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 26 using tegra-xusb
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:33:11 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:33:11 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 26
+Dec 03 11:40:18 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:40:18 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 27 using tegra-xusb
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:40:18 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:40:18 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:42:16 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 27
+Dec 03 11:42:16 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:42:16 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 28 using tegra-xusb
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:42:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:42:17 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 28
+Dec 03 11:46:11 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:46:11 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 29 using tegra-xusb
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:46:11 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:46:11 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 29
+Dec 03 11:49:37 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:49:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 30 using tegra-xusb
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:49:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:49:37 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:50:05 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 30
+Dec 03 11:50:05 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:50:05 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 31 using tegra-xusb
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:50:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:50:06 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 31
+Dec 03 11:55:08 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:55:08 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 32 using tegra-xusb
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:55:08 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:55:08 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 32
+Dec 03 11:56:46 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:56:46 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 33 using tegra-xusb
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:56:46 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:56:46 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 11:58:42 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 33
+Dec 03 11:58:42 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 11:58:42 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 11:58:42 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 34 using tegra-xusb
+Dec 03 11:58:43 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 11:58:43 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 11:58:43 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 11:58:43 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 11:58:43 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 11:58:43 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 11:58:43 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 11:58:43 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 34
+Dec 03 12:02:15 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:02:15 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 35 using tegra-xusb
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:02:15 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:02:15 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:04:03 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 35
+Dec 03 12:04:03 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:04:03 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:04:03 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 36 using tegra-xusb
+Dec 03 12:04:04 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:04:04 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:04:04 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:04:04 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:04:04 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:04:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:04:04 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:04:04 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:06:15 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 36
+Dec 03 12:06:15 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:06:15 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 37 using tegra-xusb
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:06:16 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:06:16 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 37
+Dec 03 12:07:20 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:07:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 38 using tegra-xusb
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:07:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:07:20 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:15:54 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 38
+Dec 03 12:15:54 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:15:54 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 39 using tegra-xusb
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:15:55 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:15:55 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 39
+Dec 03 12:20:17 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:20:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 40 using tegra-xusb
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:20:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:20:17 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 40
+Dec 03 12:29:50 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:29:50 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 41 using tegra-xusb
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:29:50 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:29:50 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 41
+Dec 03 12:30:00 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:30:00 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 42 using tegra-xusb
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:30:00 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:30:00 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:30:07 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 42
+Dec 03 12:30:07 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:30:07 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 43 using tegra-xusb
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:30:08 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:30:08 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 43
+Dec 03 12:35:51 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:35:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 44 using tegra-xusb
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:35:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:35:51 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:36:30 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 12:36:30 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 12:36:31 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 12:36:31 husarion kernel: hid-generic 0003:2B03:F781.0005: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 44
+Dec 03 12:37:47 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:37:47 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 45 using tegra-xusb
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:37:47 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:37:47 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:41:16 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 45
+Dec 03 12:41:16 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:41:16 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 46 using tegra-xusb
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:41:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:41:17 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:43:59 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 46
+Dec 03 12:43:59 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:43:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:43:59 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 47 using tegra-xusb
+Dec 03 12:44:00 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:44:00 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:44:00 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:44:00 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:44:00 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:44:00 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:44:00 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:44:00 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 47
+Dec 03 12:45:34 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:45:34 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 48 using tegra-xusb
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:45:34 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:45:34 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 48
+Dec 03 12:50:28 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:50:28 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 49 using tegra-xusb
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:50:28 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:50:28 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:51:20 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 49
+Dec 03 12:51:20 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:51:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 50 using tegra-xusb
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:51:21 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:51:21 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 50
+Dec 03 12:57:17 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:57:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 51 using tegra-xusb
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:57:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:57:17 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 51
+Dec 03 12:58:20 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 12:58:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 52 using tegra-xusb
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 12:58:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 12:58:20 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 52
+Dec 03 13:02:40 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:02:40 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 53 using tegra-xusb
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:02:40 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:02:40 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 53
+Dec 03 13:04:49 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:04:49 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 54 using tegra-xusb
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:04:49 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:04:49 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 54
+Dec 03 13:08:22 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:08:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 55 using tegra-xusb
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:08:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:08:22 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:10:06 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 55
+Dec 03 13:10:06 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:10:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:10:06 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 56 using tegra-xusb
+Dec 03 13:10:07 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:10:07 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:10:07 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:10:07 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:10:07 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:10:07 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:10:07 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:10:07 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 56
+Dec 03 13:13:34 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:13:34 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 57 using tegra-xusb
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:13:34 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:13:34 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:24:26 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 57
+Dec 03 13:24:26 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:24:26 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:24:26 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 58 using tegra-xusb
+Dec 03 13:24:27 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:24:27 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:24:27 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:24:27 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:24:27 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:24:27 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:24:27 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:24:27 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:25:03 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 13:25:04 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 13:25:04 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 13:25:04 husarion kernel: hid-generic 0003:2B03:F781.0006: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 13:26:40 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 58
+Dec 03 13:26:40 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:26:40 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 59 using tegra-xusb
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:26:41 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:26:41 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 59
+Dec 03 13:29:57 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:29:57 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 60 using tegra-xusb
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:29:57 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:29:57 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 60
+Dec 03 13:32:16 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:32:16 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 61 using tegra-xusb
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:32:16 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:32:16 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:36:45 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 61
+Dec 03 13:36:46 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:36:46 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 62 using tegra-xusb
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:36:47 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:36:47 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 62
+Dec 03 13:39:49 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:39:49 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 63 using tegra-xusb
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:39:49 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:39:49 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:40:28 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 63
+Dec 03 13:40:28 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:40:28 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:40:28 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 64 using tegra-xusb
+Dec 03 13:40:29 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:40:29 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:40:29 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:40:29 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:40:29 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:40:29 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:40:29 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:40:29 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 64
+Dec 03 13:41:24 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:41:24 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 65 using tegra-xusb
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:41:24 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:41:24 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 65
+Dec 03 13:44:09 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:44:09 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 66 using tegra-xusb
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:44:09 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:44:09 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 66
+Dec 03 13:50:34 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 13:50:34 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 67 using tegra-xusb
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 13:50:34 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 13:50:34 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 67
+Dec 03 14:04:12 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:04:12 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 68 using tegra-xusb
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:04:12 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:04:12 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:09:10 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 68
+Dec 03 14:09:10 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:09:10 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 69 using tegra-xusb
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:09:11 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:09:11 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:14:40 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 69
+Dec 03 14:14:40 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:14:40 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 70 using tegra-xusb
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:14:41 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:14:41 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 70
+Dec 03 14:17:27 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:17:27 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 71 using tegra-xusb
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:17:27 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:17:27 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 71
+Dec 03 14:19:40 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:19:40 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 72 using tegra-xusb
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:19:40 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:19:40 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 72
+Dec 03 14:23:00 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:23:00 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 73 using tegra-xusb
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:23:00 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:23:00 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 73
+Dec 03 14:27:19 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:27:19 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 74 using tegra-xusb
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:27:19 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:27:19 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 74
+Dec 03 14:30:20 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:30:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 75 using tegra-xusb
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:30:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:30:20 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:36:22 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 75
+Dec 03 14:36:22 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 14:36:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 14:36:22 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 76 using tegra-xusb
+Dec 03 14:36:23 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 14:36:23 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 14:36:23 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 14:36:23 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 14:36:23 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 14:36:23 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 14:36:23 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 14:36:23 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 14:40:45 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 14:40:46 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 14:40:46 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 14:40:47 husarion kernel: hid-generic 0003:2B03:F781.0007: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 15:08:15 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 15:08:16 husarion kernel: uvcvideo 2-1.3:1.1: Non-zero status (-71) in video completion handler.
+Dec 03 15:08:16 husarion kernel: usb 1-2.3.2: reset full-speed USB device number 11 using tegra-xusb
+Dec 03 15:08:16 husarion kernel: hid-generic 0003:2B03:F781.0008: hiddev0,hidraw1: USB HID v1.11 Device [STEREOLABS ZED-2 HID INTERFACE] on usb-3610000.usb-2.3.2/input0
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 76
+Dec 03 15:10:03 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:10:03 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 77 using tegra-xusb
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:10:03 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:10:03 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:11:52 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 77
+Dec 03 15:11:52 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:11:52 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:11:52 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 78 using tegra-xusb
+Dec 03 15:11:53 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:11:53 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:11:53 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:11:53 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:11:53 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:11:53 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:11:53 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:11:53 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:12:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:12:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:13:06 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:13:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:13:23 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:13:29 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:13:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:13:44 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:13:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:13:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:13:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:14:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:14:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 78
+Dec 03 15:14:05 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:14:05 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 79 using tegra-xusb
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:14:05 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:14:05 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:14:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:14:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:14:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:14:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:14:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:15:10 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:15:12 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 79
+Dec 03 15:15:12 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:15:13 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 80 using tegra-xusb
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:15:13 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:15:13 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:15:13 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:15:19 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:15:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:15:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:15:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:15:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:15:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:15:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:15:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:15:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:16:00 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:16:44 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:16:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:16:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:17:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:17:06 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:17:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:17:19 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:17:27 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:17:27 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:17:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:18:11 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:18:24 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:18:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:18:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:18:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:18:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:18:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:19:16 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:19:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:19:21 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:19:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:14 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:14 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:16 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:16 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 80
+Dec 03 15:20:29 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:20:29 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 81 using tegra-xusb
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:20:29 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:20:29 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:20:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:53 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:20:56 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:20:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:21:27 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:21:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:21:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:21:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:21:49 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:21:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:21:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:22:04 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:22:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:22:10 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:22:45 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:22:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:22:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:23:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:23:05 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:23:17 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:23:18 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:23:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:23:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:23:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:23:32 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:23:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:23:36 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:23:37 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:23:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:23:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:24:12 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 81
+Dec 03 15:24:17 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:24:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 82 using tegra-xusb
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:24:17 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:24:17 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:24:22 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:24:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:24:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:25:21 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:25:25 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:25:30 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:25:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:25:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:25:40 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:25:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:25:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:25:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:26:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:26:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:26:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:27:02 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 82
+Dec 03 15:27:04 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:27:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 83 using tegra-xusb
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:27:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:27:04 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:27:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:27:15 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:27:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:27:31 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:27:33 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:27:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:27:35 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:27:40 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:27:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:27:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:27:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:28:10 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:28:26 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:28:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:28:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:28:37 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:28:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:29:19 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:29:23 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:29:28 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:29:37 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:29:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:29:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:29:51 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 83
+Dec 03 15:29:51 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:29:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 84 using tegra-xusb
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:29:52 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:29:52 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:30:33 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:30:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:30:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:30:55 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:30:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:31:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:31:08 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:31:09 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:31:39 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:31:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 84
+Dec 03 15:32:29 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:32:29 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 85 using tegra-xusb
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:32:29 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:32:29 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:32:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:32:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:32:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:32:52 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:33:38 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:33:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:33:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:33:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:34:41 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:34:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:34:42 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:34:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:34:43 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:34:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:35:44 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 85
+Dec 03 15:35:44 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:35:44 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 86 using tegra-xusb
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:35:45 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:35:45 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:35:46 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:35:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:35:47 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:35:48 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:35:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:35:55 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:35:55 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:35:56 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:35:56 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:36:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:36:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:36:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:36:58 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:36:59 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:37:53 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:37:54 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:40:50 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:40:51 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:41:33 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:41:34 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 86
+Dec 03 15:43:58 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:43:58 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 87 using tegra-xusb
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:43:58 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:43:58 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 87
+Dec 03 15:47:39 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:47:39 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 88 using tegra-xusb
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:47:39 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:47:39 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 88
+Dec 03 15:47:53 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:47:53 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 89 using tegra-xusb
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:47:53 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:47:53 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:48:19 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 89
+Dec 03 15:48:19 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:48:19 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 90 using tegra-xusb
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:48:20 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:48:20 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:48:21 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 90
+Dec 03 15:48:21 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:48:21 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 91 using tegra-xusb
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:48:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:48:22 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 91
+Dec 03 15:48:36 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:48:36 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 92 using tegra-xusb
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:48:36 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:48:36 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:49:02 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 92
+Dec 03 15:49:02 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:49:02 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 93 using tegra-xusb
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:49:03 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:49:03 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 93
+Dec 03 15:49:25 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:49:25 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 94 using tegra-xusb
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:49:25 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:49:25 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 94
+Dec 03 15:49:37 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:49:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 95 using tegra-xusb
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:49:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:49:37 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 95
+Dec 03 15:49:47 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:49:47 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 96 using tegra-xusb
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:49:47 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:49:47 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 96
+Dec 03 15:49:50 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:49:50 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 97 using tegra-xusb
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:49:50 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:49:50 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:49:58 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 97
+Dec 03 15:49:58 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:49:58 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:49:58 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 98 using tegra-xusb
+Dec 03 15:49:58 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:49:59 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:49:59 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:49:59 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:49:59 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:49:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:49:59 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:49:59 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:50:06 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 98
+Dec 03 15:50:06 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:50:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 99 using tegra-xusb
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:50:07 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:50:07 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 99
+Dec 03 15:50:33 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:50:33 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 100 using tegra-xusb
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:50:33 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:50:33 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 100
+Dec 03 15:50:37 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:50:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 101 using tegra-xusb
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:50:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:50:37 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 101
+Dec 03 15:50:42 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:50:42 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 102 using tegra-xusb
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:50:42 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:50:42 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 102
+Dec 03 15:50:51 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:50:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 103 using tegra-xusb
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:50:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:50:51 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 103
+Dec 03 15:50:57 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:50:57 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 104 using tegra-xusb
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:50:57 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:50:57 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 104
+Dec 03 15:51:02 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:51:02 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 105 using tegra-xusb
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:51:02 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:51:02 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 105
+Dec 03 15:51:22 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:51:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 106 using tegra-xusb
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:51:22 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:51:22 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:51:56 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 106
+Dec 03 15:51:56 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:51:56 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 107 using tegra-xusb
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:51:57 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:51:57 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 107
+Dec 03 15:52:04 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:52:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 108 using tegra-xusb
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:52:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:52:04 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 108
+Dec 03 15:52:32 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:52:32 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 109 using tegra-xusb
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:52:32 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:52:32 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 109
+Dec 03 15:52:37 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:52:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 110 using tegra-xusb
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:52:37 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:52:37 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 110
+Dec 03 15:52:47 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:52:47 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 111 using tegra-xusb
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:52:47 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:52:47 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 111
+Dec 03 15:53:26 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:53:26 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 112 using tegra-xusb
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:53:26 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:53:26 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 112
+Dec 03 15:53:27 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:53:27 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 113 using tegra-xusb
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:53:27 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:53:27 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:53:51 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 113
+Dec 03 15:53:51 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:53:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 114 using tegra-xusb
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:53:52 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:53:52 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 114
+Dec 03 15:53:57 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:53:57 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 115 using tegra-xusb
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:53:57 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:53:57 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:54:01 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 115
+Dec 03 15:54:02 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:54:02 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 116 using tegra-xusb
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:54:02 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:54:02 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 116
+Dec 03 15:54:06 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:54:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 117 using tegra-xusb
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:54:06 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:54:06 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:54:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 117
+Dec 03 15:54:09 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:54:09 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 118 using tegra-xusb
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:54:09 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:54:09 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 118
+Dec 03 15:54:32 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:54:32 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 119 using tegra-xusb
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:54:32 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:54:32 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 119
+Dec 03 15:54:55 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:54:55 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 120 using tegra-xusb
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:54:55 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:54:55 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 120
+Dec 03 15:54:59 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:54:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 121 using tegra-xusb
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:54:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:54:59 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:55:06 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:55:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:55:07 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:55:08 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 121
+Dec 03 15:55:14 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:55:14 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 122 using tegra-xusb
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:55:14 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:55:14 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:55:16 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 0 -> 1
+Dec 03 15:55:20 husarion kernel: thermal cooling_device8: hot-surface-alert cooling state: 1 -> 0
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 122
+Dec 03 15:55:31 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:55:31 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 123 using tegra-xusb
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:55:31 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:55:31 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:55:39 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 123
+Dec 03 15:55:39 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:55:39 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:55:39 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 124 using tegra-xusb
+Dec 03 15:55:40 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:55:40 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:55:40 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:55:40 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:55:40 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:55:40 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:55:40 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:55:40 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 124
+Dec 03 15:55:59 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:55:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 125 using tegra-xusb
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:55:59 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:55:59 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:56:03 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 125
+Dec 03 15:56:03 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:56:03 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:56:03 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 126 using tegra-xusb
+Dec 03 15:56:04 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:56:04 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:56:04 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:56:04 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:56:04 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:56:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:56:04 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:56:04 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:56:33 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 126
+Dec 03 15:56:33 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:56:33 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:56:33 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 127 using tegra-xusb
+Dec 03 15:56:34 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:56:34 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:56:34 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:56:34 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:56:34 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:56:34 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:56:34 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:56:34 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 127
+Dec 03 15:57:09 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:57:09 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 8 using tegra-xusb
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:57:09 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:57:09 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 8
+Dec 03 15:58:01 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:58:01 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 9 using tegra-xusb
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:58:01 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:58:01 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 9
+Dec 03 15:58:04 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:58:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 13 using tegra-xusb
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:58:04 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:58:04 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:58:29 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 13
+Dec 03 15:58:29 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:58:29 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:58:29 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 15 using tegra-xusb
+Dec 03 15:58:29 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:58:29 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:58:29 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:58:29 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:58:30 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:58:30 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:58:30 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:58:30 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 15
+Dec 03 15:59:16 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:59:16 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 16 using tegra-xusb
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:59:16 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:59:16 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: USB disconnect, device number 16
+Dec 03 15:59:51 husarion kernel: ftdi_sio ttyUSB2: FTDI USB Serial Device converter now disconnected from ttyUSB2
+Dec 03 15:59:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: device disconnected
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: new high-speed USB device number 17 using tegra-xusb
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: New USB device found, idVendor=0403, idProduct=6014, bcdDevice= 9.00
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: Product: USB <-> Serial Converter
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: Manufacturer: FTDI
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: SerialNumber: FT90TP8V
+Dec 03 15:59:51 husarion kernel: ftdi_sio 1-2.2.4.3:1.0: FTDI USB Serial Device converter detected
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: Detected FT232H
+Dec 03 15:59:51 husarion kernel: usb 1-2.2.4.3: FTDI USB Serial Device converter now attached to ttyUSB2

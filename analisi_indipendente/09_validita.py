@@ -108,7 +108,9 @@ def main() -> None:
     out()
     out("## Stato della ZED durante il run: potenza e GPU nelle pause tra le richieste (campioni a più di 1 s da ogni richiesta)")
     out("ZED accesa se nelle pause VDD_IN > 5 W o GPU > 5% (a riposo senza ZED: ~4 W, GPU 0%).")
-    tbl(zed_in_pauses())
+    z = zed_in_pauses()
+    z.to_csv(OUT / "zed_pause.csv")  # letto da 11 e 14
+    tbl(z)
     (OUT / "q6.md").write_text("\n".join(lines))
     print("\n".join(lines))
 

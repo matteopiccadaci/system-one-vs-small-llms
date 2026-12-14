@@ -480,3 +480,38 @@ async def test_the_kind_of_model_is_asked_to_ollama(monkeypatch):
     kinds["chat"] = ("unknown", "HTTP 500")
     with pytest.raises(OllamaError, match="give --backend"):
         await bench_plan.detect_backend("http://other")
+
+
+# ---------------------------------------------------------------- the circuit breaker (--max-consecutive-failures)
+
+
+async def test_after_n_failed_plans_in_a_row_the_run_stops_early_and_says_so(patched, tmp_path):
+    async def broken(messages, tools=None):
+        raise OllamaError("llama-server process has terminated: signal: killed")
+
+    patched.client.chat = broken
+    status = await bench_plan.run(
+        arguments(tmp_path, "-n", "3", "--max-consecutive-failures", "2", backend="llm")
+    )
+    folder = run_folder(tmp_path)
+    rows = read_plans(folder)
+    meta = json.loads((folder / "run.json").read_text())
+    assert status == 0 and len(rows) == 2  # 6 plans in the schedule, stopped after the 2nd failure
+    assert meta["completed"] is True and meta["max_consecutive_failures"] == 2
+    assert meta["stopped_early"] == {
+        "reason": "consecutive_failures",
+        "failures": 2,
+        "after_request": 2,
+        "of": 6,
+    }
+
+
+async def test_without_the_breaker_every_failed_plan_is_still_run(patched, tmp_path):
+    async def broken(messages, tools=None):
+        raise OllamaError("timed out")
+
+    patched.client.chat = broken
+    status = await bench_plan.run(arguments(tmp_path, "-n", "3", backend="llm"))
+    folder = run_folder(tmp_path)
+    meta = json.loads((folder / "run.json").read_text())
+    assert status == 0 and len(read_plans(folder)) == 6 and "stopped_early" not in meta

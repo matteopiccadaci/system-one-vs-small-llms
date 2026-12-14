@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_name__sweep__names,done,0,2026-12-10T17:11:51,2026-12-10T17:38:32,/home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R4_a3/tag-t1b_name__sweep__names/20261210-171155_llm_phi4-mini-3.8b-q4_K_M

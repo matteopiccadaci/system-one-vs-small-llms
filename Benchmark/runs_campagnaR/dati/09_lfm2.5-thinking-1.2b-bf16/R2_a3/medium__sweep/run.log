@@ -1,0 +1,75 @@
+# 2026-12-10T09:08:02 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/09_lfm2.5-thinking-1.2b-bf16/R2_a3/medium__sweep --note batch=R2_a3 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1766 MiB available with 'lfm2.5-thinking:1.2b-bf16' already loaded (file
+2235 MiB = 2.3 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/09_lfm2.5-thinking-1.2b-bf16/R2_a3/medi
+um__sweep/20261210-090807_llm_lfm2.5-thinking-1.2b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] medium       #1    FAIL  no_tool                      15259 ms
+[  2/50] medium       #1   [L1:5] FAIL  no_tool                      11499 ms
+[  3/50] medium       #1   [L3:18] FAIL  no_tool                      15605 ms
+[  4/50] medium       #1   [L2:10] FAIL  no_tool                      27277 ms
+[  5/50] medium       #1   [L4:25] FAIL  no_tool                       9979 ms
+[  6/50] medium       #2   [L2:10] FAIL  no_tool                       7763 ms
+[  7/50] medium       #2   [L1:5] FAIL  no_tool                      15540 ms
+[  8/50] medium       #2   [L3:18] FAIL  no_tool                      12144 ms
+[  9/50] medium       #2    PASS  look_around                  29530 ms
+[ 10/50] medium       #3   [L1:5] PASS  look_around                  25980 ms
+[ 11/50] medium       #2   [L4:25] PASS  look_around                   8771 ms
+[ 12/50] medium       #3   [L4:25] PASS  look_around                   8557 ms
+[ 13/50] medium       #3   [L3:18] FAIL  no_tool                      13036 ms
+[ 14/50] medium       #3    FAIL  no_tool                      16606 ms
+[ 15/50] medium       #4   [L1:5] FAIL  no_tool                      21292 ms
+[ 16/50] medium       #4   [L4:25] PASS  look_around                   7988 ms
+[ 17/50] medium       #3   [L2:10] FAIL  no_tool                      17473 ms
+[ 18/50] medium       #4   [L3:18] FAIL  no_tool                      19380 ms
+[ 19/50] medium       #4    PASS  look_around                  14738 ms
+[ 20/50] medium       #4   [L2:10] FAIL  no_tool                      10629 ms
+[ 21/50] medium       #5   [L2:10] FAIL  no_tool                      23633 ms
+[ 22/50] medium       #5   [L3:18] FAIL  -                            30349 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 23/50] medium       #5    FAIL  no_tool                      47255 ms
+[ 24/50] medium       #5   [L1:5] FAIL  no_tool                      38455 ms
+[ 25/50] medium       #6   [L1:5] FAIL  no_tool                      17223 ms
+[ 26/50] medium       #7   [L1:5] FAIL  no_tool                      29235 ms
+[ 27/50] medium       #6    FAIL  no_tool                      11100 ms
+[ 28/50] medium       #7    FAIL  no_tool                      15056 ms
+[ 29/50] medium       #5   [L4:25] PASS  look_around                   8787 ms
+[ 30/50] medium       #6   [L2:10] FAIL  no_tool                      13065 ms
+[ 31/50] medium       #6   [L3:18] FAIL  no_tool                      13296 ms
+[ 32/50] medium       #8    FAIL  no_tool                      16390 ms
+[ 33/50] medium       #8   [L1:5] FAIL  no_tool                      50490 ms
+[ 34/50] medium       #6   [L4:25] PASS  look_around                   9494 ms
+[ 35/50] medium       #7   [L2:10] FAIL  no_tool                      27681 ms
+[ 36/50] medium       #9   [L1:5] FAIL  no_tool                      21376 ms
+[ 37/50] medium       #9    PASS  look_around                  10848 ms
+[ 38/50] medium       #8   [L2:10] FAIL  no_tool                      31878 ms
+[ 39/50] medium       #7   [L4:25] FAIL  no_tool                      20144 ms
+[ 40/50] medium       #7   [L3:18] FAIL  no_tool                      15916 ms
+[ 41/50] medium       #8   [L4:25] PASS  look_around                   9158 ms
+[ 42/50] medium       #9   [L2:10] FAIL  no_tool                      13295 ms
+[ 43/50] medium       #8   [L3:18] FAIL  no_tool                       9028 ms
+[ 44/50] medium       #9   [L4:25] FAIL  no_tool                      17027 ms
+[ 45/50] medium       #10  [L4:25] FAIL  no_tool                      13516 ms
+[ 46/50] medium       #10  [L2:10] FAIL  no_tool                      20358 ms
+[ 47/50] medium       #10  [L1:5] FAIL  no_tool                      24822 ms
+[ 48/50] medium       #9   [L3:18] PASS  look_around                   8185 ms
+[ 49/50] medium       #10   FAIL  no_tool                       8905 ms
+[ 50/50] medium       #10  [L3:18] FAIL  no_tool                      18254 ms
+all:36       pass 3/10 (30%)  latency mean 18569 ms, median 15259 ms
+L1:5         pass 1/10 (10%)  latency mean 25591 ms, median 24822 ms
+L3:18        pass 1/10 (10%)  latency mean 15519 ms, median 15605 ms
+L2:10        pass 0/10 (0%)  latency mean 19305 ms, median 20358 ms
+L4:25        pass 6/10 (60%)  latency mean 11342 ms, median 9494 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/09_lfm2.5-thinking-1.2b-bf16/R2_a3/medi
+um__sweep/20261210-090807_llm_lfm2.5-thinking-1.2b-bf16
+[rosbot] Benchmark finished.

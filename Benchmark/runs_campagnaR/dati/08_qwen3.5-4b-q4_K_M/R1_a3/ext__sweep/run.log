@@ -1,0 +1,45 @@
+# 2026-12-10T07:08:04 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 2 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R1_a3/ext__sweep --note batch=R1_a3 run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4972 MiB available with 'qwen3.5:4b-q4_K_M' already loaded (file 3170 
+MiB = 3.3 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R1_a3/ext__sweep/2
+0261210-070808_llm_qwen3.5-4b-q4_K_M
+tegrastats: recording
+144 request(s): 4 tool set(s) x 18 query(ies) x 2; at least 12 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/144] battery_en1  #1   [L3:18] FAIL  -                            10862 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  2/144] goto_person_en #1   [L3:18] FAIL  -                            46799 
+ms  Ollama chat HTTP 500: llama-server process has terminated: s
+[  3/144] version_en   #1   [L1:10] FAIL  -                            45602 ms 
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  4/144] none_joke    #1   [L1:10] FAIL  -                            86168 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[  5/144] battery_en1  #2   [L3:18] FAIL  -                            79940 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[  6/144] move_forward_en #1   [L4:25] FAIL  -                            76802 
+ms  Ollama chat HTTP 500: an error was encountered while running
+[  7/144] move_forward_en #1    FAIL  -                            79645 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  8/144] battery_en1  #1   [L4:25] FAIL  -                            67327 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[  9/144] stop_en2     #1   [L3:18] FAIL  -                            86534 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 10/144] battery_en2  #1   [L3:18] FAIL  -                            67380 ms 
+Ollama chat HTTP 500: an error was encountered while running
+Stopped early: 10 failed requests in a row (after request 10 of 144). The rows 
+measured are kept; the run counts as complete.
+L3:18        pass 0/5 (0%)  latency mean 58303 ms, median 67380 ms
+L1:10        pass 0/2 (0%)  latency mean 65885 ms, median 86168 ms
+L4:25        pass 0/2 (0%)  latency mean 72065 ms, median 76802 ms
+all:36       pass 0/1 (0%)  latency mean 79645 ms, median 79645 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R1_a3/ext__sweep/2
+0261210-070808_llm_qwen3.5-4b-q4_K_M
+[rosbot] Benchmark finished.

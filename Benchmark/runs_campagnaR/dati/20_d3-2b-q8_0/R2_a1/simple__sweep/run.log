@@ -1,0 +1,88 @@
+# 2026-12-09T22:34:45 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/20_d3-2b-q8_0/R2_a1/simple__sweep --note batch=R2_a1 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5538 MiB available; 'd3:2b-q8_0' needs about 3782 MiB (file 3074 MiB = 
+3.2 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/20_d3-2b-q8_0/R2_a1/simple__sweep/20261
+209-223450_s1_d3-2b-q8_0
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: llama-server process has terminated: 
+signal: terminated
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+A request of the determinism check failed, so the check stops here (OllamaError:
+System One HTTP 500: llama-server process has terminated: signal: terminated). 
+The run goes on.
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {}, 'identical_choice': None, 'max_probability_diff': None, 
+'answered': 0, 'error': 'OllamaError: System One HTTP 500: llama-server process 
+has terminated: signal: terminated', 'tool_set': 'L1'}
+[  1/50] simple       #1    FAIL  -                            50707 ms  System 
+One HTTP 500: llama-server process has terminated: si
+[  2/50] simple       #1   [L1:6] FAIL  -                            49344 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  3/50] simple       #1   [L3:18] FAIL  -                            49255 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  4/50] simple       #1   [L2:10] PASS  get_topics                   51714 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    1681 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                     684 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                     596 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                     934 ms
+[  9/50] simple       #2    PASS  get_topics                    1999 ms
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                   48351 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    1507 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    1550 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                     880 ms
+[ 14/50] simple       #3    PASS  get_topics                    2046 ms
+[ 15/50] simple       #4   [L1:6] PASS  get_topics                     529 ms
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                    1614 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                     661 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                     885 ms
+[ 19/50] simple       #4    PASS  get_topics                    2047 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                     631 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                     709 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                     868 ms
+[ 23/50] simple       #5    PASS  get_topics                    2059 ms
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                     585 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                     577 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                     501 ms
+[ 27/50] simple       #6    PASS  get_topics                    2158 ms
+[ 28/50] simple       #7    PASS  get_topics                    1995 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    1448 ms
+[ 30/50] simple       #6   [L2:10] PASS  get_topics                     635 ms
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                     962 ms
+[ 32/50] simple       #8    PASS  get_topics                    2009 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                     503 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    1515 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                     637 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                     518 ms
+[ 37/50] simple       #9    PASS  get_topics                    2205 ms
+[ 38/50] simple       #8   [L2:10] PASS  get_topics                     601 ms
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                    1550 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                     818 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    1547 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                     637 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                     837 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    1523 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    1545 ms
+[ 46/50] simple       #10  [L2:10] PASS  get_topics                     619 ms
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                     525 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                     893 ms
+[ 49/50] simple       #10   PASS  get_topics                    2001 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                     912 ms
+all:36       pass 9/10 (90%)  latency mean 6922 ms, median 2047 ms
+L1:6         pass 9/10 (90%)  latency mean 10203 ms, median 577 ms
+L3:18        pass 9/10 (90%)  latency mean 5724 ms, median 893 ms
+L2:10        pass 10/10 (100%)  latency mean 5753 ms, median 637 ms
+L4:25        pass 10/10 (100%)  latency mean 1548 ms, median 1547 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/20_d3-2b-q8_0/R2_a1/simple__sweep/20261
+209-223450_s1_d3-2b-q8_0
+[rosbot] Benchmark finished.

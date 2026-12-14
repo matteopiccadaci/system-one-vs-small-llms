@@ -9,8 +9,9 @@ originale non è toccato e i suoi risultati restano legati al suo codice. Dal 30
 `System One ROS2/` (prima era accanto); sul robot resta `~/MultiStepPlanning/`.
 
 Dati: `runs/` (9/11, nome vecchio `get_zed_object_labels`) → `results/`; `runs_look_around/` (11-16/11, nome nuovo,
-5 query) → `results_look_around/`; `runs_t1a/` (26/11, test T1-A+: 4 System One + 7 LLM, nome nuovo, condizioni
-omogenee; analizzato in `../analisi_indipendente/REPORT_FINALE.md`). Stato di ogni cartella: `../README.md`.
+5 query) → `results_look_around/`; `runs_look_around_scartati/` (esclusi, con `LEGGIMI.txt`); `runs_t1a/` (26/11,
+test T1-A+: 4 System One + 7 LLM, nome nuovo, condizioni omogenee; non ancora analizzato). Stato di ogni cartella:
+`../LEGGIMI.md`; i report superati sono stati eliminati il 30/11.
 
 ## Cosa fa
 

@@ -1,0 +1,14 @@
+# Check of the Ollama upgrade 0.40.9 -> 0.40.21 (11/12/2026), before adding lfm3: same blocks and protocol as campaign R
+# (ZED on, reboot before each item), on three items measured in campaign R, so that every cell can be compared with
+# the campaign data (analisi_indipendente/28_v_ollama.py).
+#   tev1:0.8b anchor: System One is deterministic, so any choice that changes comes from the new version;
+#   d3:2b, all System One blocks: the same, on many more stimuli;
+#   granite4:350m, all LLM blocks: Ollama's prompt token count on the same stimuli says whether the tool text the model
+#   sees has changed (0.40.17 keeps JSON schema keywords it used to drop), plus pass and failures by block.
+# About 4 hours. Data apart (--name verificaOllama), not used in the paper.
+#   PLAN=~/MCP/ollama-mcp-client/deploy/verifica_ollama.plan ~/MCP/ollama-mcp-client/deploy/campagna.sh --name verificaOllama --dry-run
+#   PLAN=~/MCP/ollama-mcp-client/deploy/verifica_ollama.plan ~/MCP/ollama-mcp-client/deploy/campagna.sh --name verificaOllama --detach
+tev1:0.8b-bf16             anchor
+granite4:350m              llm
+d3:2b-q8_0                 s1
+tev1:0.8b-bf16             anchor

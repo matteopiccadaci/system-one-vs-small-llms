@@ -1,0 +1,54 @@
+# 2026-12-10T07:42:39 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --schema-variants server enum --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R5_a3/tag-t1b_schema__sweep__schemas --note batch=R5_a3 run=tag-t1b_schema__sweep__schemas --query-tags t1b_schema --tool-set L1 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4984 MiB available with 'qwen3.5:4b-q4_K_M' already loaded (file 3170 
+MiB = 3.3 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R5_a3/tag-t1b_sche
+ma__sweep__schemas/20261210-074243_llm_qwen3.5-4b-q4_K_M
+tegrastats: recording
+80 request(s): 4 tool set(s) x 4 query(ies) x 5; at least 7 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/80] goto_suitcase_en #1    FAIL  -                            11008 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  2/80] hard         #1    PASS  go_to_detected_object       122714 ms
+[  3/80] hard         #2    FAIL  -                            10958 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[  4/80] goto_backpack_en #1    FAIL  -                           101718 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  5/80] hard         #1   [L1~enum:5] PASS  go_to_detected_object        89978 
+ms
+[  6/80] goto_backpack_en #1   [L1~enum:5] FAIL  -                            
+10811 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  7/80] goto_person_en #1    FAIL  -                            71775 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  8/80] goto_backpack_en #1   [L1~server:5] FAIL  -                            
+82365 ms  Ollama chat HTTP 500: an error was encountered while running
+[  9/80] goto_person_en #2    FAIL  -                            74071 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 10/80] hard         #3    FAIL  -                            75490 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 11/80] goto_suitcase_en #1    FAIL  -                            75174 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 12/80] goto_person_en #1   [L1~server:5] FAIL  -                            
+67683 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 13/80] goto_suitcase_en #1   [L1~enum:5] FAIL  -                            
+67388 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 14/80] goto_person_en #1   [L1~enum:5] FAIL  -                            
+55935 ms  Ollama chat HTTP 500: llama-server process has terminated: s
+[ 15/80] hard         #1   [L1~server:5] FAIL  -                            
+56963 ms  Ollama chat HTTP 500: llama-server process has terminated: s
+Stopped early: 10 failed requests in a row (after request 15 of 80). The rows 
+measured are kept; the run counts as complete.
+all~server:36 pass 1/5 (20%)  latency mean 64377 ms, median 75490 ms
+L1~enum:5    pass 1/4 (25%)  latency mean 56028 ms, median 67388 ms
+all~enum:36  pass 0/3 (0%)  latency mean 73673 ms, median 74071 ms
+L1~server:5  pass 0/3 (0%)  latency mean 69004 ms, median 67683 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R5_a3/tag-t1b_sche
+ma__sweep__schemas/20261210-074243_llm_qwen3.5-4b-q4_K_M
+[rosbot] Benchmark finished.

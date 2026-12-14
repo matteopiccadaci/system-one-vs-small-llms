@@ -1,0 +1,80 @@
+# 2026-12-03T20:02:29 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R2_a1/simple__sweep --note batch=R2_a1 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5594 MiB available; 'granite4:3b' needs about 2602 MiB (file 2002 MiB = 
+2.1 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R2_a1/simple__sweep/2026
+1203-200234_llm_granite4-3b
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] simple       #1    PASS  get_topics                   10241 ms
+[  2/50] simple       #1   [L1:6] PASS  get_topics                    3220 ms
+[  3/50] simple       #1   [L3:18] PASS  get_topics                    4451 ms
+[  4/50] simple       #1   [L2:10] PASS  get_topics                    2915 ms
+[  5/50] simple       #1   [L4:25] PASS  get_topics                    7036 ms
+[  6/50] simple       #2   [L2:10] PASS  get_topics                    3638 ms
+[  7/50] simple       #2   [L1:6] PASS  get_topics                    2564 ms
+[  8/50] simple       #2   [L3:18] PASS  get_topics                    3987 ms
+[  9/50] simple       #2    FAIL  -                            10520 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 10/50] simple       #3   [L1:6] PASS  get_topics                   33378 ms
+[ 11/50] simple       #2   [L4:25] PASS  get_topics                    6529 ms
+[ 12/50] simple       #3   [L4:25] PASS  get_topics                    7086 ms
+[ 13/50] simple       #3   [L3:18] PASS  get_topics                    4031 ms
+[ 14/50] simple       #3    PASS  get_topics                    9427 ms
+[ 15/50] simple       #4   [L1:6] FAIL  -                           300117 ms  
+Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 16/50] simple       #4   [L4:25] PASS  get_topics                   37761 ms
+[ 17/50] simple       #3   [L2:10] PASS  get_topics                    3170 ms
+[ 18/50] simple       #4   [L3:18] PASS  get_topics                    4226 ms
+[ 19/50] simple       #4    PASS  get_topics                    9712 ms
+[ 20/50] simple       #4   [L2:10] PASS  get_topics                    3164 ms
+[ 21/50] simple       #5   [L2:10] PASS  get_topics                    3031 ms
+[ 22/50] simple       #5   [L3:18] PASS  get_topics                    4080 ms
+[ 23/50] simple       #5    FAIL  -                            12889 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 24/50] simple       #5   [L1:6] PASS  get_topics                   32588 ms
+[ 25/50] simple       #6   [L1:6] PASS  get_topics                    2518 ms
+[ 26/50] simple       #7   [L1:6] PASS  get_topics                    2908 ms
+[ 27/50] simple       #6    PASS  get_topics                   10109 ms
+[ 28/50] simple       #7    PASS  get_topics                   10289 ms
+[ 29/50] simple       #5   [L4:25] PASS  get_topics                    7658 ms
+[ 30/50] simple       #6   [L2:10] FAIL  -                            10421 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 31/50] simple       #6   [L3:18] PASS  get_topics                   34199 ms
+[ 32/50] simple       #8    PASS  get_topics                    9737 ms
+[ 33/50] simple       #8   [L1:6] PASS  get_topics                    3145 ms
+[ 34/50] simple       #6   [L4:25] PASS  get_topics                    7208 ms
+[ 35/50] simple       #7   [L2:10] PASS  get_topics                    3419 ms
+[ 36/50] simple       #9   [L1:6] PASS  get_topics                    2490 ms
+[ 37/50] simple       #9    PASS  get_topics                    9656 ms
+[ 38/50] simple       #8   [L2:10] FAIL  -                            10567 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 39/50] simple       #7   [L4:25] PASS  get_topics                   36878 ms
+[ 40/50] simple       #7   [L3:18] PASS  get_topics                    4183 ms
+[ 41/50] simple       #8   [L4:25] PASS  get_topics                    7049 ms
+[ 42/50] simple       #9   [L2:10] PASS  get_topics                    3286 ms
+[ 43/50] simple       #8   [L3:18] PASS  get_topics                    4411 ms
+[ 44/50] simple       #9   [L4:25] PASS  get_topics                    7010 ms
+[ 45/50] simple       #10  [L4:25] PASS  get_topics                    7441 ms
+[ 46/50] simple       #10  [L2:10] FAIL  -                            10464 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 47/50] simple       #10  [L1:6] PASS  get_topics                   32976 ms
+[ 48/50] simple       #9   [L3:18] PASS  get_topics                    3902 ms
+[ 49/50] simple       #10   PASS  get_topics                    9906 ms
+[ 50/50] simple       #10  [L3:18] PASS  get_topics                    4315 ms
+all:36       pass 8/10 (80%)  latency mean 10249 ms, median 10109 ms
+L1:6         pass 9/10 (90%)  latency mean 41590 ms, median 3220 ms
+L3:18        pass 10/10 (100%)  latency mean 7178 ms, median 4226 ms
+L2:10        pass 7/10 (70%)  latency mean 5408 ms, median 3419 ms
+L4:25        pass 10/10 (100%)  latency mean 13166 ms, median 7208 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R2_a1/simple__sweep/2026
+1203-200234_llm_granite4-3b
+[rosbot] Benchmark finished.

@@ -269,8 +269,14 @@ async def run_plan_requests(
     known_tools: set[str] | None = None,
     num_ctx: int | None = None,
     strict_args: bool = False,
+    max_consecutive_failures: int = 0,
+    stopped: dict[str, Any] | None = None,
 ) -> list[dict[str, str]]:
+    """Run the schedule. `max_consecutive_failures` (0 = never): after that many failed plans in a row (the model
+    does not answer: killed for lack of memory, not loaded, timed out) the run stops early; the rows measured are
+    kept and `stopped`, if given, says why and where."""
     rows: list[dict[str, str]] = []
+    failures_in_a_row = 0
     for position, job in enumerate(schedule, start=1):
         if before_request is not None:
             await before_request()
@@ -311,6 +317,16 @@ async def run_plan_requests(
         rows.append(row)
         if on_row is not None:
             on_row(position, len(schedule), row)
+        failures_in_a_row = failures_in_a_row + 1 if row.get("error_class") == "request_failed" else 0
+        if max_consecutive_failures > 0 and failures_in_a_row >= max_consecutive_failures:
+            if stopped is not None:
+                stopped.update(
+                    reason="consecutive_failures",
+                    failures=failures_in_a_row,
+                    after_request=position,
+                    of=len(schedule),
+                )
+            break
         if position < len(schedule):
             await sleep(delay_s)
     return rows
@@ -534,6 +550,15 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default=None,
         help="Wait before a request while tj is above this temperature (C); default: no wait",
     )
+    parser.add_argument(
+        "--max-consecutive-failures",
+        type=int,
+        default=0,
+        metavar="N",
+        help="Stop the run early after N failed plans in a row (the model does not answer: killed for lack of "
+        "memory, not loaded, timed out). The rows measured are kept and run.json says so (stopped_early); the run "
+        "counts as complete, so it is not resumed. 0 (default) = never",
+    )
     options = parser.add_argument_group("Ollama options (LLM only)")
     options.add_argument(
         "--num-ctx",
@@ -622,6 +647,7 @@ async def collect_metadata(
         "ollama_host": args.ollama_host,
         "ollama_options": options,
         "request_timeout_s": getattr(client, "timeout", None) if backend == "llm" else None,
+        "max_consecutive_failures": getattr(args, "max_consecutive_failures", 0),
         "ollama_runtime": await client.runtime_info(),
         "hostname": socket.gethostname(),
         "queries": {q.id: q.text for q in chosen},
@@ -838,6 +864,7 @@ async def run(args: argparse.Namespace) -> int:
             writer = PlanWriter(folder, append=resuming)
             meta["measurement_start"] = datetime.now().isoformat(timespec="seconds")
             save_meta()
+            stopped: dict[str, Any] = {}
             rows = await run_plan_requests(
                 todo,
                 backend=backend,
@@ -853,7 +880,16 @@ async def run(args: argparse.Namespace) -> int:
                 known_tools=known,
                 num_ctx=num_ctx,
                 strict_args=args.strict_args,
+                max_consecutive_failures=getattr(args, "max_consecutive_failures", 0),
+                stopped=stopped,
             )
+            if stopped:
+                meta["stopped_early"] = stopped
+                console.print(
+                    f"[bold yellow]Stopped early: {stopped['failures']} failed plans in a row "
+                    f"(after plan {stopped['after_request']} of {stopped['of']}). The rows measured are kept; "
+                    "the run counts as complete.[/bold yellow]"
+                )
             meta["completed"] = True
         finally:
             recorder.stop()

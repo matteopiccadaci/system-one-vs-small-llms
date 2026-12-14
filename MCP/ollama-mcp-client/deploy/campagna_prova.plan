@@ -1,0 +1,9 @@
+# Short trial of campaign R before the real one (Benchmark/PIANO_RIVALUTAZIONE.md, section 7): the anchor and two
+# small models, with a reboot before each item. It checks the reboot and the restart by cron, the stop of the ZED,
+# the kev variant (num_batch 2048, num_ctx 8192) and the circuit breaker. About 3-4 hours. Its data stay apart (--name prova) and
+# are not used in the paper.
+#   PLAN=~/MCP/ollama-mcp-client/deploy/campagna_prova.plan ~/MCP/ollama-mcp-client/deploy/campagna.sh --name prova --dry-run
+#   PLAN=~/MCP/ollama-mcp-client/deploy/campagna_prova.plan ~/MCP/ollama-mcp-client/deploy/campagna.sh --name prova --detach --poweroff
+tev1:0.8b-bf16             anchor
+kev-b2048-c8k:0.8b-bf16  s1    base=kev:0.8b-bf16 num_batch=2048 num_ctx=8192
+granite4:350m              llm

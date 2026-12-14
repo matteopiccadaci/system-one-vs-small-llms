@@ -1,0 +1,86 @@
+# 2026-12-03T11:52:32 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q4_K_M/R2_a1/medium__sweep --note batch=R2_a1 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4475 MiB available with 'llama3.2:3b-instruct-q4_K_M' already loaded 
+(file 1926 MiB = 2.0 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q4_K_M/R2_a1/me
+dium__sweep/20261203-115243_llm_llama3.2-3b-instruct-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] medium       #1    FAIL  get_action_details            7670 ms
+[  2/50] medium       #1   [L1:5] FAIL  -                            11108 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  3/50] medium       #1   [L3:18] FAIL  get_topic_details            34988 ms
+[  4/50] medium       #1   [L2:10] PASS  look_around                   2026 ms
+[  5/50] medium       #1   [L4:25] FAIL  get_service_details           5580 ms
+[  6/50] medium       #2   [L2:10] PASS  look_around                   2588 ms
+[  7/50] medium       #2   [L1:5] PASS  look_around                   2265 ms
+[  8/50] medium       #2   [L3:18] PASS  look_around                   2879 ms
+[  9/50] medium       #2    FAIL  -                            11186 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 10/50] medium       #3   [L1:5] PASS  look_around                  34506 ms
+[ 11/50] medium       #2   [L4:25] FAIL  get_node_details              5817 ms
+[ 12/50] medium       #3   [L4:25] PASS  look_around                   5537 ms
+[ 13/50] medium       #3   [L3:18] PASS  look_around                   2972 ms
+[ 14/50] medium       #3    FAIL  -                            10661 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 15/50] medium       #4   [L1:5] PASS  look_around                  32282 ms
+[ 16/50] medium       #4   [L4:25] PASS  look_around                   5330 ms
+[ 17/50] medium       #3   [L2:10] FAIL  get_topics                    2125 ms
+[ 18/50] medium       #4   [L3:18] PASS  look_around                   3571 ms
+[ 19/50] medium       #4    FAIL  get_topic_details            17657 ms  Missing
+required tool arguments: topic
+[ 20/50] medium       #4   [L2:10] FAIL  get_topics                   32818 ms
+[ 21/50] medium       #5   [L2:10] FAIL  get_topics                    1944 ms
+[ 22/50] medium       #5   [L3:18] FAIL  get_nodes                     2930 ms
+[ 23/50] medium       #5    FAIL  get_topic_details            17771 ms  Missing
+required tool arguments: topic
+[ 24/50] medium       #5   [L1:5] PASS  look_around                  33056 ms
+[ 25/50] medium       #6   [L1:5] PASS  look_around                   2285 ms
+[ 26/50] medium       #7   [L1:5] PASS  look_around                   2264 ms
+[ 27/50] medium       #6    FAIL  get_parameter_details         7498 ms
+[ 28/50] medium       #7    FAIL  -                            10608 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 29/50] medium       #5   [L4:25] FAIL  get_topic_details            38173 ms  
+Missing required tool arguments: topic
+[ 30/50] medium       #6   [L2:10] FAIL  get_topics                    1999 ms
+[ 31/50] medium       #6   [L3:18] FAIL  get_services                  2807 ms
+[ 32/50] medium       #8    FAIL  get_nodes                     7142 ms
+[ 33/50] medium       #8   [L1:5] FAIL  -                            10354 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 34/50] medium       #6   [L4:25] FAIL  get_node_details             36323 ms
+[ 35/50] medium       #7   [L2:10] FAIL  get_topics                    2063 ms
+[ 36/50] medium       #9   [L1:5] PASS  look_around                   2291 ms
+[ 37/50] medium       #9    FAIL  get_node_details              7393 ms
+[ 38/50] medium       #8   [L2:10] FAIL  -                            10460 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 39/50] medium       #7   [L4:25] PASS  look_around                  36411 ms
+[ 40/50] medium       #7   [L3:18] FAIL  get_nodes                     2933 ms
+[ 41/50] medium       #8   [L4:25] PASS  look_around                   5969 ms
+[ 42/50] medium       #9   [L2:10] FAIL  -                            10400 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 43/50] medium       #8   [L3:18] FAIL  no_tool                      33514 ms
+[ 44/50] medium       #9   [L4:25] FAIL  get_topic_details             5436 ms
+[ 45/50] medium       #10  [L4:25] FAIL  -                            10465 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 46/50] medium       #10  [L2:10] FAIL  get_topics                   32696 ms
+[ 47/50] medium       #10  [L1:5] PASS  look_around                   1703 ms
+[ 48/50] medium       #9   [L3:18] FAIL  get_topics                    2818 ms
+[ 49/50] medium       #10   FAIL  get_topic_details             7340 ms
+[ 50/50] medium       #10  [L3:18] FAIL  -                            10360 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+all:36       pass 0/10 (0%)  latency mean 10493 ms, median 10608 ms
+L1:5         pass 8/10 (80%)  latency mean 13211 ms, median 10354 ms
+L3:18        pass 3/10 (30%)  latency mean 9977 ms, median 2972 ms
+L2:10        pass 2/10 (20%)  latency mean 9912 ms, median 2588 ms
+L4:25        pass 4/10 (40%)  latency mean 15504 ms, median 5969 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q4_K_M/R2_a1/me
+dium__sweep/20261203-115243_llm_llama3.2-3b-instruct-q4_K_M
+[rosbot] Benchmark finished.

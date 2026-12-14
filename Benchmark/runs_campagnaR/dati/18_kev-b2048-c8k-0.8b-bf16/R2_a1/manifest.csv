@@ -1,0 +1,4 @@
+label,status,exit_code,started_at,ended_at,run_folder
+simple__sweep,done,0,2026-12-09T12:43:32,2026-12-09T12:50:51,/home/husarion/benchmarks/campagnaR/dati/18_kev-b2048-c8k-0.8b-bf16/R2_a1/simple__sweep/20261209-124336_s1_kev-b2048-c8k-0.8b-bf16
+medium__sweep,done,0,2026-12-09T12:50:51,2026-12-09T12:57:43,/home/husarion/benchmarks/campagnaR/dati/18_kev-b2048-c8k-0.8b-bf16/R2_a1/medium__sweep/20261209-125104_s1_kev-b2048-c8k-0.8b-bf16
+hard__sweep,done,0,2026-12-09T12:57:43,2026-12-09T13:04:20,/home/husarion/benchmarks/campagnaR/dati/18_kev-b2048-c8k-0.8b-bf16/R2_a1/hard__sweep/20261209-125747_s1_kev-b2048-c8k-0.8b-bf16

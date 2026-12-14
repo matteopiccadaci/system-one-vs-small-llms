@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+ext__sweep,done,0,2026-12-09T11:42:28,2026-12-09T11:57:46,/home/husarion/benchmarks/campagnaR/dati/17_tev1-0.8b-bf16/R1_a2/ext__sweep/20261209-114234_s1_tev1-0.8b-bf16

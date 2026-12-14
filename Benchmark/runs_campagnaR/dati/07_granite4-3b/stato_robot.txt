@@ -1,0 +1,116 @@
+== 2026-12-03 19:58:25 boot d7f1a8a864364988909d3d11d0620bc1 uptime 74 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         701        5828           1        1087        6822
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2018 89824 dockerd
+   3219 64436 python3
+   3221 60636 python3
+   3145 46984 python3
+   1553 44348 snapd
+   1648 41980 containerd
+   2078 40476 ros2
+   3008 39456 python3
+   3095 39432 python3
+   2077 35912 ollama
+   3271 30360 python3
+cpu-thermal 57187
+gpu-thermal 57406
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 57156
+soc1-thermal 57437
+soc2-thermal 55093
+tj-thermal 57875
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-03 20:58:52 boot 8a1594cddf594de5b755f5c0e971d585 uptime 81 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         573        5955           2        1088        6949
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2059 91048 dockerd
+   2999 46608 python3
+   1585 44704 snapd
+   1701 42996 containerd
+   2400 39692 caddy
+   2969 39528 python3
+   2607 39508 python3
+   2119 36236 ollama
+   3114 27008 foxglove_bridge
+    524 25676 multipathd
+   2133 23924 ros2
+cpu-thermal 55000
+gpu-thermal 55375
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 54656
+soc1-thermal 55062
+soc2-thermal 52968
+tj-thermal 55312
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-03 21:17:31 boot 0cfbbd3df6ab4b46b3340ee0b6fad817 uptime 77 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         561        5982           1        1072        6961
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2348 91216 dockerd
+   3276 46944 python3
+   3883 46944 python3
+   1891 44052 snapd
+   1995 42748 containerd
+   3233 39524 python3
+   2886 39504 python3
+   2677 39312 caddy
+   2419 35652 ollama
+   3388 27140 foxglove_bridge
+    523 25676 multipathd
+cpu-thermal 53781
+gpu-thermal 54437
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 53937
+soc1-thermal 54093
+soc2-thermal 51906
+tj-thermal 54187
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+== 2026-12-10 01:02:27 boot fd5c1455f113466896963e3ba6749e44 uptime 3259 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617        1693        4450           2        1473        5829
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2001 89980 dockerd
+   4207 71904 python3
+   4210 61304 python3
+   4461 55504 python3
+   2986 45988 python3
+   1549 43992 tailscaled
+   1552 42248 containerd
+   1447 40840 snapd
+   2471 40064 caddy
+   2062 39424 ros2
+   2956 38640 python3
+cpu-thermal 49125
+gpu-thermal 49218
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 49000
+soc1-thermal 48937
+soc2-thermal 47187
+tj-thermal 49281
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 

@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_name__sweep__names,done,0,2026-12-09T13:13:01,2026-12-09T13:19:43,/home/husarion/benchmarks/campagnaR/dati/18_kev-b2048-c8k-0.8b-bf16/R4_a1/tag-t1b_name__sweep__names/20261209-131305_s1_kev-b2048-c8k-0.8b-bf16

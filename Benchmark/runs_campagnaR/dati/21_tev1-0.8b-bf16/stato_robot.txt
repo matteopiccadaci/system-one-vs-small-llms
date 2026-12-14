@@ -1,0 +1,29 @@
+== 2026-12-10 00:09:26 boot fd5c1455f113466896963e3ba6749e44 uptime 78 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         612        5891           2        1113        6910
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2001 89924 dockerd
+   1549 48284 tailscaled
+   2986 46964 python3
+   1447 43816 snapd
+   1552 41572 containerd
+   2471 40536 caddy
+   2956 39556 python3
+   2841 39516 python3
+   2057 35908 ollama
+   2062 35720 ros2
+   3026 27060 foxglove_bridge
+cpu-thermal 58156
+gpu-thermal 59093
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 58343
+soc1-thermal 58593
+soc2-thermal 56312
+tj-thermal 58718
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 

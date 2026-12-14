@@ -1,0 +1,29 @@
+== 2026-12-03 09:35:04 boot be7dc63ec03644d1b0f78778e689648e uptime 73 s
+               total        used        free      shared  buff/cache   available
+Mem:            7617         653        5836           2        1128        6870
+Swap:            255           0         255
+    PID   RSS COMMAND
+   2114 91596 dockerd
+   3104 51196 python3
+   3006 46968 python3
+   3106 43616 python3
+   1625 42428 snapd
+   1727 41164 containerd
+   2180 40464 ros2
+   3040 39520 python3
+   2916 39500 python3
+   2720 39268 caddy
+   2176 36344 ollama
+cpu-thermal 51812
+gpu-thermal 51562
+cat: /sys/class/thermal/thermal_zone2/temp: Resource temporarily unavailable
+cv0-thermal 
+cat: /sys/class/thermal/thermal_zone3/temp: Resource temporarily unavailable
+cv1-thermal 
+cat: /sys/class/thermal/thermal_zone4/temp: Resource temporarily unavailable
+cv2-thermal 
+soc0-thermal 51250
+soc1-thermal 51437
+soc2-thermal 49500
+tj-thermal 51781
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 

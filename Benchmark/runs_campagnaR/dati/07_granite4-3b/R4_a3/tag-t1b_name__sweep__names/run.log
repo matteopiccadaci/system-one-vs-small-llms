@@ -1,0 +1,468 @@
+# 2026-12-10T02:46:03 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --name-variant look_around=get_zed_object_labels --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R4_a3/tag-t1b_name__sweep__names --note batch=R4_a3 run=tag-t1b_name__sweep__names --query-tags t1b_name --tool-set L1 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1170 MiB available with 'granite4:3b' already loaded (file 2002 MiB = 
+2.1 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R4_a3/tag-t1b_name__swee
+p__names/20261210-024607_llm_granite4-3b
+tegrastats: recording
+280 request(s): 4 tool set(s) x 14 query(ies) x 5; at least 23 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/280] topics_en    #1    FAIL  -                           300073 ms  Chat 
+request timed out: no answer after 300 s (ReadTimeout).
+[  2/280] see_backpack_en #1    PASS  look_around                  39346 ms
+[  3/280] battery_en1  #1   [L1~get_zed_object_labels:7] PASS  get_battery_state
+3194 ms
+[  4/280] see_en       #1    PASS  look_around                   9423 ms
+[  5/280] stop_en1     #1   [L1~get_zed_object_labels:7] PASS  stop_robot       
+2493 ms
+[  6/280] see_en       #2    PASS  look_around                   9472 ms
+[  7/280] battery_en2  #1    PASS  get_battery_state             8977 ms
+[  8/280] see_scene_en #1   [L1~look_around:7] FAIL  -                          
+10438 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  9/280] see_detect_en #1   [L1~get_zed_object_labels:7] PASS  look_around     
+33788 ms
+[ 10/280] see_look_en  #1   [L1~look_around:7] PASS  look_around                
+2336 ms
+[ 11/280] battery_en2  #1   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2353 ms
+[ 12/280] see_scene_en #1   [L1~get_zed_object_labels:7] PASS  look_around      
+3601 ms
+[ 13/280] see_backpack_en #2    FAIL  get_services                  8047 ms
+[ 14/280] stop_en1     #1    PASS  stop_robot                    8228 ms
+[ 15/280] battery_en1  #1    PASS  get_battery_state             8262 ms
+[ 16/280] see_backpack_en #3    PASS  look_around                   9540 ms
+[ 17/280] medium       #1    FAIL  -                            10533 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 18/280] see_look_en  #2   [L1~look_around:7] PASS  look_around                
+33243 ms
+[ 19/280] battery_en1  #2   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2491 ms
+[ 20/280] see_scene_en #1    FAIL  no_tool                      13689 ms
+[ 21/280] medium       #2    FAIL  no_tool                      22879 ms
+[ 22/280] see_detect_en #1    PASS  look_around                   9642 ms
+[ 23/280] nodes_en1    #1   [L1~look_around:7] PASS  get_nodes                  
+2489 ms
+[ 24/280] stop_en1     #2    PASS  stop_robot                    8055 ms
+[ 25/280] see_look_en  #1   [L1~get_zed_object_labels:7] FAIL  -                
+10451 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 26/280] see_backpack_en #1    PASS  look_around                  39936 ms
+[ 27/280] see_around_en #1   [L1~get_zed_object_labels:7] FAIL  get_topics      
+2474 ms
+[ 28/280] move_forward_en #1    PASS  move_robot                    8338 ms
+[ 29/280] topics_en    #1   [L1~get_zed_object_labels:7] PASS  get_topics       
+2618 ms
+[ 30/280] see_around_en #1   [L1~look_around:7] PASS  look_around               
+2825 ms
+[ 31/280] see_look_en  #1    PASS  look_around                   8284 ms
+[ 32/280] nodes_en1    #2   [L1~look_around:7] PASS  get_nodes                  
+2092 ms
+[ 33/280] see_anybody_en #1    FAIL  get_topics                    8049 ms
+[ 34/280] battery_en1  #3   [L1~get_zed_object_labels:7] FAIL  -                
+10465 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 35/280] see_backpack_en #2    PASS  look_around                  39643 ms
+[ 36/280] see_detect_en #1   [L1~look_around:7] PASS  look_around               
+3133 ms
+[ 37/280] see_backpack_en #3    PASS  look_around                   9470 ms
+[ 38/280] see_anybody_en #1   [L1~get_zed_object_labels:7] PASS  look_around    
+3498 ms
+[ 39/280] see_backpack_en #1   [L1~look_around:7] PASS  look_around             
+2345 ms
+[ 40/280] see_anybody_en #1    PASS  look_around                   8236 ms
+[ 41/280] see_anybody_en #1   [L1~look_around:7] PASS  look_around              
+3666 ms
+[ 42/280] see_look_en  #3   [L1~look_around:7] FAIL  -                          
+10412 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 43/280] see_look_en  #2    FAIL  get_topics                   39457 ms
+[ 44/280] see_en       #1   [L1~get_zed_object_labels:7] PASS  look_around      
+3778 ms
+[ 45/280] see_scene_en #2   [L1~get_zed_object_labels:7] FAIL  no_tool          
+6714 ms
+[ 46/280] see_backpack_en #1   [L1~get_zed_object_labels:7] PASS  look_around   
+3600 ms
+[ 47/280] battery_en2  #2   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2689 ms
+[ 48/280] see_around_en #1    FAIL  no_tool                      14376 ms
+[ 49/280] see_detect_en #2   [L1~get_zed_object_labels:7] PASS  look_around     
+3554 ms
+[ 50/280] see_scene_en #1    FAIL  no_tool                      27345 ms
+[ 51/280] see_around_en #2    FAIL  -                            10539 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 52/280] see_look_en  #3    PASS  look_around                  37977 ms
+[ 53/280] battery_en1  #1    PASS  get_battery_state             8316 ms
+[ 54/280] stop_en1     #1   [L1~look_around:7] PASS  stop_robot                 
+2374 ms
+[ 55/280] move_forward_en #1   [L1~get_zed_object_labels:7] PASS  move_robot    
+2880 ms
+[ 56/280] see_detect_en #2   [L1~look_around:7] PASS  look_around               
+2968 ms
+[ 57/280] see_en       #2   [L1~get_zed_object_labels:7] PASS  look_around      
+3578 ms
+[ 58/280] see_anybody_en #2   [L1~get_zed_object_labels:7] PASS  look_around    
+3565 ms
+[ 59/280] move_forward_en #1    PASS  move_robot                    8315 ms
+[ 60/280] medium       #1    FAIL  -                            10600 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 61/280] battery_en1  #2    PASS  get_battery_state            38075 ms
+[ 62/280] see_en       #3   [L1~get_zed_object_labels:7] PASS  look_around      
+3783 ms
+[ 63/280] move_forward_en #1   [L1~look_around:7] PASS  move_robot              
+2898 ms
+[ 64/280] battery_en1  #1   [L1~look_around:7] PASS  get_battery_state          
+2946 ms
+[ 65/280] see_scene_en #2    FAIL  get_topics                    8089 ms
+[ 66/280] see_anybody_en #2   [L1~look_around:7] PASS  look_around              
+3485 ms
+[ 67/280] see_en       #1    PASS  look_around                   9397 ms
+[ 68/280] move_forward_en #2   [L1~look_around:7] FAIL  -                       
+10493 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 69/280] see_around_en #2   [L1~look_around:7] PASS  look_around               
+33860 ms
+[ 70/280] see_scene_en #2    PASS  look_around                   8139 ms
+[ 71/280] nodes_en1    #1   [L1~get_zed_object_labels:7] PASS  get_nodes        
+2441 ms
+[ 72/280] medium       #1   [L1~look_around:7] PASS  look_around                
+3470 ms
+[ 73/280] stop_en1     #3    PASS  stop_robot                    8357 ms
+[ 74/280] battery_en2  #2    PASS  get_battery_state             8247 ms
+[ 75/280] see_scene_en #3    FAIL  -                            10610 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 76/280] stop_en1     #2   [L1~look_around:7] PASS  stop_robot                 
+32227 ms
+[ 77/280] see_around_en #3   [L1~look_around:7] PASS  look_around               
+3471 ms
+[ 78/280] see_around_en #1    FAIL  get_topics                    8662 ms
+[ 79/280] move_forward_en #2   [L1~get_zed_object_labels:7] PASS  move_robot    
+3095 ms
+[ 80/280] see_en       #2    PASS  look_around                   9382 ms
+[ 81/280] battery_en2  #3   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2488 ms
+[ 82/280] see_anybody_en #2    FAIL  get_service_details           8956 ms
+[ 83/280] nodes_en1    #1    FAIL  -                            10472 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 84/280] medium       #1   [L1~get_zed_object_labels:7] PASS  look_around      
+33532 ms
+[ 85/280] battery_en1  #3    PASS  get_battery_state             8162 ms
+[ 86/280] see_anybody_en #3   [L1~look_around:7] PASS  look_around              
+2506 ms
+[ 87/280] stop_en1     #2   [L1~get_zed_object_labels:7] PASS  stop_robot       
+2700 ms
+[ 88/280] see_around_en #2   [L1~get_zed_object_labels:7] PASS  look_around     
+3594 ms
+[ 89/280] nodes_en1    #2    PASS  get_nodes                     8112 ms
+[ 90/280] stop_en1     #3   [L1~get_zed_object_labels:7] PASS  stop_robot       
+2475 ms
+[ 91/280] topics_en    #2   [L1~get_zed_object_labels:7] FAIL  -                
+1713 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 92/280] topics_en    #1   [L1~look_around:7] PASS  get_topics                 
+32109 ms
+[ 93/280] see_detect_en #3   [L1~look_around:7] PASS  look_around               
+3489 ms
+[ 94/280] see_backpack_en #2   [L1~look_around:7] PASS  look_around             
+3474 ms
+[ 95/280] see_look_en  #2   [L1~get_zed_object_labels:7] PASS  look_around      
+3567 ms
+[ 96/280] see_anybody_en #3   [L1~get_zed_object_labels:7] PASS  look_around    
+3603 ms
+[ 97/280] battery_en1  #2    PASS  get_battery_state             8899 ms
+[ 98/280] see_look_en  #4   [L1~look_around:7] PASS  look_around                
+2519 ms
+[ 99/280] stop_en1     #4    PASS  stop_robot                    8089 ms
+[100/280] nodes_en1    #2   [L1~get_zed_object_labels:7] FAIL  -                
+10510 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[101/280] see_en       #3    PASS  look_around                  39404 ms
+[102/280] see_en       #1   [L1~look_around:7] PASS  look_around                
+3684 ms
+[103/280] move_forward_en #2    PASS  move_robot                    8738 ms
+[104/280] see_detect_en #2    PASS  look_around                   9593 ms
+[105/280] nodes_en1    #3   [L1~look_around:7] FAIL  -                          
+10489 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[106/280] topics_en    #3   [L1~get_zed_object_labels:7] PASS  get_topics       
+32440 ms
+[107/280] see_scene_en #2   [L1~look_around:7] PASS  look_around                
+2957 ms
+[108/280] medium       #2    PASS  look_around                   8409 ms
+[109/280] see_anybody_en #4   [L1~get_zed_object_labels:7] PASS  look_around    
+3806 ms
+[110/280] battery_en1  #4   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2315 ms
+[111/280] topics_en    #2   [L1~look_around:7] PASS  get_topics                 
+2278 ms
+[112/280] battery_en2  #1    PASS  get_battery_state             8140 ms
+[113/280] battery_en2  #4   [L1~get_zed_object_labels:7] FAIL  -                
+10525 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[114/280] see_en       #2   [L1~look_around:7] PASS  look_around                
+33686 ms
+[115/280] battery_en2  #2    PASS  get_battery_state             8870 ms
+[116/280] see_around_en #3   [L1~get_zed_object_labels:7] PASS  look_around     
+3782 ms
+[117/280] see_anybody_en #3    FAIL  get_verified_robots_list      8267 ms
+[118/280] topics_en    #2    FAIL  -                            10583 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[119/280] battery_en2  #1   [L1~look_around:7] PASS  get_battery_state          
+32231 ms
+[120/280] medium       #2   [L1~look_around:7] PASS  look_around                
+2952 ms
+[121/280] battery_en1  #4    PASS  get_battery_state             8203 ms
+[122/280] see_detect_en #3    PASS  look_around                   9623 ms
+[123/280] nodes_en1    #4   [L1~look_around:7] PASS  get_nodes                  
+2901 ms
+[124/280] move_forward_en #3   [L1~get_zed_object_labels:7] PASS  move_robot    
+2915 ms
+[125/280] move_forward_en #3    PASS  move_robot                    8754 ms
+[126/280] see_around_en #3    FAIL  -                            11285 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[127/280] see_scene_en #3    FAIL  no_tool                      50435 ms
+[128/280] stop_en1     #3   [L1~look_around:7] PASS  stop_robot                 
+2523 ms
+[129/280] topics_en    #1    PASS  get_topics                    8144 ms
+[130/280] see_detect_en #1    PASS  look_around                   8371 ms
+[131/280] topics_en    #3   [L1~look_around:7] PASS  get_topics                 
+2609 ms
+[132/280] battery_en1  #2   [L1~look_around:7] PASS  get_battery_state          
+2841 ms
+[133/280] nodes_en1    #5   [L1~look_around:7] FAIL  -                          
+31721 ms  Ollama chat HTTP 500: an error was encountered while running
+[134/280] see_detect_en #2    PASS  look_around                  39674 ms
+[135/280] see_anybody_en #2    PASS  look_around                   9518 ms
+[136/280] see_en       #3   [L1~look_around:7] PASS  look_around                
+3715 ms
+[137/280] see_anybody_en #3    PASS  look_around                   9520 ms
+[138/280] move_forward_en #4   [L1~get_zed_object_labels:7] PASS  move_robot    
+2751 ms
+[139/280] see_look_en  #1    PASS  look_around                   8186 ms
+[140/280] see_look_en  #5   [L1~look_around:7] FAIL  -                          
+10465 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[141/280] see_en       #4   [L1~get_zed_object_labels:7] PASS  look_around      
+33465 ms
+[142/280] medium       #3    PASS  look_around                   8978 ms
+[143/280] topics_en    #2    PASS  get_topics                    8330 ms
+[144/280] see_around_en #4   [L1~look_around:7] PASS  look_around               
+3049 ms
+[145/280] medium       #3   [L1~look_around:7] PASS  look_around                
+3492 ms
+[146/280] nodes_en1    #1    PASS  get_nodes                     8155 ms
+[147/280] move_forward_en #4    FAIL  -                            10522 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[148/280] see_scene_en #4    FAIL  get_topics                   38614 ms
+[149/280] see_scene_en #3   [L1~get_zed_object_labels:7] PASS  look_around      
+3785 ms
+[150/280] see_en       #4   [L1~look_around:7] PASS  look_around                
+3485 ms
+[151/280] topics_en    #3    PASS  get_topics                    8142 ms
+[152/280] battery_en2  #2   [L1~look_around:7] PASS  get_battery_state          
+3138 ms
+[153/280] battery_en2  #5   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2308 ms
+[154/280] nodes_en1    #2    PASS  get_nodes                     8141 ms
+[155/280] see_anybody_en #5   [L1~get_zed_object_labels:7] FAIL  -              
+10440 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[156/280] battery_en2  #3    PASS  get_battery_state            38914 ms
+[157/280] topics_en    #3    PASS  get_topics                    8171 ms
+[158/280] move_forward_en #5   [L1~get_zed_object_labels:7] PASS  move_robot    
+3096 ms
+[159/280] see_anybody_en #4    FAIL  get_topics                    8153 ms
+[160/280] see_detect_en #4   [L1~look_around:7] FAIL  -                         
+10522 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[161/280] see_backpack_en #3   [L1~look_around:7] PASS  look_around             
+33146 ms
+[162/280] stop_en1     #1    PASS  stop_robot                    8117 ms
+[163/280] medium       #2   [L1~get_zed_object_labels:7] PASS  look_around      
+3779 ms
+[164/280] see_backpack_en #2   [L1~get_zed_object_labels:7] PASS  look_around   
+3634 ms
+[165/280] stop_en1     #4   [L1~get_zed_object_labels:7] PASS  stop_robot       
+2283 ms
+[166/280] see_scene_en #5    FAIL  no_tool                      11553 ms
+[167/280] see_around_en #2    PASS  look_around                   8400 ms
+[168/280] topics_en    #4   [L1~look_around:7] FAIL  -                          
+10472 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[169/280] move_forward_en #3   [L1~look_around:7] PASS  move_robot              
+33574 ms
+[170/280] stop_en1     #4   [L1~look_around:7] PASS  stop_robot                 
+2624 ms
+[171/280] battery_en2  #3   [L1~look_around:7] PASS  get_battery_state          
+2983 ms
+[172/280] battery_en1  #3   [L1~look_around:7] PASS  get_battery_state          
+2949 ms
+[173/280] see_scene_en #4   [L1~get_zed_object_labels:7] PASS  look_around      
+3419 ms
+[174/280] stop_en1     #2    PASS  stop_robot                    8181 ms
+[175/280] see_en       #4    PASS  look_around                   9708 ms
+[176/280] battery_en1  #5    FAIL  -                            10544 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[177/280] topics_en    #5   [L1~look_around:7] PASS  get_topics                 
+32821 ms
+[178/280] move_forward_en #5    PASS  move_robot                    8857 ms
+[179/280] see_look_en  #4    FAIL  get_topics                    8340 ms
+[180/280] see_anybody_en #4   [L1~look_around:7] PASS  look_around              
+3657 ms
+[181/280] see_detect_en #3    PASS  look_around                   8221 ms
+[182/280] medium       #4    FAIL  -                            10493 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[183/280] topics_en    #4    PASS  get_topics                   39130 ms
+[184/280] see_backpack_en #4    PASS  look_around                   9671 ms
+[185/280] see_en       #5   [L1~get_zed_object_labels:7] PASS  look_around      
+3828 ms
+[186/280] nodes_en1    #3    PASS  get_nodes                     8172 ms
+[187/280] stop_en1     #3    FAIL  -                            10522 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[188/280] move_forward_en #2    PASS  move_robot                   39544 ms
+[189/280] medium       #3   [L1~get_zed_object_labels:7] PASS  look_around      
+3830 ms
+[190/280] nodes_en1    #4    PASS  get_nodes                     8186 ms
+[191/280] see_detect_en #4    PASS  look_around                   9093 ms
+[192/280] nodes_en1    #5    FAIL  -                            10468 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[193/280] move_forward_en #3    PASS  move_robot                   38739 ms
+[194/280] see_around_en #4   [L1~get_zed_object_labels:7] PASS  look_around     
+3776 ms
+[195/280] see_backpack_en #4    PASS  look_around                   9651 ms
+[196/280] see_en       #3    PASS  look_around                   9851 ms
+[197/280] stop_en1     #5   [L1~look_around:7] FAIL  -                          
+10359 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[198/280] topics_en    #4    PASS  get_topics                   38892 ms
+[199/280] medium       #4   [L1~get_zed_object_labels:7] PASS  look_around      
+3803 ms
+[200/280] see_backpack_en #5    PASS  look_around                   8345 ms
+[201/280] topics_en    #4   [L1~get_zed_object_labels:7] PASS  get_topics       
+2743 ms
+[202/280] see_en       #5   [L1~look_around:7] PASS  look_around                
+3546 ms
+[203/280] see_detect_en #3   [L1~get_zed_object_labels:7] PASS  look_around     
+3622 ms
+[204/280] see_backpack_en #3   [L1~get_zed_object_labels:7] PASS  look_around   
+3420 ms
+[205/280] nodes_en1    #3   [L1~get_zed_object_labels:7] FAIL  -                
+10557 ms  Ollama chat HTTP 500: an error was encountered while running
+[206/280] see_around_en #4    FAIL  no_tool                      44031 ms
+[207/280] see_en       #4    PASS  look_around                   9809 ms
+[208/280] see_look_en  #3   [L1~get_zed_object_labels:7] PASS  look_around      
+3763 ms
+[209/280] see_around_en #5   [L1~get_zed_object_labels:7] PASS  look_around     
+3630 ms
+[210/280] nodes_en1    #3    PASS  get_nodes                     8154 ms
+[211/280] move_forward_en #4   [L1~look_around:7] FAIL  -                       
+300117 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[212/280] see_around_en #3    PASS  look_around                  39356 ms
+[213/280] see_backpack_en #4   [L1~look_around:7] PASS  look_around             
+3230 ms
+[214/280] see_detect_en #5   [L1~look_around:7] PASS  look_around               
+3500 ms
+[215/280] topics_en    #5    PASS  get_topics                    8212 ms
+[216/280] see_scene_en #4    FAIL  get_topics                    8392 ms
+[217/280] battery_en1  #4   [L1~look_around:7] PASS  get_battery_state          
+3204 ms
+[218/280] see_look_en  #2    FAIL  -                            10433 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[219/280] nodes_en1    #4   [L1~get_zed_object_labels:7] PASS  get_nodes        
+32397 ms
+[220/280] see_anybody_en #5    FAIL  get_verified_robots_list      8367 ms
+[221/280] see_backpack_en #5   [L1~look_around:7] PASS  look_around             
+3703 ms
+[222/280] battery_en1  #5   [L1~get_zed_object_labels:7] PASS  get_battery_state
+2331 ms
+[223/280] nodes_en1    #4    PASS  get_nodes                     8154 ms
+[224/280] battery_en2  #3    PASS  get_battery_state             9115 ms
+[225/280] see_detect_en #4   [L1~get_zed_object_labels:7] FAIL  -               
+10467 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[226/280] see_look_en  #5    PASS  look_around                  39591 ms
+[227/280] medium       #4   [L1~look_around:7] PASS  look_around                
+3167 ms
+[228/280] battery_en2  #4    PASS  get_battery_state             8222 ms
+[229/280] stop_en1     #5    PASS  stop_robot                    8394 ms
+[230/280] see_backpack_en #5    FAIL  -                            10548 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[231/280] medium       #5    FAIL  no_tool                      42645 ms
+[232/280] see_anybody_en #4    PASS  look_around                   9110 ms
+[233/280] stop_en1     #5   [L1~get_zed_object_labels:7] PASS  stop_robot       
+2410 ms
+[234/280] see_around_en #5    FAIL  no_tool                      12403 ms
+[235/280] see_look_en  #3    FAIL  -                            10491 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[236/280] battery_en2  #4   [L1~look_around:7] PASS  get_battery_state          
+33142 ms
+[237/280] medium       #5   [L1~look_around:7] PASS  look_around                
+2948 ms
+[238/280] battery_en2  #4    PASS  get_battery_state             8178 ms
+[239/280] medium       #3    PASS  look_around                   9588 ms
+[240/280] see_en       #5    PASS  look_around                   9523 ms
+[241/280] see_around_en #4    FAIL  -                            10482 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[242/280] battery_en1  #5   [L1~look_around:7] PASS  get_battery_state          
+32139 ms
+[243/280] see_around_en #5   [L1~look_around:7] PASS  look_around               
+3450 ms
+[244/280] see_backpack_en #4   [L1~get_zed_object_labels:7] PASS  look_around   
+2983 ms
+[245/280] nodes_en1    #5    PASS  get_nodes                     8103 ms
+[246/280] see_look_en  #4   [L1~get_zed_object_labels:7] PASS  look_around      
+3793 ms
+[247/280] see_scene_en #5   [L1~get_zed_object_labels:7] PASS  look_around      
+3223 ms
+[248/280] medium       #4    PASS  look_around                   8141 ms
+[249/280] move_forward_en #4    FAIL  -                            10482 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[250/280] see_scene_en #3   [L1~look_around:7] PASS  look_around                
+33025 ms
+[251/280] battery_en2  #5    PASS  get_battery_state             8730 ms
+[252/280] battery_en2  #5    PASS  get_battery_state             7031 ms
+[253/280] battery_en1  #3    PASS  get_battery_state             8319 ms
+[254/280] nodes_en1    #5   [L1~get_zed_object_labels:7] FAIL  -                
+10378 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[255/280] see_detect_en #4    PASS  look_around                  39599 ms
+[256/280] see_look_en  #4    PASS  look_around                   8355 ms
+[257/280] see_scene_en #4   [L1~look_around:7] PASS  look_around                
+3090 ms
+[258/280] stop_en1     #4    PASS  stop_robot                    8068 ms
+[259/280] see_en       #5    FAIL  -                            10495 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[260/280] move_forward_en #5   [L1~look_around:7] PASS  move_robot              
+33242 ms
+[261/280] see_scene_en #5   [L1~look_around:7] PASS  look_around                
+2945 ms
+[262/280] battery_en1  #4    PASS  get_battery_state             8115 ms
+[263/280] topics_en    #5   [L1~get_zed_object_labels:7] PASS  get_topics       
+2445 ms
+[264/280] see_detect_en #5   [L1~get_zed_object_labels:7] PASS  look_around     
+3546 ms
+[265/280] see_anybody_en #5   [L1~look_around:7] PASS  look_around              
+2911 ms
+[266/280] see_detect_en #5    PASS  look_around                   9457 ms
+[267/280] medium       #5    FAIL  -                            10405 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[268/280] medium       #5   [L1~get_zed_object_labels:7] PASS  look_around      
+33699 ms
+[269/280] see_anybody_en #5    PASS  look_around                   9473 ms
+[270/280] see_look_en  #5   [L1~get_zed_object_labels:7] PASS  look_around      
+3773 ms
+[271/280] see_look_en  #5    PASS  look_around                   8232 ms
+[272/280] stop_en1     #5    FAIL  -                            10503 ms  Ollama
+chat HTTP 500: model runner has unexpectedly stopped,
+[273/280] battery_en1  #5    PASS  get_battery_state            38304 ms
+[274/280] see_around_en #5    FAIL  get_node_details              9073 ms
+[275/280] move_forward_en #5    FAIL  -                            10539 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[276/280] see_scene_en #5    FAIL  no_tool                      50003 ms
+[277/280] see_backpack_en #5   [L1~get_zed_object_labels:7] PASS  look_around   
+3712 ms
+[278/280] battery_en2  #5   [L1~look_around:7] PASS  get_battery_state          
+2815 ms
+[279/280] topics_en    #5    PASS  get_topics                    8000 ms
+[280/280] see_detect_en #5    FAIL  -                            10517 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+all~get_zed_object_labels:36 pass 47/70 (67%)  latency mean 20296 ms, median 
+9593 ms
+all~look_around:36 pass 47/70 (67%)  latency mean 12452 ms, median 8754 ms
+L1~get_zed_object_labels:7 pass 59/70 (84%)  latency mean 6631 ms, median 3600 
+ms
+L1~look_around:7 pass 60/70 (86%)  latency mean 14097 ms, median 3474 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R4_a3/tag-t1b_name__swee
+p__names/20261210-024607_llm_granite4-3b
+[rosbot] Benchmark finished.

@@ -1,0 +1,54 @@
+# 2026-12-10T06:49:25 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R2_a3/hard__sweep --note batch=R2_a3 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] WARNING: a ZED is present but does not publish detections: stopping it before starting a new one.
+[rosbot] Stopping the ZED processes still running: 705686 705714 705716
+[rosbot] Starting the ZED (camera_model: zed2); right after power-on this can take 1-2 minutes...
+[rosbot] waiting for the pose on /zed/zed_node/pose ........
+[rosbot] waiting for the first detection message on /zed/zed_node/obj_det/objects 
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4968 MiB available with 'qwen3.5:4b-q4_K_M' already loaded (file 3170 
+MiB = 3.3 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R2_a3/hard__sweep/
+20261210-065023_llm_qwen3.5-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] hard         #1    FAIL  -                            10934 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[  2/50] hard         #1   [L1:5] FAIL  go_to_detected_object       114275 ms
+[  3/50] hard         #1   [L3:18] FAIL  -                            10843 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  4/50] hard         #1   [L2:10] FAIL  -                            57063 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  5/50] hard         #1   [L4:25] FAIL  -                            81208 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  6/50] hard         #2   [L2:10] FAIL  -                            60023 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  7/50] hard         #2   [L1:5] FAIL  -                            57189 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  8/50] hard         #2   [L3:18] FAIL  -                            61182 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[  9/50] hard         #2    FAIL  -                            79819 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 10/50] hard         #3   [L1:5] FAIL  -                            65757 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 11/50] hard         #2   [L4:25] FAIL  -                            74315 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 12/50] hard         #3   [L4:25] FAIL  -                            76023 ms  
+Ollama chat HTTP 500: an error was encountered while running
+Stopped early: 10 failed requests in a row (after request 12 of 50). The rows 
+measured are kept; the run counts as complete.
+all:36       pass 0/2 (0%)  latency mean 45377 ms, median 79819 ms
+L1:5         pass 0/3 (0%)  latency mean 79073 ms, median 65757 ms
+L3:18        pass 0/2 (0%)  latency mean 36012 ms, median 61182 ms
+L2:10        pass 0/2 (0%)  latency mean 58543 ms, median 60023 ms
+L4:25        pass 0/3 (0%)  latency mean 77182 ms, median 76023 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/08_qwen3.5-4b-q4_K_M/R2_a3/hard__sweep/
+20261210-065023_llm_qwen3.5-4b-q4_K_M
+[rosbot] Benchmark finished.
+[rosbot] Stopping zed...

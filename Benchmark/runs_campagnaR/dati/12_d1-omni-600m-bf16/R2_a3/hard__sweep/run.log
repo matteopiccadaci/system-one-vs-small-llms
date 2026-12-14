@@ -1,0 +1,55 @@
+# 2026-12-10T18:52:30 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/12_d1-omni-600m-bf16/R2_a3/hard__sweep --note batch=R2_a3 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] WARNING: a ZED is present but does not publish detections: stopping it before starting a new one.
+[rosbot] Stopping the ZED processes still running: 23492 23520 23522
+[rosbot] Starting the ZED (camera_model: zed2); right after power-on this can take 1-2 minutes...
+[rosbot] waiting for the pose on /zed/zed_node/pose ......
+[rosbot] waiting for the first detection message on /zed/zed_node/obj_det/objects 
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4843 MiB available; 'd1-omni:600m-bf16' needs about 1666 MiB (file 1151 
+MiB = 1.2 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/12_d1-omni-600m-bf16/R2_a3/hard__sweep/
+20261210-185313_s1_d1-omni-600m-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: llama-server process has terminated: 
+llama_init_from_model: model default pooling_type is [-1], but [0] was 
+specified: llama_init_from_model: model default pooling_type is [-1], but [0] 
+was specified
+[  1/50] hard         #1    FAIL  -                            14566 ms  System 
+One HTTP 500: llama-server process has terminated: ll
+[  2/50] hard         #1   [L1:5] FAIL  -                            12763 ms  
+System One HTTP 500: llama-server process has terminated: ll
+[  3/50] hard         #1   [L3:18] FAIL  -                            12548 ms  
+System One HTTP 500: llama-server process has terminated: ll
+[  4/50] hard         #1   [L2:10] FAIL  -                            12300 ms  
+System One HTTP 500: llama-server process has terminated: ll
+[  5/50] hard         #1   [L4:25] FAIL  -                            12392 ms  
+System One HTTP 500: llama-server process has terminated: ll
+[  6/50] hard         #2   [L2:10] FAIL  -                            12535 ms  
+System One HTTP 500: llama-server process has terminated: ll
+[  7/50] hard         #2   [L1:5] FAIL  -                            12562 ms  
+System One HTTP 500: llama-server process has terminated: ll
+[  8/50] hard         #2   [L3:18] FAIL  -                            12550 ms  
+System One HTTP 500: llama-server process has terminated: ll
+[  9/50] hard         #2    FAIL  -                            12306 ms  System 
+One HTTP 500: llama-server process has terminated: ll
+[ 10/50] hard         #3   [L1:5] FAIL  -                            12310 ms  
+System One HTTP 500: llama-server process has terminated: ll
+Stopped early: 10 failed requests in a row (after request 10 of 50). The rows 
+measured are kept; the run counts as complete.
+all:36       pass 0/2 (0%)  latency mean 13436 ms, median 14566 ms
+L1:5         pass 0/3 (0%)  latency mean 12545 ms, median 12562 ms
+L3:18        pass 0/2 (0%)  latency mean 12549 ms, median 12550 ms
+L2:10        pass 0/2 (0%)  latency mean 12417 ms, median 12535 ms
+L4:25        pass 0/1 (0%)  latency mean 12392 ms, median 12392 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/12_d1-omni-600m-bf16/R2_a3/hard__sweep/
+20261210-185313_s1_d1-omni-600m-bf16
+[rosbot] Benchmark finished.
+[rosbot] Stopping zed...

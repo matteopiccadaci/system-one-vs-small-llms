@@ -1,0 +1,161 @@
+# 2026-12-11T06:04:38 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 5 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --schema-variants server enum --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R5_a3/tag-t1b_schema__sweep__schemas --note batch=R5_a3 run=tag-t1b_schema__sweep__schemas --query-tags t1b_schema --tool-set L1 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4627 MiB available with 'nemotron-3-nano:4b-q4_K_M' already loaded (file
+2706 MiB = 2.8 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R5_a3/tag-
+t1b_schema__sweep__schemas/20261211-060442_llm_nemotron-3-nano-4b-q4_K_M
+tegrastats: recording
+80 request(s): 4 tool set(s) x 4 query(ies) x 5; at least 7 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/80] goto_suitcase_en #1    FAIL  go_to_detected_robot         24485 ms  
+Unknown tool: go_to_detected_robot
+[  2/80] hard         #1    FAIL  go_to_detected_object        25884 ms
+[  3/80] hard         #2    FAIL  -                            11097 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[  4/80] goto_backpack_en #1    FAIL  look_around                  57467 ms
+[  5/80] hard         #1   [L1~enum:5] PASS  go_to_detected_object         8058 
+ms
+[  6/80] goto_backpack_en #1   [L1~enum:5] FAIL  look_around                   
+7874 ms
+[  7/80] goto_person_en #1    FAIL  -                            11012 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  8/80] goto_backpack_en #1   [L1~server:5] FAIL  look_around                  
+43836 ms
+[  9/80] goto_person_en #2    FAIL  no_tool                      19205 ms
+[ 10/80] hard         #3    FAIL  look_around                  21908 ms
+[ 11/80] goto_suitcase_en #1    FAIL  -                            10706 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 12/80] goto_person_en #1   [L1~server:5] PASS  go_to_detected_object        
+44903 ms
+[ 13/80] goto_suitcase_en #1   [L1~enum:5] PASS  go_to_detected_object        
+10354 ms
+[ 14/80] goto_person_en #1   [L1~enum:5] PASS  go_to_detected_object         
+9778 ms
+[ 15/80] hard         #1   [L1~server:5] FAIL  go_to_detected_object         
+9995 ms
+[ 16/80] goto_backpack_en #2   [L1~server:5] FAIL  -                            
+10455 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 17/80] goto_backpack_en #2    FAIL  look_around                  55022 ms
+[ 18/80] goto_suitcase_en #2    FAIL  no_tool                      26217 ms
+[ 19/80] hard         #1    FAIL  -                            23471 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 20/80] goto_suitcase_en #1   [L1~server:5] PASS  go_to_detected_object        
+47455 ms
+[ 21/80] goto_person_en #1    FAIL  look_around                  18253 ms
+[ 22/80] hard         #2   [L1~server:5] FAIL  -                            
+10542 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 23/80] goto_suitcase_en #2    PASS  go_to_detected_object        56628 ms
+[ 24/80] goto_backpack_en #1    FAIL  look_around                  27029 ms
+[ 25/80] hard         #2   [L1~enum:5] FAIL  -                            10422 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 26/80] goto_person_en #2   [L1~server:5] FAIL  look_around                  
+43657 ms
+[ 27/80] goto_backpack_en #3   [L1~server:5] FAIL  look_around                  
+7501 ms
+[ 28/80] hard         #2    FAIL  -                            23305 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 29/80] goto_person_en #2   [L1~enum:5] PASS  go_to_detected_object        
+43883 ms
+[ 30/80] goto_suitcase_en #2   [L1~server:5] PASS  go_to_detected_object        
+14624 ms
+[ 31/80] goto_suitcase_en #3    FAIL  -                            10720 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 32/80] goto_backpack_en #2    FAIL  move_robot                   61841 ms
+[ 33/80] goto_person_en #3   [L1~enum:5] FAIL  -                            
+12445 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 34/80] goto_suitcase_en #3    PASS  go_to_detected_object        55741 ms
+[ 35/80] hard         #3   [L1~server:5] FAIL  -                            
+10476 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 36/80] hard         #4   [L1~server:5] FAIL  look_around                  
+52877 ms
+[ 37/80] goto_suitcase_en #3   [L1~server:5] FAIL  -                            
+12248 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 38/80] goto_suitcase_en #4    FAIL  no_tool                      56398 ms
+[ 39/80] goto_person_en #4   [L1~enum:5] FAIL  -                            
+10458 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 40/80] goto_suitcase_en #5    PASS  go_to_detected_object        59374 ms
+[ 41/80] goto_person_en #2    FAIL  -                            10521 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 42/80] goto_backpack_en #4   [L1~server:5] FAIL  look_around                  
+43849 ms
+[ 43/80] hard         #4    FAIL  -                            10520 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 44/80] goto_suitcase_en #2   [L1~enum:5] PASS  go_to_detected_object        
+43750 ms
+[ 45/80] hard         #3   [L1~enum:5] FAIL  -                            10360 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 46/80] goto_person_en #3    PASS  go_to_detected_object        59244 ms
+[ 47/80] hard         #4   [L1~enum:5] FAIL  -                            10332 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 48/80] goto_backpack_en #3    FAIL  look_around                  57129 ms
+[ 49/80] goto_suitcase_en #3   [L1~enum:5] FAIL  -                           
+300054 ms  Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 50/80] goto_backpack_en #2   [L1~enum:5] FAIL  look_around                  
+45210 ms
+[ 51/80] hard         #5   [L1~enum:5] PASS  go_to_detected_object        10038 
+ms
+[ 52/80] hard         #5    FAIL  go_to_detected_object        48636 ms
+[ 53/80] hard         #5   [L1~server:5] FAIL  -                            
+85160 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 54/80] goto_person_en #3    PASS  go_to_detected_object        58524 ms
+[ 55/80] goto_person_en #3   [L1~server:5] PASS  go_to_detected_object         
+8539 ms
+[ 56/80] goto_suitcase_en #4   [L1~server:5] FAIL  -                            
+10451 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 57/80] goto_person_en #4   [L1~server:5] PASS  go_to_detected_object        
+47161 ms
+[ 58/80] goto_suitcase_en #4    PASS  go_to_detected_object        27879 ms
+[ 59/80] goto_backpack_en #3    FAIL  -                            10602 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 60/80] goto_backpack_en #4    PASS  go_to_detected_object        59576 ms
+[ 61/80] goto_backpack_en #5    FAIL  no_tool                      26006 ms
+[ 62/80] goto_backpack_en #3   [L1~enum:5] FAIL  -                            
+10410 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 63/80] goto_suitcase_en #5    FAIL  go_go_goal                   55601 ms  
+Unknown tool: go_go_goal
+[ 64/80] goto_backpack_en #4   [L1~enum:5] FAIL  -                             
+3187 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 65/80] goto_backpack_en #5   [L1~server:5] FAIL  look_around                  
+44593 ms
+[ 66/80] goto_person_en #4    FAIL  -                            23003 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 67/80] goto_suitcase_en #4   [L1~enum:5] FAIL  look_around                  
+43247 ms
+[ 68/80] goto_suitcase_en #5   [L1~server:5] FAIL  -                            
+11713 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 69/80] hard         #3    PASS  go_to_detected_object        60099 ms
+[ 70/80] goto_person_en #5   [L1~enum:5] FAIL  -                            
+10379 ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 71/80] goto_person_en #4    PASS  go_to_detected_object        53998 ms
+[ 72/80] hard         #4    FAIL  -                            10485 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 73/80] goto_suitcase_en #5   [L1~enum:5] PASS  go_to_detected_object        
+45073 ms
+[ 74/80] goto_backpack_en #4    FAIL  -                            10459 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 75/80] hard         #5    FAIL  -                            59529 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 76/80] goto_person_en #5    FAIL  -                            59104 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 77/80] goto_backpack_en #5   [L1~enum:5] FAIL  -                            
+48950 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 78/80] goto_person_en #5   [L1~server:5] FAIL  -                            
+47865 ms  Ollama chat HTTP 500: an error was encountered while running
+[ 79/80] goto_backpack_en #5    FAIL  -                            47231 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 80/80] goto_person_en #5    FAIL  -                            47249 ms  
+Ollama chat HTTP 500: an error was encountered while running
+all~server:36 pass 3/20 (15%)  latency mean 33940 ms, median 27879 ms
+L1~enum:5    pass 7/20 (35%)  latency mean 34713 ms, median 10422 ms
+all~enum:36  pass 6/20 (30%)  latency mean 38618 ms, median 55741 ms
+L1~server:5  pass 5/20 (25%)  latency mean 30395 ms, median 43657 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R5_a3/tag-
+t1b_schema__sweep__schemas/20261211-060442_llm_nemotron-3-nano-4b-q4_K_M
+[rosbot] Benchmark finished.

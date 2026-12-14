@@ -1,0 +1,80 @@
+# 2026-12-03T20:21:09 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R2_a1/medium__sweep --note batch=R2_a1 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1593 MiB available with 'granite4:3b' already loaded (file 2002 MiB = 
+2.1 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R2_a1/medium__sweep/2026
+1203-202122_llm_granite4-3b
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] medium       #1    FAIL  get_actions                   9491 ms
+[  2/50] medium       #1   [L1:5] FAIL  -                            10641 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  3/50] medium       #1   [L3:18] PASS  look_around                  36151 ms
+[  4/50] medium       #1   [L2:10] PASS  look_around                   3792 ms
+[  5/50] medium       #1   [L4:25] PASS  look_around                   8477 ms
+[  6/50] medium       #2   [L2:10] PASS  look_around                   4231 ms
+[  7/50] medium       #2   [L1:5] PASS  look_around                   3895 ms
+[  8/50] medium       #2   [L3:18] PASS  look_around                   5421 ms
+[  9/50] medium       #2    PASS  look_around                  10567 ms
+[ 10/50] medium       #3   [L1:5] PASS  look_around                   4093 ms
+[ 11/50] medium       #2   [L4:25] PASS  look_around                   7087 ms
+[ 12/50] medium       #3   [L4:25] FAIL  -                            10941 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/50] medium       #3   [L3:18] PASS  look_around                  36087 ms
+[ 14/50] medium       #3    PASS  look_around                   9482 ms
+[ 15/50] medium       #4   [L1:5] PASS  look_around                   3445 ms
+[ 16/50] medium       #4   [L4:25] PASS  look_around                   8400 ms
+[ 17/50] medium       #3   [L2:10] PASS  look_around                   4524 ms
+[ 18/50] medium       #4   [L3:18] PASS  look_around                   5434 ms
+[ 19/50] medium       #4    PASS  look_around                   9604 ms
+[ 20/50] medium       #4   [L2:10] FAIL  -                            10514 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 21/50] medium       #5   [L2:10] PASS  look_around                  34624 ms
+[ 22/50] medium       #5   [L3:18] PASS  look_around                   4979 ms
+[ 23/50] medium       #5    PASS  look_around                  11447 ms
+[ 24/50] medium       #5   [L1:5] PASS  look_around                   3344 ms
+[ 25/50] medium       #6   [L1:5] PASS  look_around                   2553 ms
+[ 26/50] medium       #7   [L1:5] PASS  look_around                   2976 ms
+[ 27/50] medium       #6    PASS  look_around                  10105 ms
+[ 28/50] medium       #7    PASS  look_around                   9866 ms
+[ 29/50] medium       #5   [L4:25] FAIL  -                            10525 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 30/50] medium       #6   [L2:10] PASS  look_around                  34440 ms
+[ 31/50] medium       #6   [L3:18] PASS  look_around                   5457 ms
+[ 32/50] medium       #8    FAIL  get_topics                    9635 ms
+[ 33/50] medium       #8   [L1:5] PASS  look_around                   4034 ms
+[ 34/50] medium       #6   [L4:25] PASS  look_around                   7417 ms
+[ 35/50] medium       #7   [L2:10] PASS  look_around                   3853 ms
+[ 36/50] medium       #9   [L1:5] PASS  look_around                   3268 ms
+[ 37/50] medium       #9    FAIL  no_tool                      17799 ms
+[ 38/50] medium       #8   [L2:10] FAIL  -                            10483 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 39/50] medium       #7   [L4:25] PASS  look_around                  37306 ms
+[ 40/50] medium       #7   [L3:18] PASS  look_around                   4868 ms
+[ 41/50] medium       #8   [L4:25] PASS  look_around                   8508 ms
+[ 42/50] medium       #9   [L2:10] PASS  look_around                   4471 ms
+[ 43/50] medium       #8   [L3:18] PASS  look_around                   4646 ms
+[ 44/50] medium       #9   [L4:25] PASS  look_around                   7136 ms
+[ 45/50] medium       #10  [L4:25] FAIL  -                            10537 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 46/50] medium       #10  [L2:10] PASS  look_around                  34301 ms
+[ 47/50] medium       #10  [L1:5] PASS  look_around                   3139 ms
+[ 48/50] medium       #9   [L3:18] PASS  look_around                   4657 ms
+[ 49/50] medium       #10   PASS  look_around                   9637 ms
+[ 50/50] medium       #10  [L3:18] PASS  look_around                   4238 ms
+all:36       pass 7/10 (70%)  latency mean 10763 ms, median 9866 ms
+L1:5         pass 9/10 (90%)  latency mean 4139 ms, median 3445 ms
+L3:18        pass 10/10 (100%)  latency mean 11194 ms, median 5421 ms
+L2:10        pass 8/10 (80%)  latency mean 14523 ms, median 10483 ms
+L4:25        pass 7/10 (70%)  latency mean 11634 ms, median 8508 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/07_granite4-3b/R2_a1/medium__sweep/2026
+1203-202122_llm_granite4-3b
+[rosbot] Benchmark finished.

@@ -1,0 +1,110 @@
+# 2026-12-10T16:38:52 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 2 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R1_a3/ext__sweep --note batch=R1_a3 run=ext__sweep --query-tags ext --tool-set L1 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4973 MiB available; 'phi4-mini:3.8b-q4_K_M' needs about 3014 MiB (file 
+2376 MiB = 2.5 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R1_a3/ext__swe
+ep/20261210-163857_llm_phi4-mini-3.8b-q4_K_M
+tegrastats: recording
+144 request(s): 4 tool set(s) x 18 query(ies) x 2; at least 12 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/144] battery_en1  #1   [L3:18] FAIL  no_tool                       4758 ms
+[  2/144] goto_person_en #1   [L3:18] FAIL  no_tool                       7154 
+ms
+[  3/144] version_en   #1   [L1:10] FAIL  -                            10342 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  4/144] none_joke    #1   [L1:10] PASS  no_tool                      44458 ms
+[  5/144] battery_en1  #2   [L3:18] FAIL  no_tool                       6992 ms
+[  6/144] move_forward_en #1   [L4:25] FAIL  no_tool                      13412 
+ms
+[  7/144] move_forward_en #1    FAIL  -                            10523 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  8/144] battery_en1  #1   [L4:25] FAIL  no_tool                      56013 ms
+[  9/144] stop_en2     #1   [L3:18] FAIL  -                            10560 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 10/144] battery_en2  #1   [L3:18] FAIL  no_tool                      49711 ms
+[ 11/144] none_hello   #1   [L3:18] PASS  no_tool                       6042 ms
+[ 12/144] stop_en2     #1   [L4:25] FAIL  -                            10415 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 13/144] services_en  #1    FAIL  no_tool                      53230 ms
+[ 14/144] stop_en2     #1   [L1:10] FAIL  -                            10444 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 15/144] goto_person_en #1   [L4:25] FAIL  no_tool                      58417 
+ms
+[ 16/144] move_forward_en #2   [L4:25] FAIL  -                            10514 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 17/144] services_en  #1   [L1:10] FAIL  no_tool                      48781 ms
+[ 18/144] battery_en2  #1   [L4:25] FAIL  no_tool                       9997 ms
+[ 19/144] move_left_en #1   [L1:10] FAIL  -                            10478 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 20/144] nodes_en1    #1   [L1:10] FAIL  no_tool                      48551 ms
+[ 21/144] goto_backpack_en #1   [L1:10] FAIL  no_tool                      13031
+ms
+[ 22/144] topics_en    #1   [L4:25] FAIL  no_tool                      12380 ms
+[ 23/144] goto_person_en #2   [L4:25] FAIL  -                            10494 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 24/144] stop_en2     #2   [L3:18] FAIL  no_tool                      66887 ms
+[ 25/144] stop_en2     #2   [L1:10] FAIL  no_tool                      12208 ms
+[ 26/144] nodes_en1    #1   [L4:25] FAIL  -                            10396 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 27/144] stop_en1     #1   [L1:10] FAIL  no_tool                      42451 ms
+[ 28/144] nodes_en1    #1    FAIL  -                             8330 ms  Ollama
+chat HTTP 500: an error was encountered while running
+[ 29/144] see_en       #1   [L1:10] FAIL  no_tool                      46248 ms
+[ 30/144] battery_en2  #2   [L3:18] FAIL  no_tool                       9409 ms
+[ 31/144] goto_backpack_en #1   [L3:18] FAIL  -                            10359
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 32/144] goto_backpack_en #1    FAIL  no_tool                      73555 ms
+[ 33/144] nodes_en2    #1   [L4:25] FAIL  -                            10385 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 34/144] none_geo     #1    PASS  no_tool                      50730 ms
+[ 35/144] version_en   #1   [L4:25] FAIL  -                            10516 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 36/144] goto_person_en #1   [L1:10] FAIL  no_tool                      59440 
+ms
+[ 37/144] none_geo     #2    PASS  no_tool                       8833 ms
+[ 38/144] move_forward_en #1   [L1:10] FAIL  -                              360 
+ms  Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 39/144] none_geo     #1   [L1:10] PASS  no_tool                      45044 ms
+[ 40/144] actions_en   #1   [L3:18] FAIL  no_tool                      10516 ms
+[ 41/144] see_en       #1   [L3:18] FAIL  -                            10375 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 42/144] battery_en2  #1    FAIL  no_tool                      74257 ms
+[ 43/144] battery_en1  #2   [L4:25] FAIL  -                              482 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 44/144] services_en  #1   [L3:18] FAIL  no_tool                      57965 ms
+[ 45/144] version_en   #2   [L4:25] FAIL  -                            10414 ms 
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 46/144] nodes_en2    #1   [L1:10] FAIL  -                            52254 ms 
+Ollama chat HTTP 500: an error was encountered while running
+[ 47/144] nodes_en2    #1    FAIL  -                            52762 ms  Ollama
+chat HTTP 500: an error was encountered while running
+[ 48/144] goto_person_en #2   [L1:10] FAIL  -                            41390 
+ms  Ollama chat HTTP 500: llama-server process has terminated: s
+[ 49/144] nodes_en1    #2    FAIL  -                            41169 ms  Ollama
+chat HTTP 500: llama-server process has terminated: s
+[ 50/144] battery_en1  #1    FAIL  -                            41150 ms  Ollama
+chat HTTP 500: llama-server process has terminated: s
+[ 51/144] nodes_en1    #2   [L1:10] FAIL  -                            41445 ms 
+Ollama chat HTTP 500: llama-server process has terminated: s
+[ 52/144] goto_person_en #2   [L3:18] FAIL  -                            40908 
+ms  Ollama chat HTTP 500: llama-server process has terminated: s
+[ 53/144] topics_en    #1    FAIL  -                            40942 ms  Ollama
+chat HTTP 500: llama-server process has terminated: s
+[ 54/144] nodes_en1    #2   [L4:25] FAIL  -                            42247 ms 
+Ollama chat HTTP 500: llama-server process has terminated: s
+Stopped early: 10 failed requests in a row (after request 54 of 144). The rows 
+measured are kept; the run counts as complete.
+L3:18        pass 1/13 (8%)  latency mean 22434 ms, median 10375 ms
+L1:10        pass 2/16 (12%)  latency mean 32933 ms, median 42451 ms
+L4:25        pass 0/14 (0%)  latency mean 19006 ms, median 10514 ms
+all:36       pass 2/11 (18%)  latency mean 41407 ms, median 41169 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/10_phi4-mini-3.8b-q4_K_M/R1_a3/ext__swe
+ep/20261210-163857_llm_phi4-mini-3.8b-q4_K_M
+[rosbot] Benchmark finished.

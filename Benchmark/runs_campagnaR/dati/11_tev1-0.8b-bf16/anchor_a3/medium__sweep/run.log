@@ -1,0 +1,76 @@
+# 2026-12-10T18:25:22 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/11_tev1-0.8b-bf16/anchor_a3/medium__sweep --note batch=anchor_a3 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5548 MiB available; 'tev1:0.8b-bf16' needs about 2034 MiB (file 1486 MiB
+= 1.6 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/11_tev1-0.8b-bf16/anchor_a3/medium__swe
+ep/20261210-182529_s1_tev1-0.8b-bf16
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] medium       #1    FAIL  get_action_details            1315 ms
+[  2/50] medium       #1   [L1:5] FAIL  no_tool                        302 ms
+[  3/50] medium       #1   [L3:18] PASS  look_around                   2660 ms
+[  4/50] medium       #1   [L2:10] PASS  look_around                   2551 ms
+[  5/50] medium       #1   [L4:25] PASS  look_around                   3070 ms
+[  6/50] medium       #2   [L2:10] PASS  look_around                   2506 ms
+[  7/50] medium       #2   [L1:5] PASS  look_around                   2411 ms
+[  8/50] medium       #2   [L3:18] PASS  look_around                   2636 ms
+[  9/50] medium       #2    PASS  look_around                   3311 ms
+[ 10/50] medium       #3   [L1:5] FAIL  no_tool                        310 ms
+[ 11/50] medium       #2   [L4:25] FAIL  no_tool                        943 ms
+[ 12/50] medium       #3   [L4:25] PASS  look_around                   3061 ms
+[ 13/50] medium       #3   [L3:18] PASS  look_around                   2695 ms
+[ 14/50] medium       #3    FAIL  subscribe_once               13715 ms  Timeout
+waiting for message from topic
+[ 15/50] medium       #4   [L1:5] PASS  look_around                   2441 ms
+[ 16/50] medium       #4   [L4:25] PASS  look_around                   3006 ms
+[ 17/50] medium       #3   [L2:10] PASS  look_around                   2511 ms
+[ 18/50] medium       #4   [L3:18] PASS  look_around                   2707 ms
+[ 19/50] medium       #4    PASS  look_around                   3377 ms
+[ 20/50] medium       #4   [L2:10] PASS  look_around                   2499 ms
+[ 21/50] medium       #5   [L2:10] PASS  look_around                   2543 ms
+[ 22/50] medium       #5   [L3:18] PASS  look_around                   2699 ms
+[ 23/50] medium       #5    FAIL  get_parameter_details         1278 ms
+[ 24/50] medium       #5   [L1:5] PASS  look_around                   2436 ms
+[ 25/50] medium       #6   [L1:5] PASS  look_around                   2439 ms
+[ 26/50] medium       #7   [L1:5] PASS  look_around                   2409 ms
+[ 27/50] medium       #6    PASS  look_around                   3442 ms
+[ 28/50] medium       #7    PASS  look_around                   3345 ms
+[ 29/50] medium       #5   [L4:25] PASS  look_around                   3104 ms
+[ 30/50] medium       #6   [L2:10] PASS  look_around                   2537 ms
+[ 31/50] medium       #6   [L3:18] PASS  look_around                   2703 ms
+[ 32/50] medium       #8    FAIL  get_service_details           3538 ms
+[ 33/50] medium       #8   [L1:5] FAIL  no_tool                        325 ms
+[ 34/50] medium       #6   [L4:25] PASS  look_around                   3054 ms
+[ 35/50] medium       #7   [L2:10] PASS  look_around                   2537 ms
+[ 36/50] medium       #9   [L1:5] PASS  look_around                   2494 ms
+[ 37/50] medium       #9    FAIL  analyze_previously_received_image      1278 ms
+No image found at ./camera/received_image.jpeg
+[ 38/50] medium       #8   [L2:10] PASS  look_around                   2517 ms
+[ 39/50] medium       #7   [L4:25] PASS  look_around                   3105 ms
+[ 40/50] medium       #7   [L3:18] PASS  look_around                   2704 ms
+[ 41/50] medium       #8   [L4:25] PASS  look_around                   3110 ms
+[ 42/50] medium       #9   [L2:10] PASS  look_around                   2601 ms
+[ 43/50] medium       #8   [L3:18] PASS  look_around                   2669 ms
+[ 44/50] medium       #9   [L4:25] FAIL  no_tool                        990 ms
+[ 45/50] medium       #10  [L4:25] PASS  look_around                   3119 ms
+[ 46/50] medium       #10  [L2:10] PASS  look_around                   2505 ms
+[ 47/50] medium       #10  [L1:5] PASS  look_around                   2416 ms
+[ 48/50] medium       #9   [L3:18] PASS  look_around                   2698 ms
+[ 49/50] medium       #10   FAIL  go_to_detected_object         1415 ms
+[ 50/50] medium       #10  [L3:18] PASS  look_around                   2760 ms
+all:36       pass 4/10 (40%)  latency mean 3601 ms, median 3345 ms
+L1:5         pass 7/10 (70%)  latency mean 1798 ms, median 2416 ms
+L3:18        pass 10/10 (100%)  latency mean 2693 ms, median 2699 ms
+L2:10        pass 10/10 (100%)  latency mean 2531 ms, median 2537 ms
+L4:25        pass 8/10 (80%)  latency mean 2656 ms, median 3070 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/11_tev1-0.8b-bf16/anchor_a3/medium__swe
+ep/20261210-182529_s1_tev1-0.8b-bf16
+[rosbot] Benchmark finished.

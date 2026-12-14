@@ -1,0 +1,57 @@
+# 2026-12-03T16:13:01 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend s1 --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/04_tev1-4b-q4_K_M/R2_a1/simple__sweep --note batch=R2_a1 run=simple__sweep --queries simple --tool-set L1 L2 L3 L4 all --check-determinism 10
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the System One benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 5587 MiB available; 'tev1:4b-q4_K_M' needs about 3320 MiB (file 2655 MiB
+= 2.8 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/04_tev1-4b-q4_K_M/R2_a1/simple__sweep/2
+0261203-161305_s1_tev1-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: System One HTTP 500: Post "http://127.0.0.1:45307/v1/systemone":
+EOF
+Checking determinism (10 identical requests, L1: 6 tools). Ctrl+C and 
+DETERMINISM=0 (or --check-determinism 0) skip it.
+A request of the determinism check failed, so the check stops here (OllamaError:
+System One HTTP 500: llama-server process has terminated: signal: terminated). 
+The run goes on.
+determinism: {'requests': 10, 'text': 'Which are the available topics?', 
+'choices': {}, 'identical_choice': None, 'max_probability_diff': None, 
+'answered': 0, 'error': 'OllamaError: System One HTTP 500: llama-server process 
+has terminated: signal: terminated', 'tool_set': 'L1'}
+[  1/50] simple       #1    FAIL  -                            57968 ms  System 
+One HTTP 500: Post "http://127.0.0.1:44617/v1/systemo
+[  2/50] simple       #1   [L1:6] FAIL  -                            47201 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  3/50] simple       #1   [L3:18] FAIL  -                            46854 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  4/50] simple       #1   [L2:10] FAIL  -                            47130 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  5/50] simple       #1   [L4:25] FAIL  -                            46604 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  6/50] simple       #2   [L2:10] FAIL  -                            46156 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  7/50] simple       #2   [L1:6] FAIL  -                            46945 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  8/50] simple       #2   [L3:18] FAIL  -                            47653 ms  
+System One HTTP 500: llama-server process has terminated: si
+[  9/50] simple       #2    FAIL  -                            46882 ms  System 
+One HTTP 500: llama-server process has terminated: si
+[ 10/50] simple       #3   [L1:6] FAIL  -                            46967 ms  
+System One HTTP 500: llama-server process has terminated: si
+Stopped early: 10 failed requests in a row (after request 10 of 50). The rows 
+measured are kept; the run counts as complete.
+all:36       pass 0/2 (0%)  latency mean 52425 ms, median 57968 ms
+L1:6         pass 0/3 (0%)  latency mean 47038 ms, median 46967 ms
+L3:18        pass 0/2 (0%)  latency mean 47253 ms, median 47653 ms
+L2:10        pass 0/2 (0%)  latency mean 46643 ms, median 47130 ms
+L4:25        pass 0/1 (0%)  latency mean 46604 ms, median 46604 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/04_tev1-4b-q4_K_M/R2_a1/simple__sweep/2
+0261203-161305_s1_tev1-4b-q4_K_M
+[rosbot] Benchmark finished.

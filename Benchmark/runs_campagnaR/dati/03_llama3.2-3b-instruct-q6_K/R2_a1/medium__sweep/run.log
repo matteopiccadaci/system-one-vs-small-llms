@@ -1,0 +1,48 @@
+# 2026-12-03T11:00:12 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q6_K/R2_a1/medium__sweep --note batch=R2_a1 run=medium__sweep --queries medium --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 4421 MiB available; 'llama3.2:3b-instruct-q6_K' needs about 3174 MiB 
+(file 2521 MiB = 2.6 GB) and 100 MiB are kept for the rest.
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q6_K/R2_a1/medi
+um__sweep/20261203-110021_llm_llama3.2-3b-instruct-q6_K
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+warm-up failed: Ollama chat HTTP 500: llama-server process has terminated: 
+signal: terminated
+[  1/50] medium       #1    FAIL  -                            39993 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[  2/50] medium       #1   [L1:5] FAIL  -                            40191 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  3/50] medium       #1   [L3:18] FAIL  -                            40685 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  4/50] medium       #1   [L2:10] FAIL  -                            40467 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  5/50] medium       #1   [L4:25] FAIL  -                            40192 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  6/50] medium       #2   [L2:10] FAIL  -                            39957 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  7/50] medium       #2   [L1:5] FAIL  -                            39997 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  8/50] medium       #2   [L3:18] FAIL  -                            40251 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+[  9/50] medium       #2    FAIL  -                            40117 ms  Ollama 
+chat HTTP 500: llama-server process has terminated: s
+[ 10/50] medium       #3   [L1:5] FAIL  -                            40499 ms  
+Ollama chat HTTP 500: llama-server process has terminated: s
+Stopped early: 10 failed requests in a row (after request 10 of 50). The rows 
+measured are kept; the run counts as complete.
+all:36       pass 0/2 (0%)  latency mean 40055 ms, median 40117 ms
+L1:5         pass 0/3 (0%)  latency mean 40229 ms, median 40191 ms
+L3:18        pass 0/2 (0%)  latency mean 40468 ms, median 40685 ms
+L2:10        pass 0/2 (0%)  latency mean 40212 ms, median 40467 ms
+L4:25        pass 0/1 (0%)  latency mean 40192 ms, median 40192 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/03_llama3.2-3b-instruct-q6_K/R2_a1/medi
+um__sweep/20261203-110021_llm_llama3.2-3b-instruct-q6_K
+[rosbot] Benchmark finished.

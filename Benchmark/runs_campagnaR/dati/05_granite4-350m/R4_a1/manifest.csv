@@ -1,0 +1,2 @@
+label,status,exit_code,started_at,ended_at,run_folder
+tag-t1b_name__sweep__names,done,0,2026-12-03T18:14:09,2026-12-03T19:01:48,/home/husarion/benchmarks/campagnaR/dati/05_granite4-350m/R4_a1/tag-t1b_name__sweep__names/20261203-181414_llm_granite4-350m

@@ -1,0 +1,95 @@
+# 2026-12-11T03:20:18 /home/husarion/MCP/ollama-mcp-client/deploy/rosbot_start.sh --backend llm --bench --skip-checks --memory-margin-mb 100 -n 10 --delay 5 --order interleaved --tool-order shuffle --seed 0 --baseline-seconds 30 --max-consecutive-failures 10 --num-ctx 8192 --request-timeout 300 --selection-only --require-tegrastats --out /home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R2_a3/hard__sweep --note batch=R2_a3 run=hard__sweep --queries hard --tool-set L1 L2 L3 L4 all
+[rosbot] ZED already running and publishing detections: reusing it.
+[rosbot] Benchmark: the action server is not needed (tools that move the robot are not executed).
+[rosbot] All set: starting the LLM benchmark (Ctrl+C stops it and keeps the rows measured so far).
+Checking Ollama and the model (the first time, loading it can take a minute)...
+Memory: 1384 MiB available with 'nemotron-3-nano:4b-q4_K_M' already loaded (file
+2706 MiB = 2.8 GB).
+Run folder: 
+/home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R2_a3/hard
+__sweep/20261211-032026_llm_nemotron-3-nano-4b-q4_K_M
+tegrastats: recording
+50 request(s): 5 tool set(s) x 1 query(ies) x 10; at least 4 min of pauses 
+between requests.
+Recording 30 s of idle baseline...
+Warm-up request (not measured)...
+[  1/50] hard         #1    FAIL  -                            10650 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[  2/50] hard         #1   [L1:5] FAIL  go_to_detected_object        48909 ms
+[  3/50] hard         #1   [L3:18] FAIL  look_around                  17436 ms
+[  4/50] hard         #1   [L2:10] FAIL  -                            10493 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  5/50] hard         #1   [L4:25] FAIL  go_go_into_bag              100006 ms  
+Unknown tool: go_go_into_bag
+[  6/50] hard         #2   [L2:10] FAIL  go_to_detected_object        11501 ms
+[  7/50] hard         #2   [L1:5] FAIL  -                            10450 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[  8/50] hard         #2   [L3:18] FAIL  look_around                  52047 ms
+[  9/50] hard         #2    FAIL  look_around                  23122 ms
+[ 10/50] hard         #3   [L1:5] FAIL  -                           300117 ms  
+Chat request timed out: no answer after 300 s (ReadTimeout).
+[ 11/50] hard         #2   [L4:25] FAIL  look_around                  65744 ms
+[ 12/50] hard         #3   [L4:25] FAIL  get_topics                   39936 ms
+[ 13/50] hard         #3   [L3:18] FAIL  -                            15373 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 14/50] hard         #3    FAIL  go_go_to_detected_object     62970 ms  Unknown
+tool: go_go_to_detected_object
+[ 15/50] hard         #4   [L1:5] FAIL  go_go_?                      40893 ms  
+Unknown tool: go_go_?
+[ 16/50] hard         #4   [L4:25] FAIL  -                            10572 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 17/50] hard         #3   [L2:10] FAIL  go_to_detected_object        49397 ms
+[ 18/50] hard         #4   [L3:18] PASS  go_to_detected_object        14445 ms
+[ 19/50] hard         #4    FAIL  -                            24950 ms  Ollama 
+chat HTTP 500: an error was encountered while running
+[ 20/50] hard         #4   [L2:10] PASS  go_to_detected_object        45187 ms
+[ 21/50] hard         #5   [L2:10] FAIL  go_closest_object            55727 ms  
+Unknown tool: go_closest_object
+[ 22/50] hard         #5   [L3:18] FAIL  -                            10494 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 23/50] hard         #5    FAIL  look_around                  62267 ms
+[ 24/50] hard         #5   [L1:5] FAIL  look_around                  10963 ms
+[ 25/50] hard         #6   [L1:5] FAIL  -                            10391 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 26/50] hard         #7   [L1:5] FAIL  look_around                  48250 ms
+[ 27/50] hard         #6    FAIL  go_go_to_goal                21022 ms  Unknown
+tool: go_go_to_goal
+[ 28/50] hard         #7    FAIL  -                           300118 ms  Chat 
+request timed out: no answer after 300 s (ReadTimeout).
+[ 29/50] hard         #5   [L4:25] FAIL  look_around                  56926 ms
+[ 30/50] hard         #6   [L2:10] FAIL  go_to_detected_object        20212 ms
+[ 31/50] hard         #6   [L3:18] FAIL  look_around                  26604 ms
+[ 32/50] hard         #8    FAIL  -                            10577 ms  Ollama 
+chat HTTP 500: model runner has unexpectedly stopped,
+[ 33/50] hard         #8   [L1:5] FAIL  look_around                  55998 ms
+[ 34/50] hard         #6   [L4:25] PASS  go_to_detected_object        17608 ms
+[ 35/50] hard         #7   [L2:10] FAIL  go_to_detected_object        35725 ms
+[ 36/50] hard         #9   [L1:5] FAIL  -                            10466 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 37/50] hard         #9    FAIL  look_around                  71647 ms
+[ 38/50] hard         #8   [L2:10] FAIL  go_to_detected_object        12892 ms
+[ 39/50] hard         #7   [L4:25] FAIL  -                            10580 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 40/50] hard         #7   [L3:18] FAIL  no_tool                      50419 ms
+[ 41/50] hard         #8   [L4:25] FAIL  look_around                  19965 ms
+[ 42/50] hard         #9   [L2:10] FAIL  -                            10490 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 43/50] hard         #8   [L3:18] FAIL  look_around                  46878 ms
+[ 44/50] hard         #9   [L4:25] FAIL  look_around                  16025 ms
+[ 45/50] hard         #10  [L4:25] FAIL  -                            10624 ms  
+Ollama chat HTTP 500: model runner has unexpectedly stopped,
+[ 46/50] hard         #10  [L2:10] FAIL  go_to_detected_object        56783 ms
+[ 47/50] hard         #10  [L1:5] FAIL  look_around                   8672 ms
+[ 48/50] hard         #9   [L3:18] FAIL  -                            30519 ms  
+Ollama chat HTTP 500: an error was encountered while running
+[ 49/50] hard         #10   FAIL  look_around                  54939 ms
+[ 50/50] hard         #10  [L3:18] PASS  go_to_detected_object        12582 ms
+all:36       pass 0/10 (0%)  latency mean 64226 ms, median 54939 ms
+L1:5         pass 0/10 (0%)  latency mean 54511 ms, median 40893 ms
+L3:18        pass 2/10 (20%)  latency mean 27680 ms, median 26604 ms
+L2:10        pass 1/10 (10%)  latency mean 30841 ms, median 35725 ms
+L4:25        pass 1/10 (10%)  latency mean 34798 ms, median 19965 ms
+Saved in 
+/home/husarion/benchmarks/campagnaR/dati/15_nemotron-3-nano-4b-q4_K_M/R2_a3/hard
+__sweep/20261211-032026_llm_nemotron-3-nano-4b-q4_K_M
+[rosbot] Benchmark finished.
